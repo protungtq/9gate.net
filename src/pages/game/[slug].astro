@@ -121,18 +121,18 @@ type Act = { href: string; label: string; kind: string };
 const websiteLabel = /^https?:\/\/(?:[a-z0-9-]+\.)?facebook\.com(?:[/:?#]|$)/i.test(game.website || '')
   ? 'Fanpage'
   : 'Trang chủ game';
-const primary: Act | null = game.android
-  ? { href: game.android, label: 'Tải xuống', kind: 'android' }
-  : game.ios
-    ? { href: game.ios, label: 'Tải xuống', kind: 'ios' }
-    : game.website
-      ? { href: game.website, label: websiteLabel, kind: 'web' }
-      : null;
-const secondary: Act[] = [
-  game.android && primary?.kind !== 'android' ? { href: game.android, label: 'Tải Android', kind: 'android' } : null,
-  game.ios && primary?.kind !== 'ios' ? { href: game.ios, label: 'Tải iOS', kind: 'ios' } : null,
-  game.website && primary?.kind !== 'web' ? { href: game.website, label: websiteLabel, kind: 'web' } : null,
-].filter(Boolean) as Act[];
+const pcDownload = game.pcDownload?.trim() ||
+  (/^https?:\/\/store\.steampowered\.com\/app\/\d+(?:[/?#]|$)/i.test(game.website || '') ? game.website : '');
+const downloads: Act[] = [];
+if (game.android?.trim()) downloads.push({ href: game.android.trim(), label: 'Android', kind: 'android' });
+if (game.ios?.trim()) downloads.push({ href: game.ios.trim(), label: 'iOS', kind: 'ios' });
+if (pcDownload) downloads.push({ href: pcDownload, label: 'PC', kind: 'win' });
+
+const website: Act | null = game.website && game.website !== pcDownload
+  ? { href: game.website, label: websiteLabel, kind: 'web' }
+  : null;
+const mobileActions = downloads.length ? downloads : website ? [website] : [];
+
 ---
 
 <Layout
@@ -174,23 +174,24 @@ const secondary: Act[] = [
           <div class="mt-1 text-xs font-bold uppercase tracking-wider text-tap">{game.publisher}</div>
         </div>
       </div>
-      {primary ? (
+      {mobileActions.length ? (
         <div class="relative mt-4">
           <div class="flex gap-2">
-            <a href={primary.href} target="_blank" rel="noopener" class="btn btn-p flex-1 !h-12 !text-base">
-              {primary.kind !== 'web' && GLYPH[primary.kind] && (
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d={GLYPH[primary.kind]} /></svg>
-              )}
-              {primary.label}
-            </a>
+            {mobileActions.map((action) => (
+              <a href={action.href} target="_blank" rel="noopener"
+                class:list={['btn btn-p min-w-0 flex-1 !h-12', mobileActions.length === 1 ? '!text-base' : '!px-1 !gap-1 !text-xs']}>
+                {GLYPH[action.kind] && <svg aria-hidden="true" class:list={['fill-current shrink-0', mobileActions.length === 1 ? 'w-5 h-5' : 'w-4 h-4']} viewBox="0 0 24 24"><path d={GLYPH[action.kind]} /></svg>}
+                {mobileActions.length === 1 && action.kind !== 'web' ? 'Tải xuống' : action.label}
+              </a>
+            ))}
             <button id="dl-more" type="button" aria-label="Thêm lựa chọn tải" class="btn btn-s !px-3.5 !h-12 shrink-0">
               <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
             </button>
           </div>
           <div id="dl-menu" class="hidden absolute right-0 top-full mt-2 w-60 max-w-[85vw] rounded-2xl bg-white dark:bg-[#1b1e23] ring-1 ring-black/10 dark:ring-white/10 shadow-xl p-1.5 z-30">
-            {secondary.map((a) => (
-              <a href={a.href} target="_blank" rel="noopener" class="flex items-center gap-2 px-3 h-10 rounded-xl text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">{a.label}</a>
-            ))}
+            {downloads.length > 0 && website && (
+              <a href={website.href} target="_blank" rel="noopener" class="flex items-center gap-2 px-3 h-10 rounded-xl text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">{website.label}</a>
+            )}
             {embedUrl && <a href="#trailer" class="flex items-center gap-2 px-3 h-10 rounded-xl text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">Xem {videoLabel.toLowerCase()}</a>}
             <button type="button" class="follow-btn flex items-center gap-2 px-3 h-10 rounded-xl text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10 w-full text-left" data-slug={game.slug}>♡ Theo dõi</button>
           </div>
@@ -216,14 +217,14 @@ const secondary: Act[] = [
           ))}
         </div>
         <div class="flex gap-2 mt-4 flex-wrap">
-          {game.android && (
-            <a href={game.android} target="_blank" rel="noopener" class="btn btn-p">Tải Android</a>
-          )}
-          {game.ios && (
-            <a href={game.ios} target="_blank" rel="noopener" class="btn btn-s">Tải iOS</a>
-          )}
-          {!game.android && !game.ios && game.website && (
-            <a href={game.website} target="_blank" rel="noopener" class="btn btn-p">{websiteLabel}</a>
+          {downloads.map(({ href, kind, label }) => (
+            <a href={href} target="_blank" rel="noopener" class="btn btn-p">
+              <svg aria-hidden="true" class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d={GLYPH[kind]} /></svg>
+              Tải {label}
+            </a>
+          ))}
+          {website && downloads.length === 0 && (
+            <a href={website.href} target="_blank" rel="noopener" class="btn btn-p">{website.label}</a>
           )}
           {embedUrl && <a href="#trailer" class="btn btn-s">Xem {videoLabel.toLowerCase()}</a>}
           <button type="button" data-slug={game.slug} class="btn btn-o follow-btn">♡ Theo dõi</button>
