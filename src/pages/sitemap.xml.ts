@@ -27,6 +27,8 @@ export const GET: APIRoute = async ({ site, url }) => {
   type Entry = { path: string; image?: string };
   const entries: Entry[] = [
     { path: '/' },
+    { path: '/dieu-khoan/' },
+    { path: '/chinh-sach-bao-mat/' },
     { path: '/tags/' },
     ...categories.flat().map((path) => ({ path })),
     ...Array.from({ length: Math.max(1, Math.ceil(posts.length / POST_PAGE_SIZE)) }, (_, index) => ({
