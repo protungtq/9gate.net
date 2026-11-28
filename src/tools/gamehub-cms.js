@@ -100,6 +100,8 @@ $("#chips").onclick=e=>{if(e.target.dataset.m!==undefined){fmiss=e.target.datase
 $("#list").onclick=e=>{const s=e.target.dataset;if(s.e)openForm(s.e);if(s.x)delGame(s.x)};
 const F=["name","slug","publisher","genre","category","platforms","icon","cover","trailer","website","android","ios","description","rating","seoTitle","seoDescription","seoKeywords"];
 function openForm(slug){editing=slug||null;const g=games.find(x=>x.slug==slug)||{category:"mobile"};$("#ft").textContent=slug?"Sửa game: "+g.name:"Thêm game mới";
+  const pcDownload = $("#pcDownload");
+  if (pcDownload) pcDownload.value = g.pcDownload ?? "";
   F.forEach(k=>{$("#"+k).value=k=="platforms"?(g.platforms||[]).join(", "):g[k]??""});$("#slug").disabled=!!slug;$("#hot").checked=!!g.hot;
   const { ends } = featureWindow(g);
   $("#featured").checked = ends > Date.now();
@@ -126,6 +128,10 @@ $("#save").onclick=()=>{const v=k=>$("#"+k).value.trim(),name=v("name"),slug=v("
   const g={slug,name,publisher:pub,genre:gen,platforms:v("platforms").split(",").map(s=>s.trim()).filter(Boolean),category:cat,icon:v("icon"),cover:v("cover"),trailer:v("trailer"),description:desc,website:v("website")};
   if(!g.platforms.length)g.platforms=[cat=="mobile"?"Mobile":"PC"];
   if(rt!=="")g.rating=+(+rt).toFixed(1);const an=v("android"),io=v("ios");if(an)g.android=an;if(io)g.ios=io;const oldG=games.find(x=>x.slug===slug),todayStr=new Date().toISOString().slice(0,10);if(rt===""&&oldG?.provisionalRating!=null)g.provisionalRating=oldG.provisionalRating;if(oldG?.trailerType&&oldG.trailer===g.trailer)g.trailerType=oldG.trailerType;
+  const pcDownload = $("#pcDownload");
+  const pcUrl = pcDownload ? pcDownload.value.trim() : oldG?.pcDownload;
+  if (pcUrl && !safeWebUrl(pcUrl)) return toast("Link tải PC cần là URL HTTP hoặc HTTPS","e");
+  if (pcUrl) g.pcDownload = pcUrl;
   const now = new Date();
   if (!oldG || oldG.addedAt) g.addedAt = oldG?.addedAt || now.toISOString();
   if (oldG?.legacy) g.legacy = oldG.legacy;
