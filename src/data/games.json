@@ -48093,5 +48093,110 @@
     "rating": 7.8,
     "slug": "the-demon-s-table-solitaire",
     "website": "https://store.steampowered.com/app/4819440/The_Demons_Table_Solitaire/"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheHVD4IVpPQ9ajcDogsY70CLMp85ht3fALJD8V_N9az-0qwA9sL88nxoaJc1R4FQEUaokAdHrxd1ZcEzDiq2RQ8CsVq5aQ9zair98_obxJpoitVuPxu3XWXuajM4IzcphAGSiLE23jFWiViuZ67nACM9FOPWzQv0mAcahj5PywN81m4O9K_GrKpRMhj84/s1600/petit-planet-cover.webp",
+    "description": "Petit Planet (tên Trung Quốc: Tinh Bố Cốc Địa) là game mô phỏng cuộc sống vũ trụ miễn phí do miHoYo phát triển và HoYoverse phát hành, ra mắt toàn cầu ngày 4/12/2026 trên PC, iOS và Android (Nintendo Switch 2 vào năm 2027). Người chơi vào vai Planet Tender, xây dựng và chăm sóc một hành tinh nhỏ, trồng trọt, câu cá, nấu ăn, kết bạn với các Neighbors và du hành Starsea cùng linh thú Oumuamua. Tải Petit Planet để bắt đầu cuộc sống yên bình giữa các vì sao.",
+    "genre": "Mô phỏng, Nhập vai",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYWdHGis_Acy6R1Xx0J4tSgHiUYHPEJqmaBgbVao5oriMH0jsTJLwrl2RCUX7SfiRQqvac_oJkE22d_StXc-RJK292ItK5h6euq8P-TaGAoR06HWCGbr6PuYVoUHpMFihW4k7hmqZ9q0pocT1pTP8SasrLNr2I4cl-HpWzICh_Gke7A1In21KEEL9LNWs/s1600/petit-planet-icon.webp",
+    "name": "Petit Planet",
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android",
+      "Nintendo Switch 2"
+    ],
+    "publisher": "HoYoverse",
+    "rating": 8.4,
+    "seoDescription": "Petit Planet (Tinh Bố Cốc Địa) — game mô phỏng cuộc sống vũ trụ miễn phí của miHoYo, ra mắt toàn cầu 4/12/2026 trên PC, iOS và Android.",
+    "seoKeywords": "Petit Planet, Tinh Bố Cốc Địa, tải Petit Planet, tải game Petit Planet, game mô phỏng, HoYoverse",
+    "seoTitle": "Petit Planet (Tinh Bố Cốc Địa) | 9Gate",
+    "slug": "petit-planet",
+    "trailer": "https://www.youtube.com/watch?v=DJWF4TCITrs",
+    "website": "https://planet.hoyoverse.com"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhH2C24Tjw9hI5YfFUOlsLmkvtquoH0ygAG1-frCIlTJPyHue9WYYIUiLq1gNw8vyo2ilboZNO-VlU9pyI5CzuNcS5kGAYin6YPGTAB5gnmXn0IYUy_ZA3WX7BREET2J8notB5_WgQ6zgehqMAYP4hrfhfyXKSLJF-kJUA9e8jiZUUcG2MmmhHAeBaDRSE/s1600/silver-palace-cover.webp",
+    "description": "Silver Palace (tên Trung Quốc: Bạch Ngân Chi Thành) là game nhập vai hành động thế giới mở kết hợp trinh thám do Silver Studio phát triển và Elementa phát hành, ra mắt toàn cầu ngày 14/12/2026 trên PC, PlayStation 5, iOS và Android. Người chơi vào vai một thám tử trở về thành phố Silvernia thời Victoria sau 3 năm để điều tra cái chết của em mình, với các cơ chế phá án như khám nghiệm hiện trường, thẩm vấn và tái hiện chứng cứ, cùng chiến đấu hành động thời gian thực và đổi nhân vật. Game miễn phí, chạy trên Unreal Engine 5, đã có hơn 15 triệu lượt đăng ký trước toàn cầu.",
+    "genre": "Nhập vai, Hành động",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb2PSScYmhNetNtIZOZFwjZC_t0g1ALvnmGfn6rRZun5D1gq-virv_RwxAAN5b0MyFb6vjfGSxHBeFY0LOa5zKVIOj461_2J-E2qdlukQqOXCs-PCHRwUISbN8nDF9HjL8306msZV6YAi8WFgnq2pqZL9MxArptXbhQ1OZSJK3Z4G-asNUGWVUUCxUpCk/s1600/silver-palace-icon.webp",
+    "name": "Silver Palace",
+    "platforms": [
+      "PC",
+      "PS5",
+      "iOS",
+      "Android"
+    ],
+    "publisher": "Elementa",
+    "rating": 8.7,
+    "seoDescription": "Silver Palace (Bạch Ngân Chi Thành) — game nhập vai hành động thế giới mở kết hợp trinh thám, ra mắt toàn cầu 14/12/2026 trên PC, PS5, iOS và Android.",
+    "seoKeywords": "Silver Palace, Bạch Ngân Chi Thành, tải Silver Palace, tải game Silver Palace, game nhập vai, Elementa",
+    "seoTitle": "Silver Palace (Bạch Ngân Chi Thành) | 9Gate",
+    "slug": "silver-palace",
+    "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs",
+    "website": "https://silverpalace.elementagames.com"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgeTGM6TdvdjM1Aym_2ByLhiRBKpZvTZ1ThcO06Gn3_qmn3Bz9SJUBcid_69UMvxaTrKcYLXGTROidys3cX5g9bsuq6-99kRZeptNTZGshCzPTE65W0Vm2To-Zqnvx8h7x8v8DlwHrIpQrBIVtAhJiAAdiwb3WZRYlF0mIu4gMpoBehaqtFFdyl8YOc6s/s1600/scissor-seven-cover.webp",
+    "description": "Scissor Seven: Shadow Clash (tên Trung Quốc: Ngũ Lục Thất: Ám Ảnh Giao Phong) là game hành động nhập vai pixel cuộn ngang chính thức đầu tiên của IP anime Ngũ Lục Thất, do Ajeeyoo Games phát triển, ra mắt tại Trung Quốc ngày 9/12/2026 trên iOS và Android. Người chơi điều khiển Thất, thợ cắt tóc mất trí nhớ kiêm sát thủ, chiến đấu bằng kéo bay trên đảo Gà, với cốt truyện gốc cùng các hoạt động mô phỏng như trồng trọt và đời sống thường nhật. Bản quốc tế chưa được công bố.",
+    "genre": "Hành động, Nhập vai",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjR7TSKu5HoU8uCJAsdFDDzPb6CEPeY6p-6yVtpLxoX2cZ4K5Sj8Tnt4fvPehyphenhyphenkWZuMHUhniOXLaMIU237UWHceDI7mundVQJHVSmfviTe29Lh8BwCPQ9cBl14i_bxKCtSoIoIqIJvzjdyualk5Qq_dw3FKixW8UQvvWJ69olenrrbwrq_Q9qnE76hD7Z4/s1600/scissor-seven-icon.webp",
+    "name": "Scissor Seven: Shadow Clash",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "publisher": "Ajeeyoo Games",
+    "rating": 8.5,
+    "seoDescription": "Scissor Seven: Shadow Clash (Ngũ Lục Thất: Ám Ảnh Giao Phong) — game hành động nhập vai pixel của Ajeeyoo Games, ra mắt Trung Quốc 9/12/2026 trên iOS và Android.",
+    "seoKeywords": "Scissor Seven: Shadow Clash, Ngũ Lục Thất: Ám Ảnh Giao Phong, tải Scissor Seven, game hành động, Ajeeyoo Games",
+    "seoTitle": "Scissor Seven: Shadow Clash (Ngũ Lục Thất: Ám Ảnh Giao Phong) | 9Gate",
+    "slug": "scissor-seven-shadow-clash",
+    "trailer": "",
+    "website": "https://www.taptap.cn/app/730107"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjp11Ezx5ZzTqBgyPldm6YVRqLuFB8xUlI8GvbjFTdD78FNCeOd9dIkjtbSo3OPCaYSrI4Udu1UaE3AOqeVPTf5RhjN6yGl-FViNW57Dg1y8KSUHtk3HBYEVY6rnW2vp0giRQFlpVLf_nuBXafODqU2me_1k6w6NzwVtxjGjgA-QeZMjmXzUPrjt7lUZYc/s1600/hidden-ones-cover.webp",
+    "description": "The Hidden Ones (tên Trung Quốc: Dị Nhân Chi Hạ) là game hành động đối kháng 3D miễn phí do Morefun Studios (Tencent) phát triển, chuyển thể từ manhua/anime Nhất Nhân Chi Hạ, ra mắt tại Trung Quốc ngày 17/12/2026 trên PC, iOS và Android. Người chơi nhập vai các dị nhân như Trương Sở Lam, Phùng Bảo Bảo và Vương Dã, chiến đấu 1v1 theo chuẩn esports và phiêu lưu PvE trong thế giới võ hiệp pha Đạo giáo và âm dương. Game đã có hơn 40 triệu lượt đăng ký trước; bản toàn cầu chưa được công bố ngày ra mắt.",
+    "genre": "Hành động, Đối kháng",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggtXJvrRqLca9IwH6uVqOS0wWSO3AcgC4nTAQC6eHU3yD41APRJj8sIEtb-SbLU1ETDlw9FzbXr08YvvMnpE9cd99eTGWJPS6Pqq8blxnACpxgJHdCNoET0QMreoD67b46bE2RUErB-18i_bWMVgBuqnce37EXDlbl1UhyphenhyphenUPa15VTd4AOMFgbkNIrBpaM/s1600/hidden-ones-icon.webp",
+    "name": "The Hidden Ones",
+    "platforms": [
+      "PC",
+      "iOS",
+      "Android"
+    ],
+    "publisher": "Tencent",
+    "rating": 8.6,
+    "seoDescription": "The Hidden Ones (Dị Nhân Chi Hạ) — game hành động đối kháng 3D của Morefun Studios, ra mắt Trung Quốc 17/12/2026 trên PC, iOS và Android.",
+    "seoKeywords": "The Hidden Ones, Dị Nhân Chi Hạ, tải The Hidden Ones, tải game The Hidden Ones, game đối kháng, Tencent",
+    "seoTitle": "The Hidden Ones (Dị Nhân Chi Hạ) | 9Gate",
+    "slug": "the-hidden-ones",
+    "trailer": "https://www.youtube.com/watch?v=jkq88Hl1YOw",
+    "website": "https://playthehiddenones.com"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfrnN2LyZgsCJCFWrwC4znzQ5JgUF9z8eeFEYw_yDBP5HLzZoljX371xhP8F6H2pBd8whf2vpkfOVw3ArBj81-ckdE-3xyImjgFj4yw6OB6kw4HOrFEYgxR_V3BbCERArMBa5vOIY4Pd4jJfIN757cZKyBTn_GO2gqjNIj50ptPJ54Qa3Fy_mkGzg9ORk/s1600/newhome-cover.webp",
+    "description": "Don't Starve: Newhome (tên Trung Quốc: Cơ Khốn Hoang Dã) là bản mobile chính thức của Don't Starve Together do Tencent phát triển với bản quyền của Klei Entertainment, ra mắt tại Trung Quốc ngày 24/11/2026 trên iOS và Android. Game sinh tồn sandbox nhiều người chơi giữ nguyên công thức quen thuộc: thu thập tài nguyên, chế tạo, xây dựng căn cứ và sống sót qua màn đêm giữa thế giới hoang dã đầy quái vật. Điểm TapTap hiện tại là 7.5; bản quốc tế chưa được công bố.",
+    "genre": "Sinh tồn, Sandbox",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBPMvMlnv0jd41x-nHKDGvuFhpc3FkAD_94N0a4i4AqONNQkHHVzPKmHRDKlY08O9eUvEsLcpXNZvZVwcQJ1aoWBf2opJiVhUmE5i_TTwOXMxtF2S6dnBuRrrDB99ynK5v1jaC7HwQ3YbuePO6Oq4k8jdNOEa7aO0rpjBOxfAe1wLsHrZjF4uIQvLHisA/s1600/newhome-icon.webp",
+    "name": "Don't Starve: Newhome",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "publisher": "Tencent",
+    "rating": 7.9,
+    "seoDescription": "Don't Starve: Newhome (Cơ Khốn Hoang Dã) — bản mobile chính thức của Don't Starve Together, ra mắt Trung Quốc 24/11/2026 trên iOS và Android.",
+    "seoKeywords": "Don't Starve: Newhome, Cơ Khốn Hoang Dã, tải Don't Starve Newhome, game sinh tồn, Tencent",
+    "seoTitle": "Don't Starve: Newhome (Cơ Khốn Hoang Dã) | 9Gate",
+    "slug": "don-t-starve-newhome",
+    "trailer": "",
+    "website": "https://www.taptap.cn/app/194039"
   }
 ]
