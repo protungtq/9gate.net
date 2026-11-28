@@ -1271,6 +1271,10 @@
     "trailer": "https://www.youtube.com/watch?v=uUIYS9B_F6E",
     "description": "Legends Of Glory là game thuộc thể loại MOBA lấy đề tài Tây Du với cơ chế chiến đấu 5vs5 như các tựa game MOBA thông thường.",
     "website": "",
+    "rating": 8.5,
+    "android": "https://sg-apk.cache.jj.cn/sgyxpkg/release/android/guanf/legendsofglory.apk",
+    "ios": "https://jj.cn",
+    "trailerType": "gameplay",
     "legacy": {
       "id": "1585",
       "sourcePath": "/game/cn/legends-of-glory-1585.html",
@@ -1283,8 +1287,9 @@
         "https://i.postimg.cc/HkDyxLKC/9gate-db5884123878c7944ba384.jpg"
       ]
     },
-    "trailerType": "gameplay",
-    "provisionalRating": 7.9
+    "seoTitle": "Legends Of Glory - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Legends Of Glory là game thuộc thể loại MOBA lấy đề tài Tây Du với cơ chế chiến đấu 5vs5 như các tựa game MOBA thông thường.",
+    "seoKeywords": "Legends Of Glory, tải Legends Of Glory, Nước Ngoài, MOBA"
   },
   {
     "slug": "dau-pha-thuong-khung-mobile",
@@ -48037,7 +48042,7 @@
       "PC"
     ],
     "publisher": "Team Cherry",
-    "rating": 8.0,
+    "rating": 8,
     "slug": "radio-rain",
     "trailer": "https://www.youtube.com/watch?v=X_5kv6wkU7Q",
     "website": "https://store.steampowered.com/app/4960150/Radio_Rain/"
