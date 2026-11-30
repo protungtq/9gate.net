@@ -9,7 +9,7 @@ export default {
         tap: 'rgb(var(--gate-accent) / <alpha-value>)',
       },
       fontFamily: {
-        sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+        sans: ['"Noto Sans Display"', 'system-ui', 'sans-serif'],
       },
     },
   },
