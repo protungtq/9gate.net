@@ -1,21 +1,15 @@
-import { selectFeatured } from '../lib/featured.js';
 import { sample } from '../lib/sample';
 
 const hero = document.querySelector<HTMLElement>('#hero');
 if (hero) {
   const candidates = [...hero.querySelectorAll<HTMLAnchorElement>('[data-slide]')].map((slide) => ({
     slug: slide.dataset.slide!,
-    postAt: Number(slide.dataset.postAt),
-    starts: Number(slide.dataset.starts),
-    ends: Number(slide.dataset.ends),
     slide,
   }));
   const dots = new Map([...hero.querySelectorAll<HTMLButtonElement>('[data-dot]')].map((dot) => [dot.dataset.dot!, dot]));
   const playlist = new Map([...hero.querySelectorAll<HTMLButtonElement>('[data-pl]')].map((button) => [button.dataset.pl!, button]));
-  let visible = candidates;
   let active = '';
   let rotation: number | undefined;
-  let expiration: number | undefined;
 
   function show(slug: string) {
     active = slug;
@@ -48,37 +42,11 @@ if (hero) {
 
   function restart() {
     window.clearInterval(rotation);
-    if (visible.length < 2 || !hero || (canHover && hero.matches(':hover'))) return;
+    if (candidates.length < 2 || document.hidden || !hero || (canHover && hero.matches(':hover'))) return;
     rotation = window.setInterval(() => {
-      const index = visible.findIndex(({ slug }) => slug === active);
-      show(visible[(index + 1) % visible.length].slug);
+      const index = candidates.findIndex(({ slug }) => slug === active);
+      show(candidates[(index + 1) % candidates.length].slug);
     }, 10_000);
-  }
-
-  function refresh() {
-    if (!hero) return;
-    const now = Date.now();
-    visible = selectFeatured(candidates, now);
-    const shown = new Set(visible.map(({ slug }) => slug));
-    hero.hidden = !visible.length;
-    for (const { slug, slide } of candidates) {
-      const hidden = !shown.has(slug);
-      slide.hidden = hidden;
-      dots.get(slug)!.hidden = hidden;
-      playlist.get(slug)!.hidden = hidden;
-    }
-    for (const { slug } of visible) {
-      const dot = dots.get(slug)!;
-      const button = playlist.get(slug)!;
-      dot.parentElement!.append(dot);
-      button.parentElement!.append(button);
-    }
-    show(shown.has(active) ? active : visible[0]?.slug || '');
-    restart();
-
-    window.clearTimeout(expiration);
-    const next = Math.min(...candidates.flatMap(({ starts, ends }) => [starts, ends]).filter((time) => time > now));
-    if (Number.isFinite(next)) expiration = window.setTimeout(refresh, Math.min(next - now, 2_147_483_647));
   }
 
   for (const [slug, button] of [...dots, ...playlist]) {
@@ -96,8 +64,8 @@ if (hero) {
     const SWIPE_MIN = 50;
 
     const step = (dir: 1 | -1) => {
-      const index = visible.findIndex(({ slug }) => slug === active);
-      const next = visible[(index + dir + visible.length) % visible.length];
+      const index = candidates.findIndex(({ slug }) => slug === active);
+      const next = candidates[(index + dir + candidates.length) % candidates.length];
       if (next) { show(next.slug); restart(); }
     };
 
@@ -130,9 +98,10 @@ if (hero) {
     hero.addEventListener('mouseenter', () => window.clearInterval(rotation));
     hero.addEventListener('mouseleave', restart);
   }
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) refresh(); });
-  window.addEventListener('pageshow', refresh);
-  refresh();
+  document.addEventListener('visibilitychange', restart);
+  window.addEventListener('pageshow', restart);
+  if (candidates.length) show(candidates[0].slug);
+  restart();
 }
 
 type Pick = {
