@@ -30,9 +30,8 @@ if (hero) {
       dot.classList.toggle('bg-black/20', !on);
       dot.classList.toggle('dark:bg-white/30', !on);
       const button = playlist.get(candidate)!;
-      button.setAttribute('aria-pressed', String(on));
-      for (const cls of ['bg-tap/10', 'ring-1', 'ring-inset', 'ring-tap/35']) button.classList.toggle(cls, on);
-      for (const cls of ['hover:bg-black/5', 'dark:hover:bg-white/5']) button.classList.toggle(cls, !on);
+      if (on && document.activeElement === button) slide.focus({ preventScroll: true });
+      button.hidden = on;
     }
   }
 
@@ -42,7 +41,7 @@ if (hero) {
 
   function restart() {
     window.clearInterval(rotation);
-    if (candidates.length < 2 || document.hidden || !hero || (canHover && hero.matches(':hover'))) return;
+    if (candidates.length < 2 || document.hidden || !hero || hero.matches(':focus-within') || (canHover && hero.matches(':hover'))) return;
     rotation = window.setInterval(() => {
       const index = candidates.findIndex(({ slug }) => slug === active);
       show(candidates[(index + 1) % candidates.length].slug);
@@ -98,6 +97,8 @@ if (hero) {
     hero.addEventListener('mouseenter', () => window.clearInterval(rotation));
     hero.addEventListener('mouseleave', restart);
   }
+  hero.addEventListener('focusin', restart);
+  hero.addEventListener('focusout', () => window.setTimeout(restart));
   document.addEventListener('visibilitychange', restart);
   window.addEventListener('pageshow', restart);
   if (candidates.length) show(candidates[0].slug);
