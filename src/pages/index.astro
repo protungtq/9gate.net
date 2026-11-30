@@ -281,14 +281,14 @@ const jsonLd = [
     inset: -2.25rem 0 0;
     z-index: -1;
     pointer-events: none;
-    background: linear-gradient(to bottom, transparent, rgb(12 10 16 / 80%) 2.25rem, rgb(8 7 12 / 94%));
+    background: linear-gradient(to bottom, transparent, rgb(12 10 16 / 50%) 2.25rem, rgb(8 7 12 / 68%));
   }
   @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
     .hero-caption::before {
-      -webkit-backdrop-filter: blur(8px);
-      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(4px);
+      backdrop-filter: blur(4px);
       mask-image: linear-gradient(to bottom, transparent, black 2.25rem);
-      background: linear-gradient(to bottom, rgb(12 10 16 / 80%), rgb(8 7 12 / 94%));
+      background: linear-gradient(to bottom, rgb(12 10 16 / 50%), rgb(8 7 12 / 68%));
     }
   }
   .hero-summary { display: none; }
