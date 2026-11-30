@@ -1,0 +1,188 @@
+---
+interface Props {
+  placement: 'top' | 'bottom';
+}
+
+const { placement } = Astro.props;
+---
+
+{placement === 'top' ? (
+  <div class="article-actions article-actions-top" role="group" aria-label="Công cụ đọc bài">
+    <div class="font-controls" role="group" aria-label="Cỡ chữ nội dung">
+      <button type="button" data-action="smaller" aria-label="Giảm cỡ chữ">A−</button>
+      <button type="button" data-action="larger" aria-label="Tăng cỡ chữ">A+</button>
+    </div>
+    <button type="button" data-action="save" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4z"/></svg>
+      <span>Lưu bài</span>
+    </button>
+    <button type="button" data-action="copy">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 13.5l4-4m-6.5 2.3L5 14.3a3.3 3.3 0 0 0 4.7 4.7l2.5-2.5m-.4-9L14.3 5A3.3 3.3 0 0 1 19 9.7l-2.5 2.5"/></svg>
+      <span>Chép link</span>
+    </button>
+    <span class="sr-only" role="status"></span>
+  </div>
+) : (
+  <div class="article-actions article-actions-bottom" role="group" aria-label="Tương tác với bài viết">
+    <div class="reaction">
+      <button type="button" class="heart" data-action="heart" aria-pressed="false" aria-label="Thả tim" title="Số tim minh họa trên thiết bị này">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.8 5.7a5 5 0 0 0-7 0L12 7.5l-1.8-1.8a5 5 0 0 0-7 7L12 21l8.8-8.3a5 5 0 0 0 0-7z"/></svg>
+        <span data-count></span>
+      </button>
+      <span class="muted">Thả tim nếu bài viết hữu ích!</span>
+    </div>
+    <button type="button" data-action="share">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></svg>
+      <span>Chia sẻ bài viết</span>
+    </button>
+    <span class="sr-only" role="status"></span>
+  </div>
+)}
+
+<script>
+  const fontSizes = [15, 16, 17, 18, 19, 20, 21, 22];
+  const defaultSize = 17;
+  const fontKey = 'article-actions:font-size';
+  const article = document.querySelector<HTMLElement>('article[data-reader-article]');
+  const body = article?.querySelector<HTMLElement>('.article-body');
+
+  function read(key: string) {
+    try { return localStorage.getItem(key); } catch { return null; }
+  }
+
+  function write(key: string, value: string) {
+    try { localStorage.setItem(key, value); } catch { /* Keep the current UI usable. */ }
+  }
+
+  if (article && body) {
+    const storageKey = 'article-actions:' + article.dataset.readerArticle;
+    const savedSize = Number(read(fontKey));
+    let fontIndex = fontSizes.indexOf(fontSizes.includes(savedSize) ? savedSize : defaultSize);
+    let saved = read(storageKey + ':saved') === '1';
+    let liked = read(storageKey + ':liked') === '1';
+    const storedCount = Number(read(storageKey + ':count'));
+    const initialCount = storedCount || 5 + Math.floor(Math.random() * 31);
+    if (!storedCount) write(storageKey + ':count', String(initialCount));
+
+    const button = (action: string) => article.querySelector<HTMLButtonElement>(`[data-action="${action}"]`)!;
+    const smaller = button('smaller');
+    const larger = button('larger');
+    const save = button('save');
+    const heart = button('heart');
+    const count = heart.querySelector<HTMLElement>('[data-count]')!;
+    const url = new URL(location.pathname, location.origin).href;
+    const title = article.querySelector('h1')?.textContent?.trim() || document.title;
+
+    function updateFont() {
+      body!.style.setProperty('--article-body-size', `${fontSizes[fontIndex]}px`);
+      smaller.disabled = fontIndex === 0;
+      larger.disabled = fontIndex === fontSizes.length - 1;
+    }
+
+    function updateSave() {
+      save.setAttribute('aria-pressed', String(saved));
+      save.querySelector('span')!.textContent = saved ? 'Đã lưu' : 'Lưu bài';
+    }
+
+    function updateHeart() {
+      const displayedCount = initialCount + Number(liked);
+      heart.setAttribute('aria-pressed', String(liked));
+      heart.setAttribute('aria-label', `${liked ? 'Bỏ tim' : 'Thả tim'}. ${displayedCount} tim minh họa`);
+      count.textContent = String(displayedCount);
+    }
+
+    function notify(button: HTMLButtonElement, message: string) {
+      const status = button.closest('.article-actions')?.querySelector('[role="status"]');
+      if (status) status.textContent = message;
+    }
+
+    async function copy(button: HTMLButtonElement) {
+      try {
+        await navigator.clipboard.writeText(url);
+        const label = button.querySelector('span')!;
+        const original = label.dataset.original || label.textContent || '';
+        label.dataset.original = original;
+        label.textContent = 'Đã chép link';
+        window.setTimeout(() => { label.textContent = original; }, 1600);
+        notify(button, 'Đã chép liên kết bài viết.');
+      } catch {
+        window.prompt('Sao chép liên kết bài viết', url);
+      }
+    }
+
+    for (const [control, step] of [[smaller, -1], [larger, 1]] as const) {
+      control.addEventListener('click', () => {
+        fontIndex += step;
+        updateFont();
+        write(fontKey, String(fontSizes[fontIndex]));
+        notify(control, `Cỡ chữ ${fontSizes[fontIndex]} pixel.`);
+      });
+    }
+
+    save.addEventListener('click', () => {
+      saved = !saved;
+      write(storageKey + ':saved', saved ? '1' : '0');
+      updateSave();
+    });
+    heart.addEventListener('click', () => {
+      liked = !liked;
+      write(storageKey + ':liked', liked ? '1' : '0');
+      updateHeart();
+    });
+    const copyButton = button('copy');
+    copyButton.addEventListener('click', () => copy(copyButton));
+    const shareButton = button('share');
+    shareButton.addEventListener('click', async () => {
+      if (navigator.share) {
+        try {
+          await navigator.share({ title, url });
+          return;
+        } catch (error) {
+          if (error instanceof DOMException && error.name === 'AbortError') return;
+        }
+      }
+      await copy(shareButton);
+    });
+
+    updateFont();
+    updateSave();
+    updateHeart();
+  }
+</script>
+
+<style>
+  .article-actions, .reaction, .font-controls { display: flex; align-items: center; }
+  .article-actions { flex-wrap: wrap; gap: .5rem; font-size: .8125rem; }
+  .article-actions-top { margin-bottom: 1rem; }
+  .article-actions-bottom {
+    justify-content: space-between;
+    row-gap: .75rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--gate-border);
+  }
+  .reaction { gap: .625rem; }
+  .article-actions button, .font-controls {
+    color: inherit;
+    border: 1px solid var(--gate-border);
+    border-radius: .65rem;
+    background: var(--gate-inset);
+  }
+  .article-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+    min-height: 2.5rem;
+    padding: 0 .65rem;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  .font-controls button { border: 0; border-radius: 0; background: transparent; }
+  .font-controls button + button { border-left: 1px solid var(--gate-border); }
+  .article-actions button:disabled { opacity: .4; cursor: default; }
+  .article-actions button:hover:not(:disabled), .article-actions button[aria-pressed="true"] { color: var(--gate-accent, currentColor); filter: brightness(.92); }
+  .article-actions svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+  .article-actions .heart { color: #d52f59; font-variant-numeric: tabular-nums; }
+  .heart[aria-pressed="true"] svg { fill: currentColor; }
+</style>

@@ -133,12 +133,12 @@ const jsonLd = [
       </div>
       <div class="hidden lg:flex flex-col justify-between gap-2 min-w-0">
           {heroPosts.map((post) => (
-            <button type="button" hidden={post.slug === activeSlug} data-pl={post.slug} class="hero-pl flex w-full flex-1 items-center gap-3 rounded-xl border border-[var(--gate-border)] p-2 text-left transition hover:bg-black/5 dark:hover:bg-white/5">
-              <span class="w-[38%] aspect-[16/10] rounded-lg overflow-hidden relative shrink-0 block">
+            <button type="button" hidden={post.slug === activeSlug} data-pl={post.slug} title={post.title} class="hero-pl flex w-full flex-1 items-center gap-3 rounded-xl border border-[var(--gate-border)] p-2 text-left transition hover:bg-black/5 dark:hover:bg-white/5">
+              <span class="w-[46%] aspect-video rounded-lg overflow-hidden relative shrink-0 block">
                 {heroArt(post) && <img src={heroArt(post)} alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />}
               </span>
               <span class="min-w-0 flex-1">
-                <span class="block font-bold line-clamp-2">{post.title}</span>
+                <span class="block text-sm font-bold leading-snug line-clamp-2">{post.title}</span>
                 <span class="block text-xs muted mt-1 truncate">{[post.tag, post.timeText, post.dateText].filter(Boolean).join(' · ')}</span>
               </span>
             </button>

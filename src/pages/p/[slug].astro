@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import NewsRow from '../../components/NewsRow.astro';
+import ArticleActions from '../../components/ArticleActions.astro';
 import ArticleSidebar from '../../components/ArticleSidebar.astro';
 import { getCollection, render } from 'astro:content';
 import games from '../../data/games.json';
@@ -142,7 +143,8 @@ const jsonLd = [
 
     <div class="content-grid">
       <div class="min-w-0">
-        <article class="post-panel p-4 sm:p-8">
+        <article class="post-panel p-4 sm:p-8" data-reader-article={selfSlug}>
+          <ArticleActions placement="top" />
           <div class="flex flex-wrap items-center gap-2">
             <span class={`text-[11px] font-bold text-white rounded px-1.5 py-0.5 ${badge}`}>{tagText}</span>
             {published && <time class="text-sm muted" datetime={published}>{dateText}</time>}
@@ -181,6 +183,7 @@ const jsonLd = [
               ))}
             </ul>
           )}
+          <ArticleActions placement="bottom" />
         </article>
 
         {morePosts.length > 0 && (

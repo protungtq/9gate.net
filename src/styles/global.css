@@ -273,7 +273,8 @@
 
 /* Nội dung bài viết (Markdown render) */
 .article-body {
-  @apply text-[17px] leading-8;
+  font-size: var(--article-body-size, 17px);
+  line-height: 1.88;
   overflow-wrap: anywhere;
 }
 .article-body p {
