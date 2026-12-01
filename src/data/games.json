@@ -48584,5 +48584,40 @@
     "slug": "jurassic-world-evolution-3",
     "trailer": "https://www.youtube.com/watch?v=fC-FgGC5dmU",
     "website": "https://www.jurassicworldevolution.com"
+  },
+  {
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/c1hfpPkr/kirby-cover-750.webp",
+    "description": "Kirby and the World Beyond là game hành động, phiêu lưu 3D trên Nintendo Switch 2, do HAL Laboratory phát triển và Nintendo phát hành. Xem trailer để hình dung lối chơi.",
+    "genre": "Hành động, Phiêu lưu",
+    "icon": "https://i.postimg.cc/L6sj2vG2/kirby-icon-250.webp",
+    "name": "Kirby and the World Beyond",
+    "platforms": "Nintendo Switch 2",
+    "publisher": "Nintendo",
+    "rating": 8.6,
+    "seoDescription": "Kirby and the World Beyond ra mắt 4/3/2027 trên Nintendo Switch 2, giá 69,99 USD bản số, 79,99 USD bản vật lý dạng game-key card, kèm Joy-Con 2 Kirby Edition.",
+    "seoKeywords": "Kirby and the World Beyond, Kirby and the World Beyond Nintendo Switch 2, Kirby 3D, game Kirby mới",
+    "seoTitle": "Kirby and the World Beyond – Hành động, Phiêu lưu trên Nintendo Switch 2",
+    "slug": "kirby-and-the-world-beyond",
+    "trailer": "https://www.youtube.com/watch?v=o0PrjF7u8ow",
+    "website": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
+  },
+  {
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/X7v94xtn/lufia-cover.webp",
+    "description": "Lufia I & II: The Sinistrals Saga là bộ sưu tập nhập vai gồm 2 game cổ điển trên PS5, Switch 2, Switch và PC, do TAITO phát triển và Clear River Games phát hành. Xem trailer để hình dung lối chơi.",
+    "genre": "Nhập vai",
+    "icon": "https://i.postimg.cc/sD25sKbD/lufia-icon-250.webp",
+    "name": "Lufia I & II: The Sinistrals Saga",
+    "pcDownload": "https://store.steampowered.com/app/4027620/",
+    "platforms": "PlayStation 5, Nintendo Switch 2, Nintendo Switch, PC",
+    "publisher": "Clear River Games",
+    "rating": 8.3,
+    "seoDescription": "Lufia I & II: The Sinistrals Saga ra mắt 22/4/2027 trên PS5, Switch 2, Switch và PC, gom 2 game RPG cổ điển Lufia (1993) và Lufia II (1995).",
+    "seoKeywords": "Lufia I & II: The Sinistrals Saga, Lufia I & II: The Sinistrals Saga PS5, Lufia I & II: The Sinistrals Saga PC, Lufia remake",
+    "seoTitle": "Lufia I & II: The Sinistrals Saga – Nhập vai trên PS5, Switch 2, Switch, PC",
+    "slug": "lufia-i-ii-the-sinistrals-saga",
+    "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s",
+    "website": "https://www.taito.co.jp/en/lufia"
   }
 ]
