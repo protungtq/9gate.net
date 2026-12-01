@@ -7,6 +7,11 @@
 //   xuất hiện nhiều nhất trong nhóm.
 
 export const POST_PAGE_SIZE = 12;
+export const TAG_DIRECTORY_PAGE_SIZE = 20;
+
+export function tagDirectoryPagePath(page: number) {
+  return page === 1 ? '/tags/' : `/tags/danh-sach/trang-${page}/`;
+}
 
 export interface TagPost {
   slug: string;

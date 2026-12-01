@@ -1,0 +1,88 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Pagination from '../../components/Pagination.astro';
+import { getCollection } from 'astro:content';
+import { groupPostsByTag, mapPost, sortPosts, tagDirectoryPagePath, TAG_DIRECTORY_PAGE_SIZE } from '../../lib/tags';
+import { breadcrumbSchema } from '../../lib/seo';
+
+export async function getStaticPaths() {
+  const posts = sortPosts((await getCollection('posts')).map(({ id, data }) => mapPost(id, data)));
+  const groups = groupPostsByTag(posts);
+  const totalPages = Math.max(1, Math.ceil(groups.length / TAG_DIRECTORY_PAGE_SIZE));
+  return Array.from({ length: totalPages }, (_, index) => ({
+    params: { directory: index ? tagDirectoryPagePath(index + 1).slice('/tags/'.length, -1) : undefined },
+    props: {
+      tags: groups.slice(index * TAG_DIRECTORY_PAGE_SIZE, (index + 1) * TAG_DIRECTORY_PAGE_SIZE),
+      currentPage: index + 1,
+      totalPages,
+    },
+  }));
+}
+
+const { tags, currentPage, totalPages } = Astro.props;
+const heading = 'Chủ đề bài viết';
+const title = currentPage === 1 ? 'Chủ đề và từ khóa game' : `Chủ đề và từ khóa game – Trang ${currentPage}`;
+const jsonLd = breadcrumbSchema(Astro.site ?? Astro.url, [
+  { name: 'Cập nhật mới', path: '/cap-nhat/' },
+  { name: heading, path: tagDirectoryPagePath(1) },
+  ...(currentPage > 1 ? [{ name: `Trang ${currentPage}`, path: tagDirectoryPagePath(currentPage) }] : []),
+]);
+---
+
+<Layout title={title} description="Tìm bài viết trên 9Gate theo chủ đề: tên game, thể loại, nhà phát hành, hướng dẫn và bản cập nhật." jsonLd={jsonLd}>
+  <section class="content-panel mt-6" aria-labelledby="topic-directory">
+    <h1 id="topic-directory" class="text-3xl font-extrabold">{heading}</h1>
+    {tags.length > 0 ? (
+      <ul class="tag-cloud mt-5">
+        {tags.map((tag) => (
+          <li>
+            <a class:list={['cloud-tag', { 'cloud-tag-medium': tag.posts.length >= 2, 'cloud-tag-large': tag.posts.length >= 5 }]} href={`/tags/${tag.slug}/`}>
+              <span class="cloud-tag-label">{tag.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    ) : <p class="muted mt-4">Chưa có chủ đề bài viết.</p>}
+    <Pagination
+      label="Phân trang chủ đề bài viết"
+      currentPage={currentPage}
+      totalPages={totalPages}
+      previousHref={currentPage > 1 ? tagDirectoryPagePath(currentPage - 1) : undefined}
+      nextHref={currentPage < totalPages ? tagDirectoryPagePath(currentPage + 1) : undefined}
+    />
+  </section>
+</Layout>
+
+<style>
+  .tag-cloud {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .65rem;
+  }
+  .tag-cloud li { max-width: 100%; }
+  .cloud-tag {
+    display: inline-flex;
+    max-width: 100%;
+    min-height: 2.75rem;
+    align-items: center;
+    padding: .4rem .8rem;
+    border: 1px solid var(--gate-border);
+    border-radius: 999px;
+    background: var(--gate-inset);
+    font-weight: 650;
+    line-height: 1.25;
+    transition: border-color .15s, color .15s;
+  }
+  .cloud-tag-medium { font-size: 1.075rem; }
+  .cloud-tag-large {
+    font-size: 1.25rem;
+    font-weight: 750;
+    color: rgb(var(--gate-accent));
+  }
+  .cloud-tag-label { min-width: 0; overflow-wrap: anywhere; }
+  .cloud-tag:hover, .cloud-tag:focus-visible {
+    border-color: rgb(var(--gate-accent));
+    color: rgb(var(--gate-accent));
+  }
+</style>

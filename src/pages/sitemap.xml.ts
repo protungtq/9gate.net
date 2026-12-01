@@ -4,7 +4,7 @@ import games from '../data/games.json';
 import { categoryPagePath, gameCategoryPaths } from '../lib/gameCategory';
 import { gameImage, latestPostImageMap } from '../lib/gameArt';
 import { absoluteImage } from '../lib/seo';
-import { groupPostsByTag, mapPost, sortPosts, POST_PAGE_SIZE } from '../lib/tags';
+import { groupPostsByTag, mapPost, sortPosts, tagDirectoryPagePath, POST_PAGE_SIZE, TAG_DIRECTORY_PAGE_SIZE } from '../lib/tags';
 
 export const prerender = true;
 
@@ -24,12 +24,15 @@ export const GET: APIRoute = async ({ site, url }) => {
       .map(({ props }) => categoryPagePath(category, props.currentPage, props.activeFilter)),
   ));
 
+  const tagGroups = groupPostsByTag(postView);
+  const tagDirectoryPages = Math.max(1, Math.ceil(tagGroups.length / TAG_DIRECTORY_PAGE_SIZE));
+
   type Entry = { path: string; image?: string };
   const entries: Entry[] = [
     { path: '/' },
     { path: '/dieu-khoan/' },
     { path: '/chinh-sach-bao-mat/' },
-    { path: '/tags/' },
+    ...Array.from({ length: tagDirectoryPages }, (_, index) => ({ path: tagDirectoryPagePath(index + 1) })),
     ...categories.flat().map((path) => ({ path })),
     ...Array.from({ length: Math.max(1, Math.ceil(posts.length / POST_PAGE_SIZE)) }, (_, index) => ({
       path: index === 0 ? '/cap-nhat/' : `/cap-nhat/${index + 1}/`,
@@ -42,7 +45,7 @@ export const GET: APIRoute = async ({ site, url }) => {
       path: `/p/${post.slug}/`,
       image: post.image || gameImage(gameBySlug.get(post.gameSlug)),
     })),
-    ...groupPostsByTag(postView).flatMap((group) =>
+    ...tagGroups.flatMap((group) =>
       Array.from({ length: Math.ceil(group.posts.length / POST_PAGE_SIZE) }, (_, index) => ({
         path: `/tags/${group.slug}/${index === 0 ? '' : `${index + 1}/`}`,
       })),
