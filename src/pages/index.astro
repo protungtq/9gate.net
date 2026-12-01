@@ -139,7 +139,7 @@ const jsonLd = [
               aria-hidden={post.slug !== activeSlug ? "true" : undefined}
               tabindex={post.slug === activeSlug ? undefined : -1}
             >
-              {heroArt(post) && <img src={heroArt(post)} alt="" class="absolute inset-0 w-full h-full object-cover" loading={post.slug === activeSlug ? 'eager' : 'lazy'} fetchpriority={post.slug === activeSlug ? 'high' : undefined} />}
+              {heroArt(post) && <img src={heroArt(post)} alt="" title={post.title} class="absolute inset-0 w-full h-full object-cover" loading={post.slug === activeSlug ? 'eager' : 'lazy'} fetchpriority={post.slug === activeSlug ? 'high' : undefined} />}
               <div class="hero-caption absolute inset-x-0 bottom-0 p-3.5 sm:p-5 xl:p-7">
                 <h2 class="line-clamp-2 text-lg leading-tight sm:text-2xl xl:text-4xl font-extrabold">{post.title}</h2>
                 {post.description && <p class="hero-summary mt-1.5 max-w-2xl text-sm xl:text-lg font-semibold text-white/90">{post.description}</p>}
@@ -161,7 +161,7 @@ const jsonLd = [
           {heroPosts.map((post) => (
             <button type="button" hidden={post.slug === activeSlug} data-pl={post.slug} title={post.title} class="hero-pl flex w-full flex-1 items-center gap-3 rounded-xl border border-[var(--gate-border)] p-2 text-left transition hover:bg-black/5 dark:hover:bg-white/5">
               <span class="w-[46%] aspect-video rounded-lg overflow-hidden relative shrink-0 block">
-                {heroArt(post) && <img src={heroArt(post)} alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />}
+                {heroArt(post) && <img src={heroArt(post)} alt="" title={post.title} loading="lazy" class="absolute inset-0 w-full h-full object-cover" />}
               </span>
               <span class="min-w-0 flex-1">
                 <span class="block text-sm font-bold leading-snug line-clamp-2">{post.title}</span>

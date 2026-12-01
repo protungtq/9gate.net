@@ -13,7 +13,7 @@ const thumb = post.image || gameImage(game, postImg);
 >
   <div class="news-thumb relative aspect-video w-32 max-w-[36%] shrink-0 self-start overflow-hidden rounded-sm bg-gradient-to-br from-slate-600 to-slate-900">
     {thumb ? (
-      <img src={thumb} alt="" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-center" />
+      <img src={thumb} alt="" title={post.title} loading="lazy" class="absolute inset-0 h-full w-full object-cover object-center" />
     ) : (
       <span aria-hidden="true" class="absolute inset-0 grid place-items-center text-3xl font-black text-white/40">{(post.title || 'G').charAt(0)}</span>
     )}

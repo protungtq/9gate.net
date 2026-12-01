@@ -44,7 +44,7 @@ const sections = [
                 type === 'posts' ? 'w-[4.75rem] aspect-video rounded-md' : 'size-11 rounded-[22%]',
               ]} aria-hidden="true">
                 <span data-pick-initial>{entry.t.charAt(0)}</span>
-                <img src={entry.i || undefined} alt="" loading="lazy" decoding="async"
+                <img src={entry.i || undefined} alt="" title={entry.i ? entry.t : undefined} loading="lazy" decoding="async"
                   hidden={!entry.i} class="absolute inset-0 size-full object-cover" />
               </span>
               <span class="min-w-0">

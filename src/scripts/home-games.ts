@@ -156,6 +156,7 @@ async function loadTrending(grid: HTMLElement) {
     card.dataset.rating = game.score?.toString() || '';
     image.src = game.art;
     image.alt = game.name;
+    image.title = game.name;
     card.querySelector('h3')!.textContent = game.name;
     card.querySelector('[data-card-genre]')!.textContent = game.genre || '';
     const platforms = (game.platforms || []).join(' · ');
@@ -177,6 +178,7 @@ async function loadTrending(grid: HTMLElement) {
     pick(name, images.length).forEach((game, index) => {
       images[index].src = game.art;
       images[index].alt = game.name;
+      images[index].title = game.name;
       labels[index].textContent = game.name;
     });
   }

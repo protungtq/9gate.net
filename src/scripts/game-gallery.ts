@@ -27,7 +27,9 @@ if (gallery) {
     error.hidden = true;
     zoom.disabled = true;
     image.hidden = false;
-    image.alt = links[index].querySelector('img')!.alt;
+    const thumbnail = links[index].querySelector('img')!;
+    image.alt = thumbnail.alt;
+    image.title = thumbnail.title || thumbnail.alt;
     image.src = links[index].href;
     count.textContent = `${index + 1} / ${links.length}`;
   }

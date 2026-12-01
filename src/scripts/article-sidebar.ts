@@ -56,6 +56,7 @@ async function populate(aside: HTMLElement) {
       row.querySelector('[data-pick-initial]')!.textContent = entry.t.charAt(0);
       const image = row.querySelector('img')!;
       image.hidden = !entry.i;
+      image.title = entry.i ? entry.t : "";
       if (entry.i) image.src = entry.i;
       else image.removeAttribute('src');
     });

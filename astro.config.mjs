@@ -12,6 +12,7 @@ function externalLinks() {
       'astro:build:done': async ({ dir, logger }) => {
         const site = new URL('https://9gate.net');
         let changed = 0;
+        let imageTitles = 0;
 
         for (const file of await readdir(dir, { recursive: true, withFileTypes: true })) {
           if (!file.isFile() || !file.name.endsWith('.html')) continue;
@@ -26,7 +27,17 @@ function externalLinks() {
             if (node.childNodes) nodes.push(...node.childNodes);
             if (node.content) nodes.push(node.content);
             const tag = node.sourceCodeLocation?.startTag;
-            if (node.tagName !== 'a' || !tag) continue;
+            if (!tag) continue;
+            if (node.tagName === 'img') {
+              const alt = node.attrs.find(attr => attr.name === 'alt')?.value.trim();
+              if (alt && !node.attrs.some(attr => attr.name === 'title')) {
+                const attrs = [...node.attrs, { name: 'title', value: alt }];
+                edits.push({ ...tag, opening: serializeOuter({ ...node, attrs }) });
+                imageTitles++;
+              }
+              continue;
+            }
+            if (node.tagName !== 'a') continue;
 
             const href = node.attrs.find(attr => attr.name === 'href')?.value;
             if (!href) continue;
@@ -71,9 +82,9 @@ function externalLinks() {
             offset = edit.endOffset;
           }
           await writeFile(path, parts.join('') + html.slice(offset));
-          changed += edits.length;
+          changed += edits.filter(edit => edit.opening.startsWith('<a ')).length;
         }
-        logger.info(`Updated ${changed} external links.`);
+        logger.info(`Updated ${changed} external links and added ${imageTitles} image titles.`);
       },
     },
   };
