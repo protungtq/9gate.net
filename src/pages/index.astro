@@ -79,20 +79,47 @@ const popularTags = groupPostsByTag(allPostVMs)
 
 const site = Astro.site ?? Astro.url;
 const siteUrl = new URL('/', site).href;
-const siteDescription = '9Gate là blog cá nhân về game Mobile, PC và Console. Khám phá danh mục game, thông tin nền tảng, trailer, link tải và các bài cập nhật mới.';
+const siteTitle = '9Gate – Game Mobile, PC và Console';
+const siteDescription = 'Khám phá game mobile, PC và console trên 9Gate. Xem trailer, tìm link tải và đọc bài cập nhật về game mới, sự kiện và đợt chơi thử.';
+const homepageImage = '/brand/home-share.jpg';
+const homepageImageDetails = {
+  alt: 'Logo và biểu tượng 9Gate trên nền tay cầm game tông cam đen',
+  width: 1200,
+  height: 630,
+  type: 'image/jpeg',
+};
+const websiteId = new URL('/#website', site).href;
 const publisherId = new URL('/#organization', site).href;
 const jsonLd = [
-  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': new URL('/#website', site).href,
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': websiteId,
     name: '9Gate', url: siteUrl, description: siteDescription, inLanguage: 'vi-VN', publisher: { '@id': publisherId } },
   { '@context': 'https://schema.org', '@type': 'Organization', '@id': publisherId, name: '9Gate',
     url: siteUrl, logo: new URL('/brand/9gate-legacy.png', site).href },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': new URL('/#webpage', site).href,
+    url: siteUrl,
+    name: siteTitle,
+    description: siteDescription,
+    inLanguage: 'vi-VN',
+    isPartOf: { '@id': websiteId },
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: new URL(homepageImage, site).href,
+      width: homepageImageDetails.width,
+      height: homepageImageDetails.height,
+      caption: homepageImageDetails.alt,
+    },
+  },
 ];
 ---
 
 <Layout
-  title="9Gate - Thế giới GAME của bạn"
+  title={siteTitle}
   description={siteDescription}
-  ogImage={latestPosts[0] ? heroArt(latestPosts[0]) : undefined}
+  ogImage={homepageImage}
+  ogImageDetails={homepageImageDetails}
   keywords="blog game cá nhân, game mobile, game PC, console, góc nhìn game"
   jsonLd={jsonLd}
 >
