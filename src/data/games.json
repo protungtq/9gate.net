@@ -48513,5 +48513,30 @@
     "slug": "attack-on-titan-3",
     "trailer": "https://www.youtube.com/watch?v=k7UZfOozH5Q",
     "website": "https://www.koeitecmoamerica.com/attackontitan3/us/"
+  },
+  {
+    "android": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap",
+    "category": "mobile",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz9ltXehg26q4geEI2MgHTVOatM0xYEWuVhHh6_857t-xfSdwXXt6AgyPJKqNnHwkdIvlDh4aYQhTZio31r1FAWNoyT_UpI8cP-PbKATP_-tRI0vQ5MBFFu5hMa3v1SPBvaPjGmQezj6Q3hD5iaA-rj79xQippv-qYmBtdgm8BUGr1_dwfx_x7vDjXrtg/s1600/zzz-cover-750.webp",
+    "description": "Zenless Zone Zero là game hành động nhập vai đô thị giả tưởng của HoYoverse, lấy bối cảnh thành phố New Eridu sau thảm họa Hollow. Người chơi vào vai Proxy dẫn dắt các Agent chiến đấu trong Hollow. Bản 3.4 'The Finality of the Day' ra mắt 2/12/2026 với Void Hunter Sunbringer và sự kiện hợp tác Honkai: Star Rail đưa Robin và Kafka sang New Eridu.",
+    "genre": "Hành động, Nhập vai",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhx9iBPIZ60sTf5vJGQ0UWXeLwhkOkpnU6zPGpEwfZHmhtgZ2WrArjvhg7pajVdKApJW6mdMKlIvbJdEVd6H3tQZ0TkYJCzaUK0QjI6RrGWkY2WboDMys4tzpqyZp8W5ioveNMQ_-cCucVfN21MoIRPnzxN46nsR17WqBks9cOWwvJntvPiU6qVYDORTQ/s1600/zzz-icon-check-250.webp",
+    "ios": "https://apps.apple.com/us/app/zenless-zone-zero/id1606356401",
+    "name": "Zenless Zone Zero",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "publisher": "HoYoverse",
+    "rating": 8.5,
+    "seoDescription": "Zenless Zone Zero: hành động, nhập vai; nền tảng Android, iOS, PC, PlayStation 5, Xbox Series X|S; nhà phát hành HoYoverse; trailer.",
+    "seoKeywords": "Zenless Zone Zero, tải Zenless Zone Zero, tải game Zenless Zone Zero, game hành động, HoYoverse",
+    "seoTitle": "Zenless Zone Zero | 9Gate",
+    "slug": "zenless-zone-zero",
+    "trailer": "https://www.youtube.com/watch?v=oSNwzOoxpM4",
+    "website": "https://zenless.hoyoverse.com/"
   }
 ]
