@@ -1,0 +1,17 @@
+{
+  "appId": "com.ninegate.net",
+  "appName": "9Gate",
+  "webDir": "dist",
+  "server": {
+    "url": "https://9gate.net",
+    "cleartext": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "launchAutoHide": true,
+      "backgroundColor": "#e95419",
+      "androidScaleType": "CENTER_CROP"
+    }
+  }
+}
