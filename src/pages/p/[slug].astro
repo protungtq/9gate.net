@@ -22,7 +22,8 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 
 const title = post.data.title ?? 'Bài viết';
-const description = seoSummary(post.data.description?.trim() || title);
+const intro = post.data.description?.trim();
+const description = seoSummary(intro || title);
 const image = post.data.image ?? '';
 const tags: string[] = post.data.tags || [];
 const tagText = tags[0] || 'Bài viết';
@@ -70,6 +71,18 @@ const postImageMap = latestPostImageMap([
 const sameGame = allPosts.filter((p) => game && p.gameSlug === game.slug);
 const morePosts = (sameGame.length > 0 ? sameGame : allPosts).slice(0, 3);
 const moreTitle = 'Liên quan';
+const relatedSlugs = new Set(morePosts.map(({ slug }) => slug));
+const topics = new Set(tags.map(tagSlug).filter(tag => tag && tag !== 'hot'));
+const interestedPosts = allPosts
+  .filter(({ slug }) => !relatedSlugs.has(slug))
+  .map((post) => ({
+    post,
+    sharedTopics: new Set(post.tags.map(tagSlug).filter(tag => topics.has(tag))).size,
+  }))
+  .sort((a, b) => b.sharedTopics - a.sharedTopics)
+  .slice(0, 3)
+  .map(({ post }) => post);
+
 const sidebarPosts = allPosts.slice(0, 4).map((p) => ({
   t: p.title,
   s: gameBySlug[p.gameSlug]?.name || p.tag,
@@ -168,6 +181,22 @@ const jsonLd = [
             </a>
           )}
 
+          {intro && intro !== title && <p class="article-intro">{intro}</p>}
+
+          {interestedPosts.length > 0 && (
+            <section class="article-interest" aria-labelledby="article-interest-heading">
+              <h2 id="article-interest-heading">
+                <span aria-hidden="true">⚡</span>
+                Có thể bạn quan tâm
+              </h2>
+              <ul>
+                {interestedPosts.map((item) => (
+                  <li><a href={`/p/${item.slug}/`}>{item.title}</a></li>
+                ))}
+              </ul>
+            </section>
+          )}
+
           {image && <img src={image} alt={title} class="mt-6 w-full rounded-2xl" fetchpriority="high" />}
 
           <div class="article-body mt-7 flow-root">
@@ -203,6 +232,64 @@ const jsonLd = [
 </Layout>
 
 <style>
+  .article-intro,
+  .article-interest {
+    margin-top: 1rem;
+    padding: clamp(.875rem, 2.5vw, 1.25rem);
+    border: 1px solid var(--gate-border);
+    border-radius: .875rem;
+    background: var(--gate-inset);
+  }
+  .article-intro {
+    border-inline-start: 4px solid #df394d;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  .article-interest {
+    background: var(--gate-panel);
+  }
+  .article-interest h2 {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    color: rgb(var(--gate-accent));
+    font-size: .875rem;
+    font-weight: 800;
+  }
+  .article-interest ul {
+    display: grid;
+    gap: .5rem;
+    margin-top: .625rem;
+  }
+  .article-interest li {
+    display: grid;
+    grid-template-columns: .35rem minmax(0, 1fr);
+    align-items: baseline;
+    gap: .65rem;
+    font-size: .9375rem;
+    line-height: 1.45;
+  }
+  .article-interest li::before {
+    content: "";
+    width: .35rem;
+    height: .35rem;
+    border-radius: 50%;
+    background: #df394d;
+    align-self: start;
+    margin-top: .52em;
+  }
+  .article-interest a {
+    display: -webkit-box;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .article-interest a:hover {
+    text-decoration: underline;
+    text-underline-offset: .15em;
+  }
   @media (min-width: 1024px) {
     .article-rail {
       /* The desktop header is 72px tall, plus its stripe and border. */
