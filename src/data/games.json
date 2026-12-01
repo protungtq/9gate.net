@@ -48538,5 +48538,51 @@
     "slug": "zenless-zone-zero",
     "trailer": "https://www.youtube.com/watch?v=oSNwzOoxpM4",
     "website": "https://zenless.hoyoverse.com/"
+  },
+  {
+    "android": "https://play.google.com/store/apps/details?id=com.netease.yysls",
+    "category": "pc-console",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIMOwQUcPTxfj-KWC2IvLMI9VAwl7RF6HdUIDGqgbW-sz8oM8mrH165EFBxonuSjOm0_L8YSPWz3pD4vzRQfCZoAvJPgtkiGk5Q_qUF62GclURQJAZGdtvMm13lhmEZ-6lrBYogCxsmrhA5EL9a_THVuhhtY89U9Oj3JXY096X3h3GAg0VtoV1vBDuWGo/s1600/wwm-cover-750.webp",
+    "description": "Where Winds Meet là game võ hiệp thế giới mở của Everstone Studio, NetEase phát hành. Bản mở rộng Giang Nam ra mắt 25/12/2026 với thành Hàng Châu hơn 1 triệu m2, 15.000 NPC, hai chiến dịch mới và vũ khí Bàn Long Côn.",
+    "genre": "Hành động, Nhập vai",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlYUuWS3ajmkfuaaeiyTpY0ZZ2j32_iWc56xoVHjz8O8zlvBd1mAd70blCmRidcnJpTC97IVOxYQvsSd7KNhWg8dzJ9mzj6bxA4HCJFuEp2cDClYbrcHFX5Rv9eYaY2n5hIS88R6pMG95zdgVQGsQxvgQMnYR1Vne7gYTNImXf-_VvKhQpEvk1i8YhA3Y/s1600/wwm-icon-250.webp",
+    "ios": "https://apps.apple.com/us/app/where-winds-meet/id6472396866",
+    "name": "Where Winds Meet",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "publisher": "NetEase Games",
+    "rating": 8.5,
+    "seoDescription": "Where Winds Meet: hành động, nhập vai; nền tảng Android, iOS, PC, PlayStation 5, Xbox Series X|S; nhà phát hành NetEase Games; trailer.",
+    "seoKeywords": "Where Winds Meet, tải Where Winds Meet, tải game Where Winds Meet, game hành động, NetEase Games",
+    "seoTitle": "Where Winds Meet | 9Gate",
+    "slug": "where-winds-meet",
+    "trailer": "https://www.youtube.com/watch?v=z5tONtPyRS8",
+    "website": "https://www.wherewindsmeetgame.com/"
+  },
+  {
+    "category": "pc-console",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj2pxP3_j_8bRZZncE04-3X-B7KKpvIVUMMbp85L0Lu6eVFhlgYKcrXpLq4OR7u3_TjihILyj2WkfkDV9ffdK5POdhiJ1gmGWqWQUm_EiesQMKUzaImfjjLDpZqPybmzAZHjLUtIK7ygFtR3l5jX1EP7IylP_FsbwOWfPtB8lMMRH7L1Vsv4wyJZ8dSlac/s1600/jwe3-cover-750.webp",
+    "description": "Jurassic World Evolution 3 là game mô phỏng quản lý công viên khủng long của Frontier Developments. DLC Sanctuary Expansion ra mắt 8/12/2026 với chiến dịch cứu hộ ở Indonesia, Suriname và Kenya, 8 loài mới và quần xã savannah châu Phi.",
+    "genre": "Mô phỏng, Chiến thuật",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqbAfmWwfE7t5k_psktCsJulpqRF2nqAfk03sf_-zfGlXRifngeYS4_2PzM38YugIrr4lwjVUTJZTVYn5L4RUmOA7lpyOAxv6A1qeTC3WTA2PE5vgIB13xw6zZuycTiXuX0xVSG1pDJH1Hyg6PN0sbeBzwapcX0JjINOEacOsfE0qyG6L9gQFC7r0t4DM/s1600/jwe3-icon-250.webp",
+    "name": "Jurassic World Evolution 3",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "publisher": "Frontier Developments",
+    "rating": 8.5,
+    "seoDescription": "Jurassic World Evolution 3: mô phỏng, chiến thuật; nền tảng PC, PlayStation 5, Xbox Series X|S; nhà phát hành Frontier Developments; trailer.",
+    "seoKeywords": "Jurassic World Evolution 3, tải Jurassic World Evolution 3, tải game Jurassic World Evolution 3, game mô phỏng, Frontier Developments",
+    "seoTitle": "Jurassic World Evolution 3 | 9Gate",
+    "slug": "jurassic-world-evolution-3",
+    "trailer": "https://www.youtube.com/watch?v=fC-FgGC5dmU",
+    "website": "https://www.jurassicworldevolution.com"
   }
 ]
