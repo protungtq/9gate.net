@@ -3,7 +3,7 @@ import tailwind from '@astrojs/tailwind';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { parse, serializeOuter } from 'parse5';
 
-const followedDomains = ['game8.info', 'vuivui.org'];
+const followedDomains = ['game8.info', 'vuivui.org', 'gamethuviet.com'];
 
 function externalLinks() {
   return {
