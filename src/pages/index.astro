@@ -75,7 +75,7 @@ const mobileSet = mobileGames.filter((g) => gameArt(g, postImageMap[g.slug])).sl
 const randomPosts = sample(allPostVMs, 5);
 const popularTags = groupPostsByTag(allPostVMs)
   .filter(tag => tag.slug !== 'hot')
-  .slice(0, 10);
+  .slice(0, 8);
 
 const site = Astro.site ?? Astro.url;
 const siteUrl = new URL('/', site).href;
@@ -192,9 +192,6 @@ const jsonLd = [
                 <span class="absolute left-2 top-2 text-xs bg-white/90 text-slate-700 rounded-full px-3 py-1 font-medium">Danh sách game</span>
               </div>
               <h3 class="mt-3 text-xl font-extrabold">Tuyển tập MMORPG đáng chơi</h3>
-              <div class="flex flex-wrap gap-1.5 mt-2">
-                {mmorpgSet.map((g) => <span data-pick-name class="text-xs rounded-full sf muted px-3 py-1">{g.name}</span>)}
-              </div>
             </a>
             <GameCard game={trending[2]} postImg={postImageMap[trending[2].slug]} />
             <GameCard game={trending[3]} postImg={postImageMap[trending[3].slug]} />
@@ -208,9 +205,6 @@ const jsonLd = [
                 <span class="absolute left-2 top-2 text-xs bg-white/90 text-slate-700 rounded-full px-3 py-1 font-medium">Danh sách game</span>
               </div>
               <h3 class="mt-3 text-xl font-extrabold">Game Mobile đang được chơi nhiều</h3>
-              <div class="flex flex-wrap gap-1.5 mt-2">
-                {mobileSet.map((g) => <span data-pick-name class="text-xs rounded-full sf muted px-3 py-1">{g.name}</span>)}
-              </div>
             </a>
           </div>
         </section>
@@ -274,10 +268,10 @@ const jsonLd = [
         )}
         {popularTags.length > 0 && (
           <section class="post-panel p-4 sm:p-5" aria-labelledby="home-keywords-title">
-            <h2 id="home-keywords-title" class="section-title mb-3">Thịnh hành</h2>
-            <ul class="flex flex-wrap gap-2">
+            <h2 id="home-keywords-title" class="section-title mb-3">Chủ đề nổi bật</h2>
+            <ul class="flex flex-wrap gap-1.5">
               {popularTags.map(tag => (
-                <li><a class="chip hover:text-tap" href={`/tags/${tag.slug}/`}>#{tag.label}</a></li>
+                <li class="min-w-0 max-w-full"><a class="chip block max-w-full truncate !px-2.5 !py-1 !text-xs hover:text-tap" href={`/tags/${tag.slug}/`}>#{tag.label}</a></li>
               ))}
             </ul>
           </section>
