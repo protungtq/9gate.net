@@ -75,7 +75,7 @@ const mobileSet = mobileGames.filter((g) => gameArt(g, postImageMap[g.slug])).sl
 const randomPosts = sample(allPostVMs, 5);
 const popularTags = groupPostsByTag(allPostVMs)
   .filter(tag => tag.slug !== 'hot')
-  .slice(0, 8);
+  .slice(0, 6);
 
 const site = Astro.site ?? Astro.url;
 const siteUrl = new URL('/', site).href;
