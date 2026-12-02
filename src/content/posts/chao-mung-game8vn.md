@@ -1,10 +1,11 @@
 ---
-title: "Chào mừng đến với 9Gate — nhà mới của game thủ Việt"
+title: Chào mừng đến với 9Gate — nhà mới của game thủ Việt
 description: "9Gate lấy game làm trung tâm: kho game mobile và PC/console, mỗi game một trang riêng với trailer, điểm đánh giá, link tải và những cập nhật mới nhất."
-date: "2026-10-16"
+date: 2026-10-16
 image: ""
-game: ""
-tags: ["cập nhật"]
+type: Cập nhật
+tags:
+  - cập nhật
 ---
 
 Chào mừng bạn đến với **9Gate** — nơi mọi thứ đều xoay quanh game.
@@ -22,5 +23,3 @@ Chào mừng bạn đến với **9Gate** — nơi mọi thứ đều xoay quanh
 Vì game thủ thường bắt đầu bằng một câu hỏi rất cụ thể: game này chơi thế nào, tải ở đâu, có gì mới? 9Gate được dựng để trả lời đúng những câu hỏi đó — mở trang game là thấy đủ, khỏi phải đào bới giữa một rừng thông tin không liên quan.
 
 Hãy bắt đầu bằng một vòng [Game Mobile](/mobile/) hoặc [Game PC / Console](/pc/), chọn một game bạn thích và bấm Theo dõi nhé!
-
-Xem thêm [game8vn](https://game8.info/) hoặc [game8.vn](https://game8.info/).
