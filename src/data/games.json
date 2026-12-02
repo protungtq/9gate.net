@@ -48641,5 +48641,61 @@
     "seoTitle": "Professor Layton to Tsukiyomi no Kaguyahime – Giải đố, Phiêu lưu",
     "slug": "professor-layton-to-tsukiyomi-no-kaguyahime",
     "website": "https://www.layton.jp/"
+  },
+  {
+    "slug": "astercord",
+    "name": "ASTERCORD",
+    "publisher": "FURYU",
+    "genre": "Hành động, Soulslike",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/QCX4Qczz/aster-icon-250.webp",
+    "cover": "https://i.postimg.cc/J4rvZWVN/aster-cover-750.webp",
+    "trailer": "https://www.youtube.com/watch?v=sK2NfQp15U0",
+    "description": "ASTERCORD là game hành động Soulslike của FuRyu: hai nữ chiến binh Aster và Marino hợp nhất khi chiến đấu, mỗi trận Marino mất dần nhân cách và ký ức. Đổi vai giữa súng tầm xa và cận chiến hạng nặng, nhạc của Mili, ra mắt 2027 trên PC (Steam).",
+    "website": "https://store.steampowered.com/app/3455340/ASTERCORD/",
+    "provisionalRating": 8.5,
+    "seoTitle": "ASTERCORD | 9Gate",
+    "seoDescription": "Tải ASTERCORD – game Soulslike mới của FuRyu: hai nữ chiến binh Aster và Marino, nhạc của Mili, ra mắt 2027 trên PC (Steam).",
+    "seoKeywords": "ASTERCORD, tải game ASTERCORD, FuRyu, Soulslike, game PC"
+  },
+  {
+    "slug": "dream-of-limbo",
+    "name": "Dream of Limbo",
+    "publisher": "KOMODO",
+    "genre": "Hành động, Bullet hell",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/SQrtytXB/limbo-icon-250.webp",
+    "cover": "https://i.postimg.cc/br363scc/limbo-cover-750.webp",
+    "trailer": "https://www.youtube.com/watch?v=ui3Spgw0MJE",
+    "description": "Dream of Limbo là game bullet-hell kết hợp platformer của Dream Yarn Studio: điều khiển Psyche lao qua màn đạn để phá đạn và bệ đỡ của địch, 19 boss trong vương quốc Oz bị tha hóa. Ra mắt tháng 3/2027 trên PC (Steam), giá 9,99 USD.",
+    "website": "https://store.steampowered.com/app/2658230/Dream_of_Limbo/",
+    "provisionalRating": 8.0,
+    "seoTitle": "Dream of Limbo | 9Gate",
+    "seoDescription": "Tải Dream of Limbo – game bullet-hell 'phá đạn thay vì né' của Dream Yarn Studio, ra mắt tháng 3/2027 trên PC (Steam), giá 9,99 USD.",
+    "seoKeywords": "Dream of Limbo, tải game Dream of Limbo, KOMODO, bullet hell, game PC"
+  },
+  {
+    "slug": "geforce-8800-gtx-20-years-of-a-legend",
+    "name": "GeForce 8800 GTX - 20 Years of a Legend",
+    "publisher": "Dylan Browne",
+    "genre": "Mô phỏng, Casual",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/sDT8J0sJ/geforce-icon-250.webp",
+    "cover": "https://i.postimg.cc/SNg5Gtk7/geforce-cover-750.webp",
+    "description": "GeForce 8800 GTX - 20 Years of a Legend là game miễn phí kỷ niệm chiếc card đồ họa huyền thoại: mở hộp card trong căn phòng game năm 2006, khám phá easter egg hoài niệm với DLSS 4.5 và path tracing. Chơi miễn phí trên PC (Steam).",
+    "website": "https://store.steampowered.com/app/4910040/GeForce_8800_GTX_20_Years_of_a_Legend/",
+    "provisionalRating": 7.6,
+    "seoTitle": "GeForce 8800 GTX - 20 Years of a Legend | 9Gate",
+    "seoDescription": "Tải GeForce 8800 GTX - 20 Years of a Legend miễn phí trên Steam: game kỷ niệm card đồ họa huyền thoại trong căn phòng game năm 2006.",
+    "seoKeywords": "GeForce 8800 GTX, tải game GeForce 8800 GTX, game miễn phí, Steam, Dylan Browne"
   }
 ]
