@@ -174,12 +174,10 @@ async function loadTrending(grid: HTMLElement) {
   for (const name of ['mmorpg', 'mobile'] as const) {
     const card = grid.querySelector(`[data-collection="${name}"]`)!;
     const images = card.querySelectorAll('img');
-    const labels = card.querySelectorAll('[data-pick-name]');
     pick(name, images.length).forEach((game, index) => {
       images[index].src = game.art;
       images[index].alt = game.name;
       images[index].title = game.name;
-      labels[index].textContent = game.name;
     });
   }
   try { sessionStorage.setItem(key, JSON.stringify(next)); } catch {}
