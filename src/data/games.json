@@ -48697,5 +48697,68 @@
     "seoTitle": "GeForce 8800 GTX - 20 Years of a Legend | 9Gate",
     "seoDescription": "Tải GeForce 8800 GTX - 20 Years of a Legend miễn phí trên Steam: game kỷ niệm card đồ họa huyền thoại trong căn phòng game năm 2006.",
     "seoKeywords": "GeForce 8800 GTX, tải game GeForce 8800 GTX, game miễn phí, Steam, Dylan Browne"
+  },
+  {
+    "slug": "killuminate",
+    "name": "KILLUMINATE",
+    "publisher": "Aniplex",
+    "genre": "Phiêu lưu, Mystery",
+    "platforms": [
+      "PS5",
+      "Switch 2",
+      "Switch",
+      "PC"
+    ],
+    "category": "pc-console",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgF6YoHeFaBv1Bkd08Gpe4IbM-ig5RyDG_QoFRrWIS31U2HpldSnFYbq01eyQrtWVizPQ50VWzI96O5yyF6VFQl7ZUYTqwnu14B9UqeQfXUXhr13HdN1amMSY80uthBJuZ5R4_eVIK0F5Edf3nsMdLGygI5GgAJQW6prUkIv9u5RptgglCtIQhhRIT8VPg/s1600/kill-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdFx_WZFCaSu5L2J_c5hjO_SLlGQYDZQIjX4oFTF_xA-IzCuWiuAJP_NP7kPSdzCuMQIT9c9EZx1GTitxQNPij2VegUGIobOefxuYlzZiA6h8NC1G7NCPAclqbSP_XVekWPiwhTvUouAXtQkEcWR5sLXWzUKWF-7BP0AKbxf3Ogquy_hCUw7kNAMhQFkA/s1600/kill-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=zhwWsTIH1Lk",
+    "description": "KILLUMINATE là game phiêu lưu bí ẩn của NOVECT và Aniplex, ra mắt mùa thu 2027 trên PS5, Switch 2, Switch và PC. Dọn hiện trường vụ án để điều tra, rồi đổi phe lên kế hoạch phạm tội.",
+    "website": "https://killuminate-official.com",
+    "provisionalRating": 8.5,
+    "seoTitle": "KILLUMINATE | 9Gate",
+    "seoDescription": "KILLUMINATE, game phiêu lưu bí ẩn mới của NOVECT và Aniplex, ra mắt mùa thu 2027 trên PS5, Switch 2, Switch và PC. Hai nửa thám tử và tội phạm trong một câu chuyện.",
+    "seoKeywords": "KILLUMINATE, NOVECT, Aniplex, game phiêu lưu, mystery, PS5, Switch 2, PC, Steam"
+  },
+  {
+    "slug": "my-hero-ultra-rumble-mobile",
+    "name": "MY HERO ULTRA RUMBLE Mobile",
+    "publisher": "Bandai Namco Entertainment",
+    "genre": "Hành động, Battle Royale",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSe2wIX-9kfJj-0UVr-CvPpQvLoWZotUXPba2WszJyO8HfyFaCc8m38CNIq5clHRfDX3sYevVfzhhRMCZhp71viCz0lavLkMS3hRkRWb3XMd_reFFlzR5gLODn0UVk1MyRyl2A1bdbra8y8gW52x5ZWfA42eELtIbcFc_CUuaI4Y9Ltq7ejb3tokM7Pyk/s1600/mhur-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWrxNX6VYRX94EGqq4g4IjXl67d-7aZbcVg-Y7-wVSxgITOOVgDcCPhyphenhyphenP2azDRJ9CHsIS8FSr0zpm_6NtocpIpz8w6lmhLbNfHuP2Q8vFa7ucdXK1fmqy4OaTM5_38Bu5I4Op_5b1Ye0b3uAfckV_h8sFZ9LNbqW1aiMgiYDuxtUw4-i_j7BCza3SZNb0/s1600/mhur-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=B4FCd790Lag",
+    "description": "MY HERO ULTRA RUMBLE Mobile là bản mobile của game battle royale 24 người theo My Hero Academia, soft launch từ 1/12/2026 trên iOS và Android, miễn phí.",
+    "website": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_us",
+    "provisionalRating": 8.3,
+    "seoTitle": "MY HERO ULTRA RUMBLE Mobile | 9Gate",
+    "seoDescription": "My Hero Ultra Rumble Mobile, bản mobile của game battle royale 24 người theo My Hero Academia, bắt đầu soft launch trên iOS và Android từ 1/12/2026, miễn phí.",
+    "seoKeywords": "MY HERO ULTRA RUMBLE Mobile, My Hero Academia, Bandai Namco, battle royale, iOS, Android"
+  },
+  {
+    "slug": "the-bazaar",
+    "name": "The Bazaar",
+    "publisher": "Tempo",
+    "genre": "Chiến thuật, Auto Battler",
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNr7mFlwNdlFYCo9XIBD6GsyxevCB1M69v7rZHLpZ597TSoZ6Mi8OCM_bdtseGT1RFIcIC3UYDMlpZ6XPQ3vDi63ajPd2aCmgIRORWuFI9f8Z5KQb8KVCKKMkQJ2cvI-u1z1gson6YgCkZP1bD5CQp4PhOrhvUky-_5t1799bCFd6w2UOrhK5ROgY19jY/s1600/bazaar-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZM8k5NUwNSI6YrZ18SdbJhLkwQcp_VRvAeTd33WhEK917Le_CyMBLDPsSk4zMryKHVZmQHhNKaZk4XgQqJgo0OCmgZOjcNPyUF9QPUB65-vIBExzzScddkaA3d6CHt-FR-ZL_bCRJyRpOXOgt3Wz4KDpRjApWVqNvl00d3holH4CtqHZZOHmKlPhzB8w/s1600/bazaar-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=3OB-iP4IpI4",
+    "description": "The Bazaar là game auto-battler roguelike nhiều người chơi của Tempo, đã có trên PC, iOS và Android. Chọn hero, mua item xếp combo và giành 10 trận thắng mỗi run.",
+    "website": "https://playthebazaar.com/",
+    "provisionalRating": 8.4,
+    "seoTitle": "The Bazaar | 9Gate",
+    "seoDescription": "The Bazaar, game auto-battler roguelike của Tempo, đã có mặt trên iOS và Android sau hơn một năm trên PC. Tải miễn phí, mở khóa đầy đủ 29,99 USD một lần.",
+    "seoKeywords": "The Bazaar, Tempo, auto battler, roguelike, iOS, Android, PC, Steam"
   }
 ]
