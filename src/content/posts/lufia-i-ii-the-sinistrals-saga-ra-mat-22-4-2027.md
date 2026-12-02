@@ -9,7 +9,7 @@ date: "2026-12-02"
 
 Clear River Games và TAITO đã công bố Lufia I & II: The Sinistrals Saga ra mắt ngày 22/4/2027 trên PlayStation 5, Nintendo Switch 2, Nintendo Switch và PC (Steam). Bộ sưu tập gom hai game RPG cổ điển Lufia & the Fortress of Doom (1993) và Lufia II: Rise of the Sinistrals (1995) vào một chỗ, với các tính năng hiện đại hỗ trợ người chơi mới. Đặt trước đã mở từ hôm nay.
 
-<img src="https://i.postimg.cc/65QCtzFW/lufia-inline-750.webp" alt="Lufia I & II: The Sinistrals Saga, banner chính thức của TAITO" width="460" height="215" loading="lazy">
+<img src="https://i.postimg.cc/65QCtzFW/lufia-inline-750.webp" alt="Lufia I & II: The Sinistrals Saga, banner chính thức của TAITO" width="750" height="421" loading="lazy">
 
 ## Hai game RPG 16-bit trong một bộ sưu tập
 
