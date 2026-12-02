@@ -268,7 +268,7 @@ const jsonLd = [
         )}
         {popularTags.length > 0 && (
           <section class="post-panel p-4 sm:p-5" aria-labelledby="home-keywords-title">
-            <h2 id="home-keywords-title" class="section-title mb-3">Chủ đề nổi bật</h2>
+            <h2 id="home-keywords-title" class="section-title mb-3">Nổi bật</h2>
             <ul class="flex flex-wrap gap-1.5">
               {popularTags.map(tag => (
                 <li class="min-w-0 max-w-full"><a class="chip block max-w-full truncate !px-2.5 !py-1 !text-xs hover:text-tap" href={`/tags/${tag.slug}/`}>#{tag.label}</a></li>
