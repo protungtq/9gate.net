@@ -1,7 +1,7 @@
 export const NEWS_WINDOW_MS = 48 * 60 * 60 * 1000;
 
 export function isNewsArticle(slug: string, type?: string) {
-  return slug !== 'chao-mung-game8vn' && type?.trim().toLowerCase() !== 'hướng dẫn';
+  return slug !== 'chao-mung-9gate' && type?.trim().toLowerCase() !== 'hướng dẫn';
 }
 
 export function articleDate(value?: string | Date) {
