@@ -26654,32 +26654,6 @@
     "provisionalRating": 7.9
   },
   {
-    "slug": "free-fire-mobile",
-    "name": "Free Fire Mobile",
-    "publisher": "",
-    "genre": "Bắn súng",
-    "platforms": [],
-    "category": "mobile",
-    "icon": "https://cdn.so1.asia/game/7e9cd1246969623a42ca5edb6132cdd68cf520734c22c4997603c7215b06fc40.webp",
-    "cover": "https://cdn.so1.asia/game/a15b0d8bd9617bbbfb7d69e995a7fe6ebb82571e0346e227b27866e4e11d42cb.webp",
-    "trailer": "",
-    "description": "FREE FIRE là tựa game bắn súng sinh tồn đầu tiên tại Việt Nam, mang đến những trải nghiệm sống còn cực kỳ hồi hộp và đầy rẫy những bất ngờ nghẹt thở.\n\n- Với hệ thống bản đồ mở, người chơi sẽ được tự do di chuyển, khám phá cả hòn đảo rộng lớn có đồ họa chi tiết, sắc nét bởi công nghệ đổ bóng cùng kỹ thuật ánh sáng đột phá mang đến trải nghiệm chân thật đến từng chi tiết.- Hệ thống vũ khí, trang bị, phương tiện di chuyển đa dạng giúp người chơi có thể thỏa sức khám phá đồng thời lựa chọn chiến thuật phù hợp để sống sót. Khu vực an toàn trên đảo liên tục thu nhỏ buộc người chơi phải vận dụng tất cả kỹ năng, tư duy và sự nhạy bén của mình để ẩn nấp, tìm kiếm đồ tiếp tế, tập kích kẻ địch bất ngờ với mục tiêu trở thành kẻ sống sót cuối cùng.- Chế độ Đội: Phối hợp cùng bạn bè và trở thành đội cuối cùng, hạ gục tất cả để đứng trên đỉnh cao sinh tồn!",
-    "website": "",
-    "legacy": {
-      "id": "1017",
-      "sourcePath": "/game/vn/free-fire-mobile-1017.html",
-      "screenshots": [
-        "https://cdn.so1.asia/game/screenshots/504e8b5622f348c00bdb6ac01fc3c685a1263ccc0eb3a1711cc11eeb2013f311.webp",
-        "https://cdn.so1.asia/game/screenshots/042a960c93e3cd15afcbf3e038b10a0347b91747329924c99f5ce5ffeffe51f8.webp",
-        "https://cdn.so1.asia/game/screenshots/52531f93cf35d32c186b44c88290815470c77723c2ece28f193dbbc98244335f.webp",
-        "https://cdn.so1.asia/game/screenshots/b287b952dcc269f41954653bbd3c69bb2198ba721c5933f282893b0fa329b44d.webp",
-        "https://cdn.so1.asia/game/screenshots/26cddb7f9de691c3b0a2acfb746ff50ec154eb3521ef6cc41065ca0c67164b68.webp"
-      ],
-      "releaseDate": "02/11/2017"
-    },
-    "provisionalRating": 7.3
-  },
-  {
     "slug": "a-tao-dung-lai",
     "name": "A Tào Đứng Lại",
     "publisher": "YGame",
@@ -48675,7 +48649,7 @@
     "trailer": "https://www.youtube.com/watch?v=ui3Spgw0MJE",
     "description": "Dream of Limbo là game bullet-hell kết hợp platformer của Dream Yarn Studio: điều khiển Psyche lao qua màn đạn để phá đạn và bệ đỡ của địch, 19 boss trong vương quốc Oz bị tha hóa. Ra mắt tháng 3/2027 trên PC (Steam), giá 9,99 USD.",
     "website": "https://store.steampowered.com/app/2658230/Dream_of_Limbo/",
-    "provisionalRating": 8.0,
+    "provisionalRating": 8,
     "seoTitle": "Dream of Limbo | 9Gate",
     "seoDescription": "Tải Dream of Limbo – game bullet-hell 'phá đạn thay vì né' của Dream Yarn Studio, ra mắt tháng 3/2027 trên PC (Steam), giá 9,99 USD.",
     "seoKeywords": "Dream of Limbo, tải game Dream of Limbo, KOMODO, bullet hell, game PC"
