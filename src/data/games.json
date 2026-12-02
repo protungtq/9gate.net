@@ -48592,7 +48592,9 @@
     "genre": "Hành động, Phiêu lưu",
     "icon": "https://i.postimg.cc/L6sj2vG2/kirby-icon-250.webp",
     "name": "Kirby and the World Beyond",
-    "platforms": "Nintendo Switch 2",
+    "platforms": [
+      "Nintendo Switch 2"
+    ],
     "publisher": "Nintendo",
     "rating": 8.6,
     "seoDescription": "Kirby and the World Beyond ra mắt 4/3/2027 trên Nintendo Switch 2, giá 69,99 USD bản số, 79,99 USD bản vật lý dạng game-key card, kèm Joy-Con 2 Kirby Edition.",
@@ -48610,7 +48612,12 @@
     "icon": "https://i.postimg.cc/sD25sKbD/lufia-icon-250.webp",
     "name": "Lufia I & II: The Sinistrals Saga",
     "pcDownload": "https://store.steampowered.com/app/4027620/",
-    "platforms": "PlayStation 5, Nintendo Switch 2, Nintendo Switch, PC",
+    "platforms": [
+      "PlayStation 5",
+      "Nintendo Switch 2",
+      "Nintendo Switch",
+      "PC"
+    ],
     "publisher": "Clear River Games",
     "rating": 8.3,
     "seoDescription": "Lufia I & II: The Sinistrals Saga ra mắt 22/4/2027 trên PS5, Switch 2, Switch và PC, gom 2 game RPG cổ điển Lufia (1993) và Lufia II (1995).",
