@@ -1,7 +1,7 @@
 ---
 title: "Marvel's Iron Man chính thức công bố cho PS5, Xbox Series và PC"
 description: "EA và Motive chính thức công bố Marvel's Iron Man cho PS5, Xbox Series và PC. Teaser đầu tiên đã lên sóng, trailer đầy đủ ra mắt tối nay 3/12."
-image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi18msvaQX3vNv-L9jteAkSWGcdAlfwmV06fVqvHPN3y2IdmeOqVWeLEfx-MKChCwAAkaK0ClElacNRR-3zxfonbb-OfK8aN8f9n-Up7n52hxqcT4zTJmOYoEG9yLPPeBhNKbU3iMpYcnHmJ7LdTGweSQS7G5zNBEDwFxcx3MjHBUidAeiPufEV-zTWaXs/s1600/https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi18msvaQX3vNv-L9jteAkSWGcdAlfwmV06fVqvHPN3y2IdmeOqVWeLEfx-MKChCwAAkaK0ClElacNRR-3zxfonbb-OfK8aN8f9n-Up7n52hxqcT4zTJmOYoEG9yLPPeBhNKbU3iMpYcnHmJ7LdTGweSQS7G5zNBEDwFxcx3MjHBUidAeiPufEV-zTWaXs/s1600/iron-cover.webp"
+image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi18msvaQX3vNv-L9jteAkSWGcdAlfwmV06fVqvHPN3y2IdmeOqVWeLEfx-MKChCwAAkaK0ClElacNRR-3zxfonbb-OfK8aN8f9n-Up7n52hxqcT4zTJmOYoEG9yLPPeBhNKbU3iMpYcnHmJ7LdTGweSQS7G5zNBEDwFxcx3MjHBUidAeiPufEV-zTWaXs/s1600/iron-cover.webp"
 tags: ["Marvel's Iron Man", "tải game marvel's iron man", "Electronic Arts", "cập nhật Marvel's Iron Man", "Hành động", "Phiêu lưu"]
 game: marvels-iron-man
 date: "2026-12-03"
