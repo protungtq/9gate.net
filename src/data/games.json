@@ -48734,5 +48734,110 @@
     "seoTitle": "The Bazaar | 9Gate",
     "seoDescription": "The Bazaar, game auto-battler roguelike của Tempo, đã có mặt trên iOS và Android sau hơn một năm trên PC. Tải miễn phí, mở khóa đầy đủ 29,99 USD một lần.",
     "seoKeywords": "The Bazaar, Tempo, auto battler, roguelike, iOS, Android, PC, Steam"
+  },
+  {
+    "slug": "marvels-iron-man",
+    "name": "Marvel's Iron Man",
+    "publisher": "Electronic Arts",
+    "genre": "Hành động, Phiêu lưu",
+    "platforms": [
+      "PS5",
+      "Xbox Series",
+      "PC"
+    ],
+    "category": "pc-console",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiv-HwxNxwzZKp5YvaA89fpxob0FAVxNw75WMd7R8AA4uZSgSRVoDexrZcKfvwlxHsT0YfE_9U1ve05y9uTXkYcrlDMTIlbunuJaUU_BjLfILcA8c20jASBt3e7VeH_8mNh2EsLiSDHQR08KpPqFteB4-bEnYS2GZ5aVRTBfFeK68k-wXRBu1hlLrQtDyE/s1600/iron-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi18msvaQX3vNv-L9jteAkSWGcdAlfwmV06fVqvHPN3y2IdmeOqVWeLEfx-MKChCwAAkaK0ClElacNRR-3zxfonbb-OfK8aN8f9n-Up7n52hxqcT4zTJmOYoEG9yLPPeBhNKbU3iMpYcnHmJ7LdTGweSQS7G5zNBEDwFxcx3MjHBUidAeiPufEV-zTWaXs/s1600/iron-cover.webp",
+    "description": "Marvel's Iron Man là game hành động phiêu lưu góc nhìn thứ ba chơi đơn của EA Motive, đưa người chơi vào vai Tony Stark. Game đã công bố cho PS5, Xbox Series và PC, chưa có ngày phát hành.",
+    "website": "https://www.ea.com/studios/motive",
+    "provisionalRating": 8.6,
+    "seoTitle": "Marvel's Iron Man | 9Gate",
+    "seoDescription": "Marvel's Iron Man, game hành động phiêu lưu góc nhìn thứ ba của EA Motive, đã công bố cho PS5, Xbox Series và PC. Trailer đầy đủ ra mắt ngày 3/12/2026.",
+    "seoKeywords": "Marvel's Iron Man, Iron Man, EA Motive, Electronic Arts, PS5, Xbox Series, PC"
+  },
+  {
+    "slug": "state-of-decay-3",
+    "name": "State of Decay 3",
+    "publisher": "Secret Mode",
+    "genre": "Hành động, Sinh tồn",
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series"
+    ],
+    "category": "pc-console",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitihoFJSPGqPDha00v8jK0deCsWA_w_klfR0DhgwZXNXoX6KJBvVgPJBz5adKeQyP6sdGC7x61od8VQoVhUHv2GvR7CpiG7ckoEkRmoX2Etaq5m3KIyRY46KV1nfK3xJ4-KZa91qBvnEB0X8L7poBl_X9DK1fK0dg8EDs-hV9oAV1KHKaEYt_fnBd9t3Y/s1600/sod3-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO-PNN9ABMbIFcjfT4E3Mr2gFNRVssyh-wlVDaCqemQZz7Yl39kNj9C3g4lkTXM_3i6YdQ2_2M5vglU6Jgvw7bgdzrQYVWo0g7_w2lwq9BSLnfFqoswlReSqlrOTOBJzQw69PZn8ExIITGT5-ccJ3iJ7HbRLwYaDAqi7vqXKEcnh-6nEt5OFGEsTwfguM/s1600/sod3-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=yMrGSZfZRq4",
+    "description": "State of Decay 3 là game sinh tồn zombie sandbox của Undead Labs, mở Early Access trên PC ngày 2/3/2027. Xây dựng cộng đồng, chống lại Plague War và co-op 4 người.",
+    "website": "https://www.stateofdecay.com/",
+    "provisionalRating": 8.5,
+    "seoTitle": "State of Decay 3 | 9Gate",
+    "seoDescription": "State of Decay 3 mở Early Access trên PC ngày 2/3/2027 qua Steam và Xbox PC Game Preview, bản đầy đủ sau đó lên PS5 và Xbox Series X|S.",
+    "seoKeywords": "State of Decay 3, Undead Labs, Secret Mode, zombie, sinh tồn, PC, Steam"
+  },
+  {
+    "slug": "panzer-dragoon-ii-zwei-remake",
+    "name": "Panzer Dragoon II Zwei: Remake",
+    "publisher": "Forever Entertainment",
+    "genre": "Bắn súng, Rail Shooter",
+    "platforms": [
+      "PS5",
+      "Xbox Series",
+      "Switch 2",
+      "PC"
+    ],
+    "category": "pc-console",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpXXgARh1GXMvtUrMHCRAz0WnsHTKwKygCTiRy4zQyD5SnyQeDUe8BnIjNFIIqVhNJ4a-DUTozy07uvbDoFl6ZQOP47QCpXZzM6m8yjnaFiDhApxhzb8lSF5E1doUcAbqpI1Rf_bwAJN6C7JDVGmGhIFX8uXaQXhsTa1sF-Iz3VEzSaobykEw1CToxT5c/s1600/panzer-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiE8Rk18toz5LXmOo8rtVVqaNlcgWL3wzNs_BX6-6w4OpqrIBe6OO93FbYEXPpPsUjYXid3tqVk6aWvdCACP4NOkPfnFEun3ptBKcgnFmUlIAIrVpu14ZpECjq13QKXqA1Fi6Qw8CChKf_n47hPVhNep6js-UbSd9lagma_tEHcpjRH1q8zzYSFtfEEJCI/s1600/panzer-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=HMdg9Q3O2j0",
+    "description": "Panzer Dragoon II Zwei: Remake là bản làm lại của tựa rail shooter kinh điển năm 1996, ra mắt 21/1/2027 trên PS5, Xbox Series, Switch 2 và PC với giá 24,99 USD.",
+    "website": "https://store.steampowered.com/app/3417530/Panzer_Dragoon_Zwei_Remake/",
+    "provisionalRating": 8.2,
+    "seoTitle": "Panzer Dragoon II Zwei: Remake | 9Gate",
+    "seoDescription": "Panzer Dragoon II Zwei: Remake ra mắt 21/1/2027 trên PS5, Xbox Series, Switch 2 và PC, giá 24,99 USD. Cưỡi rồng Lagi qua những màn rail shooter cổ điển.",
+    "seoKeywords": "Panzer Dragoon II Zwei Remake, Panzer Dragoon, Forever Entertainment, rail shooter, PS5, Switch 2, PC"
+  },
+  {
+    "slug": "metro-2039",
+    "name": "Metro 2039",
+    "publisher": "Deep Silver",
+    "genre": "Bắn súng, Kinh dị sinh tồn",
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series"
+    ],
+    "category": "pc-console",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEin3y9O68O4O_WMqYK4w1eDJH_tJ8ttsQpQSGZ3tunE52sPKcLZtfFAnRlD_srz9aslg0PFmsFrZk0LFJfUHX-RV7GdrEV2dQmn9_JWguJpJrKSwCzBE055xX_RLwwPOwq9OUu9K6FtMhwvEOAI27_EkB6K19Sv1fzOZH1UgQzgtOKOjrCH3if-EkIl6k8/s1600/metro-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7UBT8qpX_1t9-1KSRiT60L6bKbl4hBpQ2euummLsXRILQdE4sO4alP1nJCJf0hHwtCrK9FnkW3mOFASVslXJpHYLCueZorzv1MTsVdsA_EAyoEq-6VwACMsUCd-_ItefLaw5zLq0fVaDGXnA_jPEzLaRf1wE-yDIxj0-qRDN78x3ouFbcXDTG23vdOfs/s1600/metro-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=MSdghdelbAw",
+    "description": "Metro 2039 là phần mới của series FPS hậu tận thế từ 4A Games, ra mắt 4/2/2027 trên PC, PS5 và Xbox Series X|S với giá 69,99 USD.",
+    "website": "https://www.metro2039.com/",
+    "provisionalRating": 8.7,
+    "seoTitle": "Metro 2039 | 9Gate",
+    "seoDescription": "Metro 2039 ra mắt 4/2/2027 trên PC, PS5 và Xbox Series X|S, giá 69,99 USD. 18 phút gameplay mới từ IGN First hé lộ giao diện và thế giới Moskva hậu tận thế.",
+    "seoKeywords": "Metro 2039, 4A Games, Deep Silver, FPS, hậu tận thế, PS5, Xbox Series, PC, Steam"
+  },
+  {
+    "slug": "tougen-anki-crimson-inferno",
+    "name": "Tougen Anki: Crimson Inferno",
+    "publisher": "Com2uS",
+    "genre": "Nhập vai, Chiến thuật theo lượt",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
+    "category": "mobile",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY3HCwBUMDQnWt0Jhlz1TbbTpPtrYwD5ul216KBRKcBA7_4PuwAJ_n5dYNV9o8iifDcz_1buPTrxsws4HsajyBTxmElBUZZLVrbI8jvDkNT_lPQZqytIsD6qqfwkt10Z7epKMuw28bUISj3qSIOoh1R_AWqnYwq6jIN8-yJ1C_cxHgB1UM5zEi_oiTv6I/s1600/tougen-icon.webp",
+    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiznO2Lp9wc43w_2CNI1OacGDehCRdDCDCOpfjYL5xIOQ0nxnrHOFm_dtUoenn-sBinJEatMtoNslwOLXGu4Tg4tia1_yLP_L5k8zTVWJO8e9MplvjBiyV3mYjoPjvfJxrDyHqxcvWvTczB1pcfXPoA-uSKYAO4RkYsuHkOGvUYFYJCM5TeV_qeSwWLyc8/s1600/tougen-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=LWz6xrvhRwY",
+    "description": "Tougen Anki: Crimson Inferno là game mobile turn-based RPG của Com2uS theo anime Tougen Anki, mở bản Nhật ngày 15/12/2026 trên mobile và PC, bản global dự kiến 2027.",
+    "website": "https://tougenanki-crimsoninferno.com/",
+    "provisionalRating": 8.3,
+    "seoTitle": "Tougen Anki: Crimson Inferno | 9Gate",
+    "seoDescription": "Tougen Anki: Crimson Inferno mở bản Nhật ngày 15/12/2026 trên App Store, Google Play, Google Play Games, DMM GAMES và animate Games Online.",
+    "seoKeywords": "Tougen Anki Crimson Inferno, Com2uS, turn-based RPG, anime, mobile, PC, Nhật Bản"
   }
 ]
