@@ -48839,5 +48839,85 @@
     "seoTitle": "Tougen Anki: Crimson Inferno | 9Gate",
     "seoDescription": "Tougen Anki: Crimson Inferno mở bản Nhật ngày 15/12/2026 trên App Store, Google Play, Google Play Games, DMM GAMES và animate Games Online.",
     "seoKeywords": "Tougen Anki Crimson Inferno, Com2uS, turn-based RPG, anime, mobile, PC, Nhật Bản"
+  },
+  {
+    "slug": "wukong-chien-long-ky",
+    "name": "Wukong: Chiến Long Kỵ",
+    "publisher": "OEG x ALO Game",
+    "genre": "MMORPG, Tiên hiệp",
+    "platforms": [
+      "Mobile"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/WzbVrMn5/wukong-cover.webp",
+    "cover": "https://i.postimg.cc/WzbVrMn5/wukong-cover.webp",
+    "trailer": "",
+    "description": "Wukong: Chiến Long Kỵ là MMORPG tiên hiệp kết hợp cơ giáp do OEG x ALO Game phát hành, lấy cảm hứng từ Tây Du Ký với 7 hệ phái, cơ chế kỵ chiến PK trên lưng thú cưỡi và ưu đãi đăng nhập 1 tỷ Kim Cương, Free VIP 18 cho tân thủ.",
+    "website": "https://wkchienlongky.alogame.vn/",
+    "android": "https://play.google.com/store/apps/details?id=com.alo.wkchienlongky",
+    "ios": "https://apps.apple.com/vn/app/wukong-chi%E1%BA%BFn-long-k%E1%BB%B5/id6804904671",
+    "addedAt": "2026-12-03T03:51:51.000Z",
+    "seoTitle": "Wukong: Chiến Long Kỵ - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Wukong: Chiến Long Kỵ là MMORPG tiên hiệp kết hợp cơ giáp do OEG x ALO Game phát hành, lấy cảm hứng từ Tây Du Ký với 7 hệ phái, cơ chế kỵ chiến PK trê",
+    "seoKeywords": "Wukong: Chiến Long Kỵ, tải Wukong: Chiến Long Kỵ, OEG x ALO Game, MMORPG, Tiên hiệp"
+  },
+  {
+    "slug": "muu-dinh-vo-lam",
+    "name": "Mưu Định Võ Lâm",
+    "publisher": "VTC Mobile",
+    "genre": "Thẻ tướng, Kiếm hiệp",
+    "platforms": [
+      "Mobile"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/3wXQcLfc/muu-dinh-cover.webp",
+    "cover": "https://i.postimg.cc/3wXQcLfc/muu-dinh-cover.webp",
+    "trailer": "",
+    "description": "Mưu Định Võ Lâm là game đấu tướng rảnh tay đề tài kiếm hiệp do VTC Mobile phát hành, quy tụ hơn 100 hiệp khách từ tiểu thuyết Kim Dung và Cổ Long, mở tải 14/12 và ra mắt chính thức 9h sáng 17/12/2026.",
+    "website": "https://www.facebook.com/muudinh.splay.vn",
+    "android": "https://play.google.com/store/apps/details?id=com.vtcmobile.mn25",
+    "addedAt": "2026-12-03T03:51:51.000Z",
+    "seoTitle": "Mưu Định Võ Lâm - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Mưu Định Võ Lâm là game đấu tướng rảnh tay đề tài kiếm hiệp do VTC Mobile phát hành, quy tụ hơn 100 hiệp khách từ tiểu thuyết Kim Dung và Cổ Long, mở ",
+    "seoKeywords": "Mưu Định Võ Lâm, tải Mưu Định Võ Lâm, VTC Mobile, Thẻ tướng, Kiếm hiệp"
+  },
+  {
+    "slug": "vo-lam-truyen-ky-evo",
+    "name": "Võ Lâm Truyền Kỳ EVO",
+    "publisher": "VNGGames",
+    "genre": "MMORPG, Kiếm hiệp",
+    "platforms": [
+      "Mobile",
+      "PC"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/MHTkXzZT/evo-cover.webp",
+    "cover": "https://i.postimg.cc/MHTkXzZT/evo-cover.webp",
+    "trailer": "",
+    "description": "Võ Lâm Truyền Kỳ EVO là MMORPG kiếm hiệp 3D thế hệ mới của VNGGames với 6 môn phái, đồ họa engine mới, giao dịch tự do và linh thú trợ chiến, mở Beta Test từ 17/12 đến 24/12/2026 trên Android, iOS và PC.",
+    "website": "https://vltkevo.vnggames.com/beta-test",
+    "addedAt": "2026-12-03T03:51:51.000Z",
+    "seoTitle": "Võ Lâm Truyền Kỳ EVO - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Võ Lâm Truyền Kỳ EVO là MMORPG kiếm hiệp 3D thế hệ mới của VNGGames với 6 môn phái, đồ họa engine mới, giao dịch tự do và linh thú trợ chiến, mở Beta ",
+    "seoKeywords": "Võ Lâm Truyền Kỳ EVO, tải Võ Lâm Truyền Kỳ EVO, VNGGames, MMORPG, Kiếm hiệp"
+  },
+  {
+    "slug": "dai-chien-hai-quan",
+    "name": "Đại Chiến Hải Quân",
+    "publisher": "",
+    "genre": "MMORPG, Nhập vai",
+    "platforms": [
+      "Mobile"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/MKgkKkCz/hai-quan-cover.webp",
+    "cover": "https://i.postimg.cc/MKgkKkCz/hai-quan-cover.webp",
+    "trailer": "",
+    "description": "Đại Chiến Hải Quân là game mobile MMORPG 2D thế giới mở chủ đề One Piece do đội ngũ Việt Nam sản xuất, cho người chơi chọn phe Hải quân hoặc Hải tặc, hóa thân thành Luffy, Shanks, Sabo và sử dụng Haki cùng hơn 99 trái ác quỷ.",
+    "website": "https://www.facebook.com/daichienhaiquan",
+    "addedAt": "2026-12-03T03:51:51.000Z",
+    "seoTitle": "Đại Chiến Hải Quân - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Đại Chiến Hải Quân là game mobile MMORPG 2D thế giới mở chủ đề One Piece do đội ngũ Việt Nam sản xuất, cho người chơi chọn phe Hải quân hoặc Hải tặc, ",
+    "seoKeywords": "Đại Chiến Hải Quân, tải Đại Chiến Hải Quân, game One Piece, MMORPG"
   }
 ]
