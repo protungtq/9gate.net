@@ -48941,5 +48941,60 @@
     "seoTitle": "Edge of Memories | 9Gate",
     "seoDescription": "Edge of Memories, action RPG của Midgar Studio và Nacon, ra mắt 3/12/2026 trên PS5, Xbox Series X|S và PC. Giá 39,99 USD, nhạc Yasunori Mitsuda.",
     "seoKeywords": "Edge of Memories, Edge of Memories PS5, Edge of Memories PC, Edge of Memories Nacon, trailer Edge of Memories"
+  },
+  {
+    "slug": "burn-nor-blaze",
+    "name": "Burn Nor Blaze",
+    "publisher": "Kuro Games",
+    "genre": "Hành động, Nhập vai",
+    "icon": "https://i.postimg.cc/qB3x137p/bnb-icon.webp",
+    "cover": "https://i.postimg.cc/DzLYLXL7/bnb-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=WrzEepzATZ0",
+    "description": "Burn Nor Blaze là game hành động multiplayer đầu tiên của Kuro Games, nhà phát triển Wuthering Waves. Game đã công bố kèm 2 trailer đầu tiên và mở đăng ký trước, chưa công bố nền tảng và ngày phát hành.",
+    "website": "https://burnnorblaze.kurogames.com",
+    "provisionalRating": 8.4,
+    "seoTitle": "Burn Nor Blaze | 9Gate",
+    "seoDescription": "Burn Nor Blaze, game hành động multiplayer đầu tiên của Kuro Games, đã công bố kèm 2 trailer đầu tiên và mở đăng ký trước.",
+    "seoKeywords": "Burn Nor Blaze, Kuro Games, Wuthering Waves, Burn Nor Blaze pre-reg"
+  },
+  {
+    "slug": "dead-account-two-blue-flames",
+    "name": "Dead Account: Two Blue Flames",
+    "publisher": "Smilegate",
+    "genre": "Hành động, Nhập vai",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/tRxNBxg4/da-icon.webp",
+    "cover": "https://i.postimg.cc/QMQ0HrZh/da-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=p3wwTPV7Awk",
+    "description": "Dead Account: Two Blue Flames, game Team Roguelite Action RPG của Smilegate và IAN Games, soft launch tại Philippines, Malaysia, Singapore và Indonesia từ 3/12/2026. Game chuyển thể từ manga Dead Account của Kodansha.",
+    "website": "https://deadaccount.onstove.com",
+    "provisionalRating": 8.3,
+    "seoTitle": "Dead Account: Two Blue Flames | 9Gate",
+    "seoDescription": "Dead Account: Two Blue Flames, game Team Roguelite Action RPG của Smilegate, soft launch tại 4 nước Đông Nam Á từ 3/12/2026.",
+    "seoKeywords": "Dead Account Two Blue Flames, Smilegate, Dead Account, soft launch, SEA"
+  },
+  {
+    "slug": "aurora-reborn",
+    "name": "Aurora Reborn",
+    "publisher": "Beyond Games",
+    "genre": "Nhập vai, Chiến thuật",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/NGHkdH0s/aur-icon.webp",
+    "cover": "https://i.postimg.cc/htx05qjQ/aurora-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=kxTMwriAGtI",
+    "description": "Aurora Reborn, game mobile Fairytale RPG của Beyond Games, ra mắt chính thức tại Đông Nam Á ngày 1/12/2026 với hơn 65 hero truyện cổ tích chia thành 4 phe.",
+    "website": "https://auroraborn.com",
+    "provisionalRating": 8.2,
+    "seoTitle": "Aurora Reborn | 9Gate",
+    "seoDescription": "Aurora Reborn, game mobile Fairytale RPG của Beyond Games, ra mắt chính thức tại Đông Nam Á ngày 1/12/2026.",
+    "seoKeywords": "Aurora Reborn, Beyond Games, Fairytale RPG, Aurora Reborn SEA"
   }
 ]
