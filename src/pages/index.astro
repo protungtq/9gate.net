@@ -173,9 +173,8 @@ const jsonLd = [
     </div>
 
     <div class="content-grid home-section">
-      <div class="min-w-0 space-y-7 sm:space-y-9">
-        <!-- ============ THỊNH HÀNH ============ -->
-        <section class="content-panel">
+      <div class="home-main min-w-0 space-y-7 sm:space-y-9 lg:space-y-0">
+        <section class="content-panel lg:col-start-1 lg:row-start-1 lg:self-stretch">
           <div class="flex items-center justify-between mb-4">
             <h2 class="section-title">Xu hướng</h2>
           </div>
@@ -209,74 +208,80 @@ const jsonLd = [
           </div>
         </section>
 
-        <!-- ============ GAME MOBILE ============ -->
-        <section class="content-panel">
-          <div class="flex items-center justify-between mb-4">
-            <h2 class="section-title">Game Mobile</h2>
-            <a href="/mobile/" class="text-sm font-semibold muted hover:text-tap flex items-center">Xem thêm
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-8">
-            {mobileGames.slice(0, 6).map((g) => <GameCard game={g} postImg={postImageMap[g.slug]} />)}
-          </div>
-        </section>
-
-        <!-- ============ GAME PC / CONSOLE ============ -->
-        <section class="content-panel">
-          <div class="flex items-center justify-between mb-4">
-            <h2 class="section-title">Game PC / Console</h2>
-            <a href="/pc/" class="text-sm font-semibold muted hover:text-tap flex items-center">Xem thêm
-              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-          <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-8">
-            {pcGames.slice(0, 6).map((g) => <GameCard game={g} postImg={postImageMap[g.slug]} />)}
-          </div>
-        </section>
-
-        <!-- ============ CẬP NHẬT MỚI ============ -->
-        {latestPosts.length > 0 && (
+        <div class="min-w-0 space-y-7 sm:space-y-9 lg:col-start-1 lg:row-start-2">
+          <!-- ============ GAME MOBILE ============ -->
           <section class="content-panel">
             <div class="flex items-center justify-between mb-4">
-              <h2 class="section-title">Cập nhật mới</h2>
-              <a href="/cap-nhat/" class="text-sm font-semibold muted hover:text-tap flex items-center">Xem thêm
+              <h2 class="section-title">Game Mobile</h2>
+              <a href="/mobile/" class="text-sm font-semibold muted hover:text-tap flex items-center">Xem thêm
                 <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
               </a>
             </div>
-            <div class="grid sm:grid-cols-2 gap-x-4">
-              {latestPosts.map((p) => <NewsRow post={p} game={gameBySlug[p.gameSlug]} postImg={postImageMap[p.gameSlug]} />)}
+            <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-8">
+              {mobileGames.slice(0, 6).map((g) => <GameCard game={g} postImg={postImageMap[g.slug]} />)}
             </div>
           </section>
-        )}
+
+          <!-- ============ GAME PC / CONSOLE ============ -->
+          <section class="content-panel">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="section-title">Game PC / Console</h2>
+              <a href="/pc/" class="text-sm font-semibold muted hover:text-tap flex items-center">Xem thêm
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+            <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-x-5 gap-y-8">
+              {pcGames.slice(0, 6).map((g) => <GameCard game={g} postImg={postImageMap[g.slug]} />)}
+            </div>
+          </section>
+
+          <!-- ============ CẬP NHẬT MỚI ============ -->
+          {latestPosts.length > 0 && (
+            <section class="content-panel">
+              <div class="flex items-center justify-between mb-4">
+                <h2 class="section-title">Cập nhật mới</h2>
+                <a href="/cap-nhat/" class="text-sm font-semibold muted hover:text-tap flex items-center">Xem thêm
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+                </a>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-x-4">
+                {latestPosts.map((p) => <NewsRow post={p} game={gameBySlug[p.gameSlug]} postImg={postImageMap[p.gameSlug]} />)}
+              </div>
+            </section>
+          )}
+        </div>
       </div>
-      <aside class="home-sidebar min-w-0 space-y-5" aria-label="Khám phá thêm">
-        {randomPosts.length > 0 && (
-          <section class="post-panel p-4 sm:p-5" aria-labelledby="home-random-title">
-            <h2 id="home-random-title" class="section-title mb-3">Nên xem</h2>
-            <ol class="divide-y divide-[var(--gate-border)]">
-              {randomPosts.map((post, index) => (
-                <li>
-                  <a href={`/p/${post.slug}/`} class="flex items-start gap-3 py-3 text-sm font-semibold hover:text-tap">
-                    <span aria-hidden="true" class="sf grid size-6 shrink-0 place-items-center rounded-md text-xs text-tap">{index + 1}</span>
-                    <span class="line-clamp-2 leading-snug">{post.title}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </section>
+      <aside class="home-sidebar min-w-0 space-y-5 lg:space-y-0" aria-label="Khám phá thêm">
+        {(randomPosts.length > 0 || popularTags.length > 0) && (
+          <div class="grid min-w-0 gap-5 lg:col-start-2 lg:row-start-1 lg:self-stretch lg:grid-rows-[1fr_auto]">
+            {randomPosts.length > 0 && (
+              <section class="post-panel flex flex-col p-4 sm:p-5" aria-labelledby="home-random-title">
+                <h2 id="home-random-title" class="section-title mb-3">Nên xem</h2>
+                <ol class="divide-y divide-[var(--gate-border)] lg:grid lg:flex-1 lg:auto-rows-fr">
+                  {randomPosts.map((post, index) => (
+                    <li>
+                      <a href={`/p/${post.slug}/`} class="flex items-start gap-3 py-2 text-sm font-semibold hover:text-tap lg:h-full lg:items-center">
+                        <span aria-hidden="true" class="sf grid size-6 shrink-0 place-items-center rounded-md text-xs text-tap">{index + 1}</span>
+                        <span class="line-clamp-2 leading-snug">{post.title}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+            {popularTags.length > 0 && (
+              <section class="post-panel p-4 sm:p-5" aria-labelledby="home-keywords-title">
+                <h2 id="home-keywords-title" class="section-title mb-3">Nổi bật</h2>
+                <ul class="flex flex-wrap gap-1.5">
+                  {popularTags.map(tag => (
+                    <li class="min-w-0 max-w-full"><a class="chip block max-w-full truncate !px-2.5 !py-1 !text-xs hover:text-tap" href={`/tags/${tag.slug}/`}>#{tag.label}</a></li>
+                  ))}
+                </ul>
+              </section>
+            )}
+          </div>
         )}
-        {popularTags.length > 0 && (
-          <section class="post-panel p-4 sm:p-5" aria-labelledby="home-keywords-title">
-            <h2 id="home-keywords-title" class="section-title mb-3">Nổi bật</h2>
-            <ul class="flex flex-wrap gap-1.5">
-              {popularTags.map(tag => (
-                <li class="min-w-0 max-w-full"><a class="chip block max-w-full truncate !px-2.5 !py-1 !text-xs hover:text-tap" href={`/tags/${tag.slug}/`}>#{tag.label}</a></li>
-              ))}
-            </ul>
-          </section>
-        )}
-        <section class="post-panel p-4 sm:p-5" aria-labelledby="home-sponsor-title">
+        <section class="home-sponsor-panel post-panel p-4 sm:p-5 lg:col-start-2 lg:row-start-2" aria-labelledby="home-sponsor-title">
           <h2 id="home-sponsor-title" class="section-title mb-3">Liên kết</h2>
           <a href="mailto:contact@9gate.net" class="home-sponsor grid justify-items-center gap-3 rounded-xl border border-[var(--gate-border)] px-4 py-7 text-center hover:border-tap">
             <img src="/brand/9gate-legacy.png" alt="" width="180" height="62" loading="lazy" class="h-auto w-full max-w-[190px]" />
@@ -335,7 +340,8 @@ const jsonLd = [
   }
   @media (min-width: 1024px) {
     .hero-viewport { flex: 1 0 auto; }
-    .home-sidebar {
+    .home-main, .home-sidebar { display: contents; }
+    .home-sponsor-panel {
       position: sticky;
       top: calc(5.75rem + env(safe-area-inset-top, 0px));
     }
