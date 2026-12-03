@@ -2,7 +2,7 @@
 title: "Đại Chiến Hải Quân: game One Piece do dev Việt sản xuất"
 description: "Đại Chiến Hải Quân là game mobile MMORPG 2D thế giới mở chủ đề One Piece do đội ngũ Việt Nam phát triển, cho người chơi chọn phe Hải quân hoặc Hải tặc, sử dụng Haki và hơn 99 trái ác quỷ. Game đã mở test sơ bộ, ngày ra mắt chính thức chưa công bố."
 date: "2026-12-03T10:52:00+07:00"
-image: "https://i.postimg.cc/MKgkKkCz/hai-quan-cover.webp"
+image: "https://i.postimg.cc/3x6bFg8h/hai-quan-keyart.webp"
 game: "dai-chien-hai-quan"
 type: "Cập nhật"
 tags: ["Đại Chiến Hải Quân", "tải game Đại Chiến Hải Quân", "game One Piece", "MMORPG", "One Piece", "Game Việt"]
@@ -22,7 +22,7 @@ Theo ghi nhận của chúng tôi, tên studio phát triển và nhà phát hàn
 
 Ngay khi bắt đầu, người chơi phải lựa chọn gia nhập một trong hai thế lực đối đầu kinh điển của One Piece: Hải quân – đại diện cho công lý và trật tự, hoặc Hải tặc – những kẻ tự do dong buồm đi tìm kho báu. Việc chia phe không chỉ mang tính cốt truyện mà còn mở ra hàng loạt hoạt động cạnh tranh trực tiếp giữa hai cộng đồng người chơi.
 
-![Dàn nhân vật One Piece trong Đại Chiến Hải Quân](https://i.postimg.cc/s29bcM1b/hai-quan-1.webp)
+![Kiếm Sĩ Zoro trong Đại Chiến Hải Quân](https://i.postimg.cc/cJnk9rHp/hai-quan-fanpage-zoro.webp)
 
 Thay vì tạo một nhân vật vô danh, game thủ được hóa thân thành chính các gương mặt quen thuộc trong manga/anime như Shanks, Luffy, Sabo… Mỗi nhân vật sở hữu bộ kỹ năng riêng, bám sát năng lực của họ trong nguyên tác. Fanpage của game cũng đang lần lượt giới thiệu dàn nhân vật sẽ xuất hiện, trong đó có Kiếm Sĩ Zoro, Hỏa Quyền Ace và Râu Đen (Marshall D. Teach), cho thấy roster của Đại Chiến Hải Quân khá đồ sộ ngay từ giai đoạn đầu.
 
@@ -30,7 +30,7 @@ Thay vì tạo một nhân vật vô danh, game thủ được hóa thân thành
 
 Hệ thống sức mạnh của Đại Chiến Hải Quân bám sát nguyên tác với hai trụ cột: Haki và trái ác quỷ. Người chơi có thể trang bị, sử dụng các năng lực trái ác quỷ cho nhân vật của mình để tăng sức chiến đấu và mở khóa những kỹ năng đặc trưng. Theo thông tin từ nhà phát triển, game có hơn 99 trái ác quỷ khác nhau – con số đủ lớn để mỗi người chơi xây dựng hướng phát triển riêng cho nhân vật.
 
-![Gameplay Đại Chiến Hải Quân với Haki và trái ác quỷ](https://i.postimg.cc/TwdFHTD6/hai-quan-2.webp)
+![Luffy Gear 5 và gameplay Đại Chiến Hải Quân](https://i.postimg.cc/PqwV3PxB/hai-quan-fanpage-gear5.webp)
 
 Về hoạt động, trọng tâm của game nằm ở các nội dung cạnh tranh quy mô lớn giữa hai phe:
 
