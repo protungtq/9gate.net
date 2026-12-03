@@ -1,5 +1,5 @@
 ---
-title: "Wukong: Chiến Long Kỵ chính thức ra mắt 03/12 — MMORPG Tây Du cơ giáp của OEG, tặng 1 tỷ Kim Cương và loạt gift code tân thủ"
+title: "Wukong: Chiến Long Kỵ ra mắt 03/12, nhận gift code mới nhất"
 description: "Wukong: Chiến Long Kỵ, MMORPG tiên hiệp kết hợp cơ giáp do OEG phát hành, đã chính thức ra mắt lúc 10h ngày 03/12/2026 trên Android và iOS. Xem ngay lối chơi kỵ chiến, 7 hệ phái và danh sách gift code Wukong: Chiến Long Kỵ mới nhất kèm cách nhập code."
 date: "2026-12-03T10:52:00+07:00"
 image: "https://i.postimg.cc/WzbVrMn5/wukong-cover.webp"

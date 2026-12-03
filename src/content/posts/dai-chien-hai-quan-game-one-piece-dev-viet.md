@@ -1,5 +1,5 @@
 ---
-title: "Đại Chiến Hải Quân: Game One Piece MMORPG 2D do dev Việt sản xuất, hóa thân Luffy và Shanks tranh bá đại dương"
+title: "Đại Chiến Hải Quân: game One Piece do dev Việt sản xuất"
 description: "Đại Chiến Hải Quân là game mobile MMORPG 2D thế giới mở chủ đề One Piece do đội ngũ Việt Nam phát triển, cho người chơi chọn phe Hải quân hoặc Hải tặc, sử dụng Haki và hơn 99 trái ác quỷ. Game đã mở test sơ bộ, ngày ra mắt chính thức chưa công bố."
 date: "2026-12-03T10:52:00+07:00"
 image: "https://i.postimg.cc/MKgkKkCz/hai-quan-cover.webp"

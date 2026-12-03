@@ -1,5 +1,5 @@
 ---
-title: "Võ Lâm Truyền Kỳ EVO mở Beta Test ngày 17/12: MMORPG kiếm hiệp 3D thế hệ mới của VNGGames"
+title: "Võ Lâm Truyền Kỳ EVO mở Beta Test ngày 17/12"
 description: "Võ Lâm Truyền Kỳ EVO, MMORPG kiếm hiệp 3D thế hệ mới của VNGGames, mở Beta Test từ 10h00 ngày 17/12 đến 24/12/2026 trên Android, iOS và PC. Xem lịch beta, cách đăng ký tham gia và những điểm nổi bật như 6 môn phái, giao dịch tự do, linh thú trợ chiến."
 date: "2026-12-03T10:52:00+07:00"
 image: "https://i.postimg.cc/MHTkXzZT/evo-cover.webp"

@@ -1,5 +1,5 @@
 ---
-title: "Mưu Định Võ Lâm VTC ra mắt 9h sáng 17/12, mở tải từ 14/12, đăng ký trước nhận ngay tướng LSR"
+title: "Mưu Định Võ Lâm ra mắt 17/12, đăng ký trước nhận tướng LSR"
 description: "Mưu Định Võ Lâm – tựa game đấu tướng rảnh tay kiếm hiệp của VTC Mobile – mở tải ngày 14/12 và ra mắt chính thức 9h sáng 17/12/2026. Đăng ký trước ngay để nhận 200 Kim Nguyên Bảo cùng tướng phẩm chất LSR."
 date: "2026-12-03T10:52:00+07:00"
 image: "https://i.postimg.cc/3wXQcLfc/muu-dinh-cover.webp"
