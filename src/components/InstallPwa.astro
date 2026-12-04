@@ -11,7 +11,7 @@ const { siteName } = Astro.props;
     </div>
   </div>
   <div class="mt-3 flex flex-wrap items-center justify-end gap-2">
-    <button type="button" data-install-later class="rounded-lg px-3 py-2 text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">Để sau</button>
+    <button type="button" data-install-later class="rounded-lg px-3 py-2 text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">Bỏ qua</button>
     <button type="button" data-install-action class="rounded-lg border border-[var(--gate-border)] px-3 py-2 text-sm font-bold text-tap hover:bg-black/5 dark:hover:bg-white/10">Cài ứng dụng</button>
   </div>
   <div id="pwa-install-ios" class="muted mt-3 border-t border-[var(--gate-border)] pt-3 text-sm" hidden>
@@ -53,23 +53,16 @@ const { siteName } = Astro.props;
     const isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const isIOSSafari = isIOS && /Version\/.+Safari\//.test(ua) && !/CriOS|EdgiOS|FxiOS|OPiOS/.test(ua);
 
-    const visitKey = 'pwa-install-first-visit';
-    const sessionKey = 'pwa-install-visit-session';
-    const dismissKey = 'pwa-install-dismissed-until';
+    const dismissKey = 'pwa-install-dismissed-until-v2';
     const installedKey = 'pwa-install-completed';
-    const cooldown = 14 * 24 * 60 * 60 * 1000;
+    const cooldown = 7 * 24 * 60 * 60 * 1000;
 
     let prompt: InstallPrompt | undefined;
     let eligible = false;
     try {
-      let visit = sessionStorage.getItem(sessionKey);
-      if (visit === null) {
-        visit = localStorage.getItem(visitKey) ? 'return' : 'first';
-        localStorage.setItem(visitKey, '1');
-        sessionStorage.setItem(sessionKey, visit);
-      }
-      eligible = visit === 'return' && localStorage.getItem(installedKey) !== '1' &&
-        Date.now() >= Number(localStorage.getItem(dismissKey) || 0);
+      const previousDeadline = Number(localStorage.getItem('pwa-install-dismissed-until') || 0);
+      const deadline = Number(localStorage.getItem(dismissKey) ?? (previousDeadline - cooldown));
+      eligible = localStorage.getItem(installedKey) !== '1' && Date.now() >= deadline;
     } catch {
       // Skip the suggestion if browser storage is unavailable.
     }
