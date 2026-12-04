@@ -26,7 +26,7 @@ Các gift code dùng chung hiện có:
 - **VIP666**
 - **VIP888**
 
-Lưu ý: các code độc quyền của AFKMobi đã phát hết. Người chơi nên nhập code sớm vì code có thể hết lượt đổi hoặc hết hạn.
+Lưu ý: người chơi nên nhập code sớm vì code có thể hết lượt đổi hoặc hết hạn.
 
 ## Cách nhập gift code Idle Berserker
 
