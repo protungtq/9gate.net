@@ -1,19 +1,194 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+import { sample } from '../lib/sample';
+
+const siteName = '9Gate';
+const now = Date.now();
+const publishedPosts = await getCollection('posts', ({ data }) => {
+  const timestamp = data.date ? new Date(data.date).getTime() : 0;
+  return timestamp > 0 && timestamp <= now;
+});
+const suggestions = sample(publishedPosts, 24);
 ---
 
 <Layout
   title="Không tìm thấy trang"
-  description="Đường dẫn này hiện không có nội dung trên 9Gate."
+  description={`Đường dẫn này hiện không có nội dung trên ${siteName}.`}
   robots="noindex, follow"
 >
-  <section class="mx-auto max-w-xl py-14 text-center">
-    <p class="text-sm font-semibold text-tap">404</p>
-    <h1 class="mt-2 text-3xl font-extrabold">Không tìm thấy trang</h1>
-    <p class="muted mt-3">Trang này có thể đã chuyển địa chỉ hoặc đã được gỡ. Bạn có thể dùng ô tìm kiếm để tìm bài viết hoặc game.</p>
-    <div class="mt-6 flex flex-wrap justify-center gap-3">
-      <a class="btn btn-p" href="/">Trang chủ</a>
-      <a class="btn btn-o" href="/cap-nhat/">Xem bài viết</a>
-    </div>
-  </section>
+  <div class="error-page mx-auto max-w-[1152px] py-6 sm:py-10">
+    <section class="error-hero content-panel" aria-labelledby="error-title">
+      <div class="error-copy">
+        <h1 id="error-title">Không tìm thấy trang</h1>
+        <p class="muted">Bài viết hoặc game bạn tìm có thể đã chuyển địa chỉ. Thử tìm lại hoặc khám phá những bài bên dưới nhé.</p>
+        <div class="flex flex-wrap gap-2.5">
+          <a class="btn btn-p" href="/">Về trang chủ</a>
+          <a class="btn btn-o" href="/tim-kiem/">Tìm bài viết</a>
+        </div>
+      </div>
+      <div class="error-art" aria-hidden="true">
+        <div class="error-orbit"></div>
+        <div class="error-orbit error-orbit-small"></div>
+        <span class="error-number">404</span>
+        <span class="error-spark error-spark-top">✦</span>
+        <span class="error-spark error-spark-bottom">✧</span>
+      </div>
+    </section>
+
+    {suggestions.length > 0 && (
+      <section class="content-panel error-reading" aria-labelledby="error-reading-title">
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2 sm:mb-5">
+          <h2 class="section-title" id="error-reading-title">Có thể bạn quan tâm</h2>
+          <a class="text-sm font-semibold text-tap hover:underline" href="/cap-nhat/">Xem thêm bài viết →</a>
+        </div>
+        <ul class="error-posts" data-error-recommendations>
+          {suggestions.map(({ id, data }, index) => (
+            <li hidden={index >= 5}>
+              <a class="error-post" href={`/p/${id.replace(/\.(md|mdx)$/i, '')}/`}>
+                <div class="error-thumb">
+                  {data.image ? (
+                    <img src={data.image} alt="" title={data.title} width="320" height="180" loading="lazy" decoding="async" />
+                  ) : (
+                    <span aria-hidden="true">✦</span>
+                  )}
+                </div>
+                <div class="error-post-copy">
+                  {data.tags?.[0] && <span class="error-tag text-tap">{data.tags[0]}</span>}
+                  <h3>{data.title}</h3>
+                </div>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
 </Layout>
+
+<style>
+  .error-hero {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    align-items: center;
+    gap: 1.5rem;
+    overflow: hidden;
+    padding: clamp(1.4rem, 4vw, 3.2rem);
+    background:
+      radial-gradient(ellipse at 96% 2%, rgb(var(--gate-accent) / 16%), transparent 63%),
+      linear-gradient(130deg, var(--gate-panel), var(--gate-inset));
+  }
+  .error-copy h1 {
+    max-width: 15ch;
+    margin: 0;
+    font-size: clamp(2rem, 4.6vw, 3.75rem);
+    font-weight: 850;
+    line-height: 1.07;
+    letter-spacing: -.04em;
+  }
+  .error-copy p { max-width: 42ch; margin-block: 1rem 1.4rem; line-height: 1.6; }
+  .error-art {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    min-height: 9.25rem;
+    color: rgb(var(--gate-accent));
+    border-radius: 1.3rem;
+    border: 1px solid rgb(var(--gate-accent) / 16%);
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 45% 50%, rgb(var(--gate-accent) / 14%), transparent 70%),
+      radial-gradient(circle, rgb(var(--gate-accent) / 18%) 1px, transparent 1.3px) 0 0 / 14px 14px;
+  }
+  .error-number {
+    font-family: system-ui, sans-serif;
+    font-size: clamp(5rem, 12vw, 9rem);
+    font-weight: 900;
+    line-height: 1;
+    letter-spacing: -.075em;
+    text-shadow: 0 .045em 0 rgb(var(--gate-accent) / 17%);
+    padding-right: .075em;
+  }
+  .error-orbit {
+    position: absolute;
+    z-index: -1;
+    inset: 16% 9%;
+    border: 1px solid rgb(var(--gate-accent) / 33%);
+    border-radius: 50%;
+    transform: rotate(-15deg);
+  }
+  .error-orbit-small {
+    inset: 12% 16%;
+    transform: rotate(17deg);
+    border-style: dashed;
+    opacity: .7;
+  }
+  .error-spark { position: absolute; font-size: 1.35rem; line-height: 1; }
+  .error-spark-top { top: 15%; right: 12%; }
+  .error-spark-bottom { bottom: 19%; left: 13%; }
+  .error-reading { margin-top: clamp(1rem, 2.5vw, 1.7rem); }
+  .error-posts { display: grid; gap: .7rem; grid-template-columns: minmax(0, 1fr); }
+  .error-posts li { min-width: 0; }
+  .error-posts li[hidden] { display: none; }
+  .error-post {
+    display: grid;
+    grid-template-columns: minmax(5.25rem, 33%) minmax(0, 1fr);
+    align-items: center;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid var(--gate-border);
+    border-radius: .8rem;
+    background: var(--gate-inset);
+    transition: border-color .2s ease;
+  }
+  .error-post:is(:hover, :focus-visible) { border-color: rgb(var(--gate-accent) / 65%); }
+  .error-thumb {
+    aspect-ratio: 16 / 9;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    background: rgb(var(--gate-accent) / 15%);
+    color: rgb(var(--gate-accent));
+  }
+  .error-thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .error-post-copy { min-width: 0; padding: .65rem .75rem; }
+  .error-tag { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .75rem; font-weight: 700; }
+  .error-post h3 {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    margin: .25rem 0 0;
+    font-size: .94rem;
+    font-weight: 750;
+    line-height: 1.35;
+  }
+  @media (min-width: 640px) {
+    .error-hero { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: 2rem; }
+    .error-art { min-height: 12rem; }
+    .error-posts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (min-width: 1024px) {
+    .error-posts { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .9rem; }
+    .error-post { display: block; }
+    .error-post-copy { padding: .8rem; }
+    .error-art { min-height: 13.5rem; }
+  }
+</style>
+
+<script>
+  import { sample } from '../lib/sample';
+
+  const recommendations = document.querySelector('[data-error-recommendations]');
+  if (recommendations) {
+    const cards = [...recommendations.querySelectorAll<HTMLLIElement>('li')];
+    const selected = sample(cards, 5);
+    for (const card of cards) card.hidden = true;
+    for (const card of selected) {
+      card.hidden = false;
+      recommendations.append(card);
+    }
+  }
+</script>
