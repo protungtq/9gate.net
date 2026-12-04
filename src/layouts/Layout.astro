@@ -91,7 +91,11 @@ const isActive = (href: string) =>
 
   {schemaText && <script type="application/ld+json" set:html={schemaText} />}
 
-  <link rel="icon" type="image/x-icon" sizes="16x16" href="/favicon.ico" />
+  <link rel="icon" href="/favicon.ico?v=pwa1" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" href="/favicon-192.png" sizes="192x192" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="apple-mobile-web-app-title" content="9Gate" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@400..900&display=swap" rel="stylesheet" />
@@ -211,6 +215,12 @@ const isActive = (href: string) =>
   </footer>
 
   <script>
+    if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(error => {
+        console.warn('Không đăng ký được chế độ ngoại tuyến.', error);
+      });
+    }
+
     import { loadSearchIndex, searchEntries, searchResultLink } from '../lib/siteSearch';
 
     const copyrightYear = document.getElementById('copyright-year');
