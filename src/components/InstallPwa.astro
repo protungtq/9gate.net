@@ -1,0 +1,137 @@
+---
+const { siteName } = Astro.props;
+---
+
+<aside id="pwa-install-card" class="post-panel pwa-install-card" aria-labelledby="pwa-install-title" hidden>
+  <div class="flex items-start gap-3">
+    <img src="/icons/apple-touch-icon.png" alt="" width="40" height="40" class="size-10 shrink-0 rounded-xl" />
+    <div class="min-w-0">
+      <h2 id="pwa-install-title" class="font-bold leading-snug">Cài {siteName}</h2>
+      <p class="muted mt-1 text-sm leading-snug">Mở nhanh từ màn hình chính như một ứng dụng.</p>
+    </div>
+  </div>
+  <div class="mt-3 flex flex-wrap items-center justify-end gap-2">
+    <button type="button" data-install-later class="rounded-lg px-3 py-2 text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">Để sau</button>
+    <button type="button" data-install-action class="rounded-lg border border-[var(--gate-border)] px-3 py-2 text-sm font-bold text-tap hover:bg-black/5 dark:hover:bg-white/10">Cài ứng dụng</button>
+  </div>
+  <div id="pwa-install-ios" class="muted mt-3 border-t border-[var(--gate-border)] pt-3 text-sm" hidden>
+    Trong Safari, bấm <strong>Chia sẻ</strong>, chọn <strong>Thêm vào màn hình chính</strong> và bật <strong>Mở dưới dạng ứng dụng web</strong> nếu có.
+  </div>
+</aside>
+
+<style>
+  .pwa-install-card {
+    position: fixed;
+    z-index: 45;
+    right: 1rem;
+    bottom: calc(4.75rem + env(safe-area-inset-bottom, 0px));
+    width: min(22rem, calc(100% - 2rem));
+    padding: 1rem;
+  }
+  .pwa-install-card[hidden] { display: none; }
+  @media (min-width: 1024px) {
+    .pwa-install-card { right: 1.5rem; bottom: 1.5rem; }
+  }
+</style>
+
+<script>
+  interface InstallPrompt extends Event {
+    prompt(): Promise<unknown>;
+    userChoice: Promise<{ outcome: 'accepted' | 'dismissed' }>;
+  }
+
+  const card = document.querySelector<HTMLElement>('#pwa-install-card');
+  if (card) setupInstallCard(card);
+
+  function setupInstallCard(card: HTMLElement) {
+    const action = card.querySelector<HTMLButtonElement>('[data-install-action]')!;
+    const later = card.querySelector<HTMLButtonElement>('[data-install-later]')!;
+    const instructions = card.querySelector<HTMLElement>('#pwa-install-ios')!;
+    const standalone = window.matchMedia('(display-mode: standalone)');
+    const iosNavigator = navigator as Navigator & { standalone?: boolean };
+    const ua = navigator.userAgent;
+    const isIOS = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const isIOSSafari = isIOS && /Version\/.+Safari\//.test(ua) && !/CriOS|EdgiOS|FxiOS|OPiOS/.test(ua);
+
+    const visitKey = 'pwa-install-first-visit';
+    const sessionKey = 'pwa-install-visit-session';
+    const dismissKey = 'pwa-install-dismissed-until';
+    const installedKey = 'pwa-install-completed';
+    const cooldown = 14 * 24 * 60 * 60 * 1000;
+
+    let prompt: InstallPrompt | undefined;
+    let eligible = false;
+    try {
+      let visit = sessionStorage.getItem(sessionKey);
+      if (visit === null) {
+        visit = localStorage.getItem(visitKey) ? 'return' : 'first';
+        localStorage.setItem(visitKey, '1');
+        sessionStorage.setItem(sessionKey, visit);
+      }
+      eligible = visit === 'return' && localStorage.getItem(installedKey) !== '1' &&
+        Date.now() >= Number(localStorage.getItem(dismissKey) || 0);
+    } catch {
+      // Skip the suggestion if browser storage is unavailable.
+    }
+
+    if (!eligible || standalone.matches || iosNavigator.standalone) return;
+
+    function hide() {
+      card.hidden = true;
+      eligible = false;
+      prompt = undefined;
+    }
+
+    function dismiss() {
+      hide();
+      try { localStorage.setItem(dismissKey, String(Date.now() + cooldown)); } catch {}
+    }
+
+    function installed() {
+      hide();
+      try { localStorage.setItem(installedKey, '1'); } catch {}
+    }
+
+    window.addEventListener('beforeinstallprompt', event => {
+      if (!eligible) return;
+      event.preventDefault();
+      prompt = event as InstallPrompt;
+      action.textContent = 'Cài ứng dụng';
+      action.removeAttribute('aria-expanded');
+      action.removeAttribute('aria-controls');
+      instructions.hidden = true;
+      card.hidden = false;
+    });
+    window.addEventListener('appinstalled', installed);
+    standalone.addEventListener('change', event => { if (event.matches) installed(); });
+    later.addEventListener('click', dismiss);
+
+    action.addEventListener('click', async () => {
+      if (prompt) {
+        const install = prompt;
+        prompt = undefined;
+        action.disabled = true;
+        try {
+          await install.prompt();
+          const { outcome } = await install.userChoice;
+          if (outcome === 'accepted') installed();
+          else dismiss();
+        } catch {
+          dismiss();
+        } finally {
+          action.disabled = false;
+        }
+      } else if (isIOSSafari && !action.disabled) {
+        instructions.hidden = !instructions.hidden;
+        action.setAttribute('aria-expanded', String(!instructions.hidden));
+      }
+    });
+
+    if (isIOSSafari) {
+      action.textContent = 'Hướng dẫn cài';
+      action.setAttribute('aria-controls', instructions.id);
+      action.setAttribute('aria-expanded', 'false');
+      card.hidden = false;
+    }
+  }
+</script>

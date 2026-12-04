@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import InstallPwa from '../components/InstallPwa.astro';
 import games from '../data/games.json';
 import { absoluteImage } from '../lib/seo';
 
@@ -213,6 +214,8 @@ const isActive = (href: string) =>
       </div>
     </div>
   </footer>
+
+  {!/^\/tools(?:\/|$)/.test(path) && <InstallPwa {siteName} />}
 
   <script>
     if (import.meta.env.PROD && 'serviceWorker' in navigator) {
