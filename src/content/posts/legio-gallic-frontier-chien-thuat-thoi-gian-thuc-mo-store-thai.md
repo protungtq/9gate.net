@@ -5,7 +5,7 @@ date: 2026-12-07T09:55:00+07:00
 image: https://i.postimg.cc/90y46gS5/legio-gallic-frontier-cover.webp
 game: legio-gallic-frontier
 type: "Cập nhật"
-tags: [Legio: Gallic Frontier, "tải game Legio Gallic Frontier", "Stefan Aleksikj", "chiến thuật thời gian thực", "Chiến thuật"]
+tags: ["Legio: Gallic Frontier", "tải game Legio Gallic Frontier", "Stefan Aleksikj", "chiến thuật thời gian thực", "Chiến thuật"]
 ---
 
 **Legio: Gallic Frontier**, game chiến thuật thời gian thực trên di động của nhà phát triển độc lập **Stefan Aleksikj**, đã chính thức mở trên store Thái cho hệ điều hành Android. Phiên bản iOS được nhà phát triển cho biết sẽ ra mắt sau.

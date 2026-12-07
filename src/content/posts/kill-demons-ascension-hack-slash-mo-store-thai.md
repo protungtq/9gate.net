@@ -5,7 +5,7 @@ date: 2026-12-07T09:40:00+07:00
 image: https://i.postimg.cc/LXcY0FyF/kill-demons-ascension-cover.webp
 game: kill-demons-ascension
 type: "Cập nhật"
-tags: [KILL DEMONS: ASCENSION, "tải game KILL DEMONS ASCENSION", "THREEAN SOFT", "hack and slash", "Hành động"]
+tags: ["KILL DEMONS: ASCENSION", "tải game KILL DEMONS ASCENSION", "THREEAN SOFT", "hack and slash", "Hành động"]
 ---
 
 **KILL DEMONS: ASCENSION**, game hack and slash dark fantasy trên di động của studio **THREEAN SOFT**, đã chính thức mở trên store Thái cho hệ điều hành Android.

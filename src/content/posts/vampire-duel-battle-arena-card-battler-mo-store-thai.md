@@ -5,7 +5,7 @@ date: 2026-12-07T09:45:00+07:00
 image: https://i.postimg.cc/MTCMrJsw/vampire-duel-battle-arena-cover.webp
 game: vampire-duel-battle-arena
 type: "Cập nhật"
-tags: [Vampire Duel: Battle Arena, "tải game Vampire Duel", "Plushy Bug LTD", "card battler", "Thẻ bài", "Chiến thuật"]
+tags: ["Vampire Duel: Battle Arena", "tải game Vampire Duel", "Plushy Bug LTD", "card battler", "Thẻ bài", "Chiến thuật"]
 ---
 
 **Vampire Duel: Battle Arena**, game đấu bài trên di động phong cách gothic đen tối của studio **Plushy Bug LTD**, đã chính thức mở trên store Thái cho hệ điều hành Android.

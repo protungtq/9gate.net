@@ -5,7 +5,7 @@ date: 2026-12-07T09:30:00+07:00
 image: https://i.postimg.cc/852JngZq/fire-emblem-fortunes-weave-cover.webp
 game: fire-emblem-fortunes-weave
 type: "Cập nhật"
-tags: [Fire Emblem: Fortune's Weave, "tải game Fire Emblem: Fortune's Weave", Nintendo, "DLC Wave 2 Godly Aid", "Chiến thuật", "Nhập vai"]
+tags: ["Fire Emblem: Fortune's Weave", "tải game Fire Emblem: Fortune's Weave", Nintendo, "DLC Wave 2 Godly Aid", "Chiến thuật", "Nhập vai"]
 ---
 
 Nintendo xác nhận DLC **Expansion Pass Wave 2: Godly Aid** của **Fire Emblem: Fortune's Weave** sẽ ra mắt vào ngày **16/12/2026** trên Nintendo Switch 2. Cùng ngày, bản cập nhật miễn phí **Ver. 1.2.0** cũng sẽ đến tay toàn bộ người chơi.
