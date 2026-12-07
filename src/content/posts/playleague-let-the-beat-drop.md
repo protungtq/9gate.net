@@ -10,7 +10,7 @@ PlayLeague – Let The Beat Drop!, ngày hội offline lớn nhất năm 2026 c�
 
 ## **1. Chọn vé nào: Challenger, Rookie hay Newbie**
 
-Vé mở bán từ 12h00 ngày 17/11/2026, duy nhất trên Ticketbox, số lượng có hạn. Mỗi vé dùng được cả hai ngày, check-in 01 lần mỗi ngày. Có 3 hạng vé, khác nhau khá nhiều về quyền lợi nên đừng mua theo cảm tính:
+Vé mở bán từ 12h00 ngày 17/11/2026, duy nhất trên [Ticketbox](https://ticketbox.vn/playleague-let-the-beat-drop-26841), số lượng có hạn. Mỗi vé dùng được cả hai ngày, check-in 01 lần mỗi ngày. Có 3 hạng vé, khác nhau khá nhiều về quyền lợi nên đừng mua theo cảm tính:
 
 <img src="https://i.ibb.co/ZbjN0dN/playleague-tickets-750.webp" alt="Bảng quyền lợi 3 hạng vé PlayLeague: Challenger, Rookie và Newbie" width="750" height="699" loading="lazy">
 
