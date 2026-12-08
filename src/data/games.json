@@ -49175,5 +49175,66 @@
     "seoTitle": "Vampire Duel: Battle Arena - Tải game, cập nhật, review | 9Gate",
     "slug": "vampire-duel-battle-arena",
     "website": "https://play.google.com/store/apps/details?id=vampire.hunter.duel.card.battle.arena"
+  },
+  {
+    "slug": "ananta",
+    "name": "ANANTA",
+    "publisher": "NetEase Games",
+    "genre": "Nhập vai, Thế giới mở, Hành động",
+    "platforms": [
+      "Mobile",
+      "PC",
+      "PS5"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/zBjVhWFn/ananta-icon.webp",
+    "cover": "https://i.postimg.cc/9Mpr9TY0/ananta-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=mtfj5ESbuHE",
+    "description": "ANANTA là game RPG thế giới mở đô thị miễn phí do Naked Rain Studio phát triển và NetEase Games phát hành, ra mắt toàn cầu ngày 15/1/2027 trên PS5, PC, iOS và Android. Người chơi khám phá hai thành phố Nova City và Chongxiao, chuyển đổi giữa nhiều nhân vật có nghề nghiệp riêng như giao hàng, cảnh sát tuần tra hay hacker, di chuyển bằng mô tô, xe hơi, thuyền và wingsuit, đồng thời chiến đấu bằng võ thuật đường phố với đủ loại vật dụng quanh mình.",
+    "website": "https://www.anantagame.com",
+    "android": "https://play.google.com/store/apps/details?id=com.netease.anantana",
+    "ios": "https://apps.apple.com/us/app/ananta/id6776533126",
+    "seoTitle": "ANANTA - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "ANANTA là game RPG thế giới mở đô thị miễn phí do Naked Rain Studio phát triển và NetEase Games phát hành, ra mắt toàn cầu ngày 15/1/2027 trên PS5, PC",
+    "seoKeywords": "ANANTA, tải ANANTA, NetEase Games, Nhập vai, Thế giới mở, Hành động",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "task-bar-and-dragons",
+    "name": "TASK BAR & DRAGONS",
+    "publisher": "GungHo Online Entertainment",
+    "genre": "Idle defense",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/hvth1j2x/task-bar-and-dragons-icon.webp",
+    "cover": "https://i.postimg.cc/4d5mctQ6/task-bar-and-dragons-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=GQ0_b_r6Ors",
+    "description": "TASK BAR & DRAGONS là game idle defense thường trú trên desktop do GungHo Online Entertainment phát triển, thuộc dòng Puzzle & Dragons. Đàn quái vật tự chiến đấu ở góc dưới màn hình PC trong lúc bạn làm việc, thu thập trứng, rương kho báu, dung hợp quái vật và nâng cấp pháo đài. Game mở Early Access trên Steam ngày 23/12/2026, chơi miễn phí trên Windows.",
+    "website": "https://store.steampowered.com/app/5099520/TASK_BAR_DRAGONS/",
+    "seoTitle": "TASK BAR & DRAGONS - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "TASK BAR & DRAGONS là game idle defense thường trú trên desktop do GungHo Online Entertainment phát triển, thuộc dòng Puzzle & Dragons. Đàn quái vật t",
+    "seoKeywords": "TASK BAR & DRAGONS, tải TASK BAR & DRAGONS, GungHo Online Entertainment, Idle defense",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "sandcastle",
+    "name": "Sandcastle",
+    "publisher": "Future Friends Games",
+    "genre": "Sandbox, Mô phỏng, Thư giãn",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/0jyr0QVG/sandcastle-icon.webp",
+    "cover": "https://i.postimg.cc/Gtm9x2Xv/sandcastle-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=h51t_H60Y_w",
+    "description": "Sandcastle là game sandbox xây dựng thư giãn của Bubblebird Studio, do Future Friends Games phát hành trên Steam cho Windows, macOS và Linux. Người chơi đắp lâu đài cát trên bãi biển nhiệt đới với hệ thống vật lý nước và cát mô phỏng thật: đào hào, dựng tháp, trang trí bằng vỏ sò và gỗ trôi, rồi xem sóng biển bào mòn công trình. Game có 10 bố cục bãi biển để mở khóa và lối chơi không giới hạn thời gian.",
+    "website": "https://store.steampowered.com/app/3216520/Sandcastle/",
+    "seoTitle": "Sandcastle - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Sandcastle là game sandbox xây dựng thư giãn của Bubblebird Studio, do Future Friends Games phát hành trên Steam cho Windows, macOS và Linux. Người ch",
+    "seoKeywords": "Sandcastle, tải Sandcastle, Future Friends Games, Sandbox, Mô phỏng, Thư giãn",
+    "addedAt": "2026-12-08"
   }
 ]
