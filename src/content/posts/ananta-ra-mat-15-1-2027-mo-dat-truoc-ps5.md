@@ -1,20 +1,20 @@
 ---
 title: "ANANTA ra mắt 15/1/2027, mở đặt trước trên PS5"
-description: "ANANTA, RPG thế giới mở đô thị miễn phí của NetEase Games, ra mắt toàn cầu 15/1/2027 trên PS5, PC, iOS và Android. Bản PS5 đã mở đặt trước kèm gói quà."
+description: "ANANTA, RPG thế giới mở đô thị miễn phí của NetEase Games, ra mắt toàn cầu 15/1/2027 trên PS5, PC, iOS và Android, tại Việt Nam do VNGGames phát hành độc quyền. Bản PS5 đã mở đặt trước kèm gói quà."
 date: 2026-12-08T16:00:00+07:00
 image: https://i.postimg.cc/9Mpr9TY0/ananta-cover.webp
 game: ananta
 type: "Cập nhật"
-tags: ["ANANTA", "tải game ANANTA", "NetEase Games", "đặt trước PS5", "RPG thế giới mở", "game đô thị"]
+tags: ["ANANTA", "tải game ANANTA", "VNGGames", "NetEase Games", "đặt trước PS5", "RPG thế giới mở", "game đô thị"]
 ---
 
-ANANTA sẽ ra mắt toàn cầu vào ngày 15/1/2027 trên PlayStation 5, PC, iOS và Android dưới dạng game miễn phí. Trước thềm phát hành, NetEase Games tung trailer tổng quan dài khoảng 8 phút và mở đặt trước cho bản PS5 trên PlayStation Store.
+ANANTA sẽ ra mắt toàn cầu vào ngày 15/1/2027 trên PlayStation 5, PC, iOS và Android dưới dạng game miễn phí. Trước thềm phát hành, NetEase Games tung trailer tổng quan dài khoảng 8 phút và mở đặt trước cho bản PS5 trên PlayStation Store. Tại Việt Nam, ANANTA do VNGGames phát hành độc quyền.
 
 ## Thông tin nhanh
 
 - **Tên game:** ANANTA
 - **Nhà phát triển:** Naked Rain Studio
-- **Nhà phát hành:** NetEase Games
+- **Nhà phát hành:** NetEase Games (toàn cầu), VNGGames (Việt Nam)
 - **Thể loại:** RPG thế giới mở đô thị
 - **Ngày ra mắt:** 15/1/2027 (toàn cầu)
 - **Nền tảng:** PS5, PC (client riêng và Steam), iOS, Android
@@ -54,4 +54,7 @@ PS5, PC (client riêng và Steam), iOS và Android.
 Có. Game miễn phí chơi, gói đặt trước trên PS5 chỉ là lựa chọn thêm để nhận quà, không bắt buộc.
 
 **Ai làm ANANTA?**
-Game do Naked Rain Studio phát triển và NetEase Games phát hành.
+Game do Naked Rain Studio phát triển, NetEase Games phát hành toàn cầu và VNGGames phát hành độc quyền tại Việt Nam.
+
+**ANANTA tại Việt Nam do ai phát hành?**
+VNGGames là đơn vị phát hành độc quyền ANANTA tại Việt Nam.

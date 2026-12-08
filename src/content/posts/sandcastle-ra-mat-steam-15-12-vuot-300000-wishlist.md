@@ -27,7 +27,7 @@ Trong Sandcastle, người chơi vào vai người xây lâu đài trên một b
 
 Điểm nhấn của game nằm ở hệ thống mô phỏng vật lý nước và cát. Cát có thể nén chặt, sụp đổ hoặc giữ nguyên hình dáng tùy thuộc vào độ ẩm và lực tác động, trong khi sóng biển chảy vào hào, đọng lại thành vũng và bào mòn dần chân tường. Đào hào quá mỏng thì tháp có thể bị sụt, còn gia cố bằng cát ẩm sẽ giúp công trình đứng vững hơn trước thủy triều.
 
-![Lâu đài cát trong Sandcastle với tháp, tường thành và đồ trang trí bãi biển](https://i.postimg.cc/x81q3C6v/sandcastle-1.webp)
+![Lâu đài cát trong Sandcastle với tháp, tường thành và đồ trang trí bãi biển](https://i.postimg.cc/cLKLXP0k/sandcastle-1b.webp)
 
 ## Không giới hạn thời gian, nhiều bãi biển để mở khóa
 
