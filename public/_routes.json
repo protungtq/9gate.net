@@ -2,6 +2,7 @@
   "version": 1,
   "include": [
     "/news-sitemap.xml",
+    "/cap-nhat/chu-de/*",
     "/game/cn/*",
     "/game/h5/*",
     "/game/hk/*",
