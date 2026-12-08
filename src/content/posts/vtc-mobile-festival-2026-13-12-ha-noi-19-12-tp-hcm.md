@@ -1,7 +1,7 @@
 ---
 title: "VTC Mobile Festival 2026: 13/12 Hà Nội, 19/12 TP.HCM"
 description: "VTC Mobile Festival 2026 'All in together' kỷ niệm 16 năm VTC Mobile, tổ chức 2 đêm tri ân khách hàng và đối tác: 13/12 tại Hà Nội và 19/12 tại TP.HCM, quy tụ 16 tựa game."
-date: 2026-12-08T11:50:00+07:00
+date: 2026-12-08T11:47:00+07:00
 image: https://i.postimg.cc/kGJphkz2/vtc-festival-cover.webp
 game: vtc-mobile
 type: "Sự kiện"
