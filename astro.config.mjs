@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 import tailwind from '@astrojs/tailwind';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { relative, sep } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { parse, serializeOuter } from 'parse5';
 
 const followedDomains = ['game8.info', 'vuivui.org', 'gamethuviet.com'];
@@ -11,12 +13,20 @@ function externalLinks() {
     hooks: {
       'astro:build:done': async ({ dir, logger }) => {
         const site = new URL('https://9gate.net');
+        const outputDir = fileURLToPath(dir);
         let changed = 0;
         let imageTitles = 0;
 
         for (const file of await readdir(dir, { recursive: true, withFileTypes: true })) {
           if (!file.isFile() || !file.name.endsWith('.html')) continue;
           const path = file.parentPath + '/' + file.name;
+          const route = relative(outputDir, path).split(sep).join('/');
+          if (/[^\x21-\x7e]|%[a-f0-9]{2}/i.test(route) ||
+              (route.startsWith('cap-nhat/chu-de/') &&
+               !/^cap-nhat\/chu-de\/[a-z0-9]+(?:-[a-z0-9]+)*(?:\/(?:[2-9]|[1-9][0-9]+))?\/index\.html$/.test(route))) {
+            throw new Error(`URL cần slug không dấu: /${route}`);
+          }
+
           const html = await readFile(path, 'utf8');
           const document = parse(html, { sourceCodeLocationInfo: true });
           const edits = [];
