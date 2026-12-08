@@ -7,52 +7,23 @@ import games from '../../data/games.json';
 import { gameImage, latestPostImageMap } from '../../lib/gameArt';
 import { breadcrumbSchema, listSchema } from '../../lib/seo';
 import { featuredGroups, POST_PAGE_SIZE, tagSlug } from '../../lib/tags';
+import { updateTopics } from '../../lib/updateTopics';
 
 export async function getStaticPaths() {
   const pageSize = POST_PAGE_SIZE;
   const entries = await getCollection('posts');
-  const posts = entries
-    .map(({ id, data }) => ({
-      slug: id.replace(/\.(md|mdx)$/i, ''),
-      title: data.title ?? 'Bài viết',
-      image: data.image ?? '',
-      tag: data.tags?.[0] || 'Bài viết',
-      tags: data.tags ?? [],
-      dateText: data.date ? new Date(data.date).toLocaleDateString('vi-VN', {
-        day: '2-digit', month: '2-digit', year: 'numeric',
-      }) : '',
-      _ts: data.date ? new Date(data.date).getTime() : 0,
-      gameSlug: data.game || '',
-    }))
-    .sort((a, b) => b._ts - a._ts || a.slug.localeCompare(b.slug));
-
+  const { posts, topics } = updateTopics(entries);
   const postImageMap = latestPostImageMap(posts);
-  const postsByTag = new Map<string, { label: string; posts: typeof posts }>();
-
-  for (const post of posts) {
-    for (const label of post.tags) {
-      const key = label.toLowerCase().normalize();
-      const group = postsByTag.get(key) ?? { label, posts: [] };
-      if (group.posts.at(-1) !== post) group.posts.push(post);
-      postsByTag.set(key, group);
-    }
-  }
-
-  const usedSlugs = new Set<string>();
-  const filters = [{ label: 'Tất cả', path: '', posts }];
-  for (const [key, group] of postsByTag) {
-    const base = key.replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'chu-de';
-    let slug = base;
-    for (let suffix = 2; usedSlugs.has(slug); suffix++) slug = `${base}-${suffix}`;
-    usedSlugs.add(slug);
-    filters.push({ label: group.label, path: `chu-de/${slug}`, posts: group.posts });
-  }
+  const filters = [
+    { label: 'Tất cả', path: '', posts },
+    ...topics.map(({ label, slug, posts }) => ({ label, path: `chu-de/${slug}`, posts })),
+  ];
 
   const pagePath = (filterPath: string, number: number) =>
     [filterPath, number > 1 ? String(number) : ''].filter(Boolean).join('/');
   const pageHref = (filterPath: string, number: number) => {
     const path = pagePath(filterPath, number);
-    return path ? `/cap-nhat/${encodeURI(path)}/` : '/cap-nhat/';
+    return path ? `/cap-nhat/${path}/` : '/cap-nhat/';
   };
 
   // Thanh chip chỉ hiện tag nổi bật (top 20 theo số bài); các trang lọc chu-de vẫn giữ nguyên.
