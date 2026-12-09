@@ -2,7 +2,7 @@
 title: "Drone vs Zombie: Air Strike lên Google Play, bắn zombie từ AC130"
 description: "Drone vs Zombie: Air Strike của VNGGames Studios đã có trên Google Play: điều khiển War Drone và pháo hạm AC130 bắn zombie từ trên cao, bảo vệ người sống sót."
 date: 2026-12-09T08:00:00+07:00
-image: https://i.postimg.cc/FHQ47pHp/drone-vs-zombie-air-strike-cover.webp
+image: https://i.postimg.cc/W4KGmXft/drone-vs-zombie-air-strike-cover.webp
 game: drone-vs-zombie-air-strike
 type: "Cập nhật"
 tags: ["Drone vs Zombie: Air Strike", "tải game Drone vs Zombie: Air Strike", VNGGames Studios, zombie, "bắn súng 3D"]
@@ -25,7 +25,7 @@ tags: ["Drone vs Zombie: Air Strike", "tải game Drone vs Zombie: Air Strike", 
 
 Điểm khác biệt của game nằm ở việc luân chuyển giữa hai phương tiện. War Drone nhanh, cơ động và chính xác, hợp để bám đuổi từng zombie chạy nhanh đang lao về phía đội hình đồng minh. Ngược lại, AC130 bay vòng trên cao và trút hỏa lực hạng nặng xuống cả một đoạn phố khi bầy xác sống tràn kín mặt đường.
 
-![Drone vs Zombie: Air Strike - ngắm bắn zombie từ trên cao](https://i.postimg.cc/qvdTzwv5/drone-vs-zombie-air-strike-1.webp)
+![Drone vs Zombie: Air Strike - ngắm bắn zombie từ trên cao](https://i.postimg.cc/Ls7tkN01/drone-vs-zombie-air-strike-1.webp)
 
 Mỗi nhiệm vụ đều xoay quanh việc giữ người sống sót an toàn: quét mặt đất, chọn mục tiêu ưu tiên và khai hỏa trước khi bầy zombie phá vỡ phòng tuyến. Nhịp chơi vì thế thiên về quan sát, chọn thời điểm và phân bổ hỏa lực hơn là xả đạn liên tục.
 
@@ -35,7 +35,7 @@ Kho vũ khí gồm súng Gatling, rocket và tên lửa, nhưng người chơi p
 
 Sau mỗi trận, vàng kiếm được dùng để nâng cấp súng, rocket và tên lửa, đồng thời mở thêm đạn thông minh, thiết bị gây nhiễu, biện pháp đối kháng và tháp pháo tự bám mục tiêu. Khi tình hình vượt kiểm soát, người chơi còn có thể gọi xe tăng, bộ binh hỗ trợ dưới mặt đất, hoặc kích hoạt siêu vũ khí như drone EMP, loạt tên lửa chùm và đàn drone.
 
-![Drone vs Zombie: Air Strike - đối đầu zombie đột biến](https://i.postimg.cc/x1S2c51Z/drone-vs-zombie-air-strike-2.webp)
+![Drone vs Zombie: Air Strike - đối đầu zombie đột biến](https://i.postimg.cc/CKtGCm68/drone-vs-zombie-air-strike-2.webp)
 
 ## Kẻ thù và chế độ chơi
 

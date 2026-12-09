@@ -2,7 +2,7 @@
 title: Đảo Hoa Trong Mơ mở đăng ký trước tại Việt Nam
 description: Đảo Hoa Trong Mơ, game mô phỏng trồng hoa và kinh doanh tiệm hoa do Mộc Game phát hành, đã mở đăng ký trước tại Việt Nam kèm sự kiện quay thưởng iPhone 18 Pro Max.
 date: 2026-12-09T09:00:00+07:00
-image: "https://i.postimg.cc/BQJ548rV/dao-hoa-trong-mo-cover.webp"
+image: "https://i.postimg.cc/zBZLXMcj/dao-hoa-trong-mo-cover.webp"
 game: dao-hoa-trong-mo
 type: "Cập nhật"
 tags: [Đảo Hoa Trong Mơ, "tải game Đảo Hoa Trong Mơ", Mộc Game, "đăng ký trước Đảo Hoa Trong Mơ", game mô phỏng, game trồng hoa]
@@ -23,7 +23,7 @@ tags: [Đảo Hoa Trong Mơ, "tải game Đảo Hoa Trong Mơ", Mộc Game, "đ�
 
 Đảo Hoa Trong Mơ đưa người chơi về một khu vườn nhỏ ngập hoa, nơi bạn gieo trồng, chăm sóc và sưu tầm nhiều loài hoa từ quen thuộc đến quý hiếm, rồi cắm thành những bình hoa mang dấu ấn riêng để kinh doanh tiệm hoa. Đồ họa hoạt hình 2D màu sắc tươi sáng cùng nhạc nền nhẹ nhàng hướng tới trải nghiệm thư giãn, không áp lực cày cuốc.
 
-![Đảo Hoa Trong Mơ game trồng hoa kinh doanh tiệm hoa](https://i.postimg.cc/Dy7QnJV3/dao-hoa-trong-mo-1.webp)
+![Đảo Hoa Trong Mơ game trồng hoa kinh doanh tiệm hoa](https://i.postimg.cc/1tqpvwLr/dao-hoa-trong-mo-1.webp)
 
 Bên cạnh trồng hoa, game có hệ thống trang trí tự do với bình hoa và vật phẩm trang trí đa phong cách, giúp mỗi khu vườn trở thành không gian riêng của người chơi. Những tinh linh nhỏ đồng hành cũng trưởng thành dần theo quá trình chăm sóc vườn, hỗ trợ nhiều hoạt động và làm khu vườn thêm sống động.
 
@@ -31,7 +31,7 @@ Bên cạnh trồng hoa, game có hệ thống trang trí tự do với bình ho
 
 Một điểm nhấn khác của Đảo Hoa Trong Mơ là hệ thống thời trang phong phú: người chơi thay đổi ngoại hình nhân vật bằng nhiều bộ trang phục, từ váy nhẹ nhàng đời thường đến phong cách thần tiên cổ tích. Sự kiện mời bạn bè trong giai đoạn đăng ký trước còn mở khóa bộ trang phục Nhung Tuyết Du Xuân.
 
-![Trang phục áo dài trong Đảo Hoa Trong Mơ](https://i.postimg.cc/TYTjfyzF/dao-hoa-trong-mo-2.webp)
+![Trang phục áo dài trong Đảo Hoa Trong Mơ](https://i.postimg.cc/1tqpvwLH/dao-hoa-trong-mo-2.webp)
 
 ## Đăng ký trước nhận lượt quay thưởng
 
