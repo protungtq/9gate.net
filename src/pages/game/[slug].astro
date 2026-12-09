@@ -1,4 +1,5 @@
 ---
+import { seoKeywords } from '../../lib/seo';
 import Layout from '../../layouts/Layout.astro';
 import NewsRow from '../../components/NewsRow.astro';
 import GameGallery from '../../components/GameGallery.astro';
@@ -138,7 +139,7 @@ const mobileActions = downloads.length ? downloads : website ? [website] : [];
 <Layout
   title={seoTitle}
   description={description}
-  keywords={game.seoKeywords}
+  keywords={seoKeywords(game.seoKeywords, game.name, catLabel)}
   ogImage={shareImage}
   jsonLd={jsonLd}
 >

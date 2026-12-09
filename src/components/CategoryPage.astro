@@ -1,4 +1,5 @@
 ---
+import { seoKeywords } from '../lib/seo';
 import Layout from '../layouts/Layout.astro';
 import GameCard from './GameCard.astro';
 import Pagination from './Pagination.astro';
@@ -36,7 +37,7 @@ const ogImage = games[0] ? gameImage(games[0], postImages[games[0].slug]) : unde
 <Layout
   title={currentPage > 1 ? `${pageTitle} · Trang ${currentPage}` : pageTitle}
   description={currentPage > 1 ? `Trang ${currentPage}. ${filterDescription}` : filterDescription}
-  keywords={keywords}
+  keywords={seoKeywords(genre, genre ? title + " " + genre : undefined, keywords)}
   ogImage={ogImage}
   jsonLd={jsonLd}
   robots={activeSort ? 'noindex, follow' : undefined}

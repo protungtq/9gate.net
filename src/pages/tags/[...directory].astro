@@ -29,7 +29,7 @@ const jsonLd = breadcrumbSchema(Astro.site ?? Astro.url, [
 ]);
 ---
 
-<Layout title={title} description="Tìm bài viết trên 9Gate theo chủ đề: tên game, thể loại, nhà phát hành, hướng dẫn và bản cập nhật." jsonLd={jsonLd}>
+<Layout title={title} keywords="chủ đề game, tên game, thể loại game, hướng dẫn chơi game" description="Tìm bài viết trên 9Gate theo chủ đề: tên game, thể loại, nhà phát hành, hướng dẫn và bản cập nhật." jsonLd={jsonLd}>
   <section class="content-panel mt-6" aria-labelledby="topic-directory">
     <h1 id="topic-directory" class="text-3xl font-extrabold">{heading}</h1>
     {tags.length > 0 ? (
