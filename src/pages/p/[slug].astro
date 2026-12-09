@@ -1,4 +1,5 @@
 ---
+import { seoKeywords } from '../../lib/seo';
 import Layout from '../../layouts/Layout.astro';
 import NewsRow from '../../components/NewsRow.astro';
 import ArticleActions from '../../components/ArticleActions.astro';
@@ -134,6 +135,7 @@ const jsonLd = [
 <Layout
   title={title}
   description={description}
+  keywords={seoKeywords(game?.name, ...tags) || title}
   ogImage={shareImage}
   ogType="article"
   published={published}

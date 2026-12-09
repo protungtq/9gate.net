@@ -42,3 +42,15 @@ export function listSchema(base: URL, name: string, entries: { name: string; pat
     })),
   };
 }
+
+export function seoKeywords(...values: (string | undefined)[]): string {
+  const unique = new Map<string, string>();
+  for (const value of values) {
+    for (const part of value?.split(',') ?? []) {
+      const keyword = part.normalize().trim().replace(/\s+/g, ' ');
+      const key = keyword.toLocaleLowerCase('vi');
+      if (keyword && key !== 'hot' && !unique.has(key)) unique.set(key, keyword);
+    }
+  }
+  return [...unique.values()].slice(0, 12).join(', ');
+}

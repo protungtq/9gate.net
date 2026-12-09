@@ -1,4 +1,5 @@
 ---
+import { seoKeywords } from '../lib/seo';
 import Layout from '../layouts/Layout.astro';
 import ArticleSidebar from './ArticleSidebar.astro';
 import NewsRow from './NewsRow.astro';
@@ -50,7 +51,7 @@ const ogImage = first ? first.image || gameImage(gameBySlug[first.gameSlug], pos
   title={`Chủ đề: ${tagLabel}${paginated ? ` · Trang ${currentPage}` : ''}`}
   description={description}
   ogImage={ogImage}
-  keywords={`${tagLabel}, 9gate, game`}
+  keywords={seoKeywords(tagLabel, 'bài viết về ' + tagLabel, '9Gate')}
   jsonLd={jsonLd}
 >
   <div class="content-grid py-6">

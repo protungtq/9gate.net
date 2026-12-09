@@ -1,4 +1,5 @@
 ---
+import { seoKeywords } from '../../lib/seo';
 import Layout from '../../layouts/Layout.astro';
 import NewsRow from '../../components/NewsRow.astro';
 import Pagination from '../../components/Pagination.astro';
@@ -82,7 +83,7 @@ const ogImage = first ? first.image || gameImage(gameBySlug[first.gameSlug], pos
   jsonLd={jsonLd}
   ogImage={ogImage}
   robots={activeTag ? 'noindex, follow' : undefined}
-  keywords="blog game, bài viết về game, góc nhìn game"
+  keywords={activeTag ? seoKeywords(tagLabel, "cập nhật " + tagLabel) : seoKeywords("cập nhật game, bản vá game, sự kiện game, lịch ra mắt game")}
 >
   <div class="py-6">
     <section class="content-panel" aria-labelledby="updates-heading">
