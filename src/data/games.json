@@ -32554,7 +32554,7 @@
     "icon": "https://cdn.so1.asia/game/0e1536d19d557716e971c99ab26ca3bce2496b380705b88f4c72629f246a7d82.webp",
     "cover": "https://cdn.so1.asia/game/7ac4a63c9ba9d2eceba9c60b22ea9a782ada68f57d502d18e65fd3e1c8a1777f.webp",
     "trailer": "https://www.youtube.com/embed/Cd-NJnuOOzQ",
-    "description": "Ngạo Kiếm Vô Song 5.0 - Tuyệt Đỉnh Võ Hiệp sắp ra mắt!",
+    "description": "Ngạo Kiếm Vô Song Mobile là game nhập vai kiếm hiệp trên di động, lấy bối cảnh giang hồ võ hiệp với hệ thống môn phái, bang hội và các hoạt động đua top máy chủ. Game thường xuyên mở máy chủ mới kèm sự kiện đua top nhận quà giá trị, gần nhất là máy chủ Linh Giang khai mở ngày 11/12/2026.",
     "website": "",
     "legacy": {
       "id": "1290",
@@ -32562,7 +32562,8 @@
       "screenshots": [],
       "releaseDate": "09/05/2019"
     },
-    "provisionalRating": 9.1
+    "provisionalRating": 9.1,
+    "rating": 9.3
   },
   {
     "slug": "tan-thien-ha",
