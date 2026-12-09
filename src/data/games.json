@@ -49339,5 +49339,90 @@
     "seoDescription": "Đảo Hoa Trong Mơ là game mô phỏng trồng hoa kết hợp kinh doanh tiệm hoa do Mộc Game phát hành tại Việt Nam trên di động. Người chơi gieo trồng và sưu ",
     "seoKeywords": "Đảo Hoa Trong Mơ, tải Đảo Hoa Trong Mơ, Mộc Game, Mô phỏng, Trồng hoa",
     "addedAt": "2026-12-09"
+  },
+  {
+    "slug": "misfitz",
+    "name": "MISFITZ",
+    "publisher": "Antihero Studios",
+    "genre": "Extraction Shooter",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/Wvr8ym9m/misfitz-icon.webp",
+    "cover": "https://i.ibb.co/Fknb0W2k/misfitz-cover.webp",
+    "trailer": "",
+    "description": "MISFITZ là extraction shooter PvPvE góc nhìn top-down của Antihero Studios trên iOS và Android. 16 người chơi cùng vào một thế giới đang vận hành, săn Relic, đối đầu Trashbot của ZERO và quyết định kết minh hay đối đầu với người lạ trước khi rút lui. Mỗi trận kéo dài khoảng 2,5 đến 7 phút, kết hợp nâng cấp cây kỹ năng, chế tạo trang bị và voice chat theo khoảng cách. Game mở beta từ 8/12/2026 tại các quốc gia được hỗ trợ; Việt Nam chưa nằm trong đợt beta này.",
+    "website": "https://antiherostudios.com/misfitz",
+    "android": "https://play.google.com/store/apps/details?id=com.antiherostudios.misfitzgame",
+    "ios": "https://apps.apple.com/us/app/misfitz-pvp-extraction-shooter/id6807055659",
+    "seoTitle": "MISFITZ - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "MISFITZ là extraction shooter PvPvE góc nhìn top-down của Antihero Studios trên iOS và Android. 16 người chơi cùng vào một thế giới đang vận hành, săn",
+    "seoKeywords": "MISFITZ, tải game MISFITZ, MISFITZ beta, Antihero Studios, extraction shooter",
+    "rating": 8.4,
+    "addedAt": "2026-12-09"
+  },
+  {
+    "slug": "wizards-of-riveria",
+    "name": "Wizards of Riveria",
+    "publisher": "Riverbrew",
+    "genre": "Nhập vai hành động",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/spBjSzdm/wizards-of-riveria-icon.webp",
+    "cover": "https://i.ibb.co/pjQTsFCW/wizards-of-riveria-cover.webp",
+    "trailer": "",
+    "description": "Wizards of Riveria là RPG hành động giả tưởng chơi đơn của Riverbrew trên Android và iOS. Người chơi dùng phép thuật nguyên tố đốt cháy, đóng băng, gây sốc để quét quái, săn boss, vượt đấu trường theo đợt, mở khóa anh hùng và nâng cấp trang bị. Tài nguyên thu thập được dùng để xây dựng, nâng cấp công trình, phân công công nhân và tái thiết thị trấn phép thuật Riveria.",
+    "website": "https://riverbrew.net/",
+    "seoTitle": "Wizards of Riveria - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Wizards of Riveria là RPG hành động giả tưởng chơi đơn của Riverbrew trên Android và iOS. Người chơi dùng phép thuật nguyên tố đốt cháy, đóng băng, gâ",
+    "seoKeywords": "Wizards of Riveria, tải Wizards of Riveria, Riverbrew, Nhập vai hành động, xây thị trấn phép thuật",
+    "rating": 8.2,
+    "addedAt": "2026-12-09"
+  },
+  {
+    "slug": "o-re",
+    "name": "Ở Rể",
+    "publisher": "",
+    "genre": "Mô phỏng kinh doanh",
+    "platforms": [],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/pBsCy2pD/o-re-icon.webp",
+    "cover": "https://i.ibb.co/kVGX14MS/o-re-cover.webp",
+    "trailer": "",
+    "website": "https://www.facebook.com/OReGame.VN",
+    "rating": 8.3,
+    "addedAt": "2026-12-09",
+    "description": "Ở Rể là game mô phỏng kinh doanh bối cảnh cổ đại, nơi người chơi vào vai chàng rể quản lý cửa tiệm dọc khu phố cổ và từng bước gây dựng cơ nghiệp với khẩu hiệu Chàng Rể Đổi Đời. Fanpage chính thức của game mở ngày 7/12/2026, hé lộ hình ảnh gameplay phố cổ sầm uất cùng phong cách đồ họa hoạt hình tươi sáng.",
+    "seoTitle": "Ở Rể - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Ở Rể là game mô phỏng kinh doanh cổ đại về chàng rể đổi đời bằng nghề buôn bán. Cập nhật tin tức, hình ảnh gameplay và link tải chính thức tại 9Gate.",
+    "seoKeywords": "Ở Rể, tải game Ở Rể, Ở Rể mobile, game kinh doanh cổ đại, chàng rể đổi đời"
+  },
+  {
+    "slug": "pha-dao-tam-gioi",
+    "name": "Phá Đảo Tam Giới",
+    "publisher": "VGP",
+    "genre": "Thẻ bài chiến thuật, Nhập vai",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/LzK6N5X6/pha-dao-tam-gioi-icon.webp",
+    "cover": "https://i.ibb.co/yc7fyYZV/pha-dao-tam-gioi-cover.webp",
+    "trailer": "",
+    "description": "Phá Đảo Tam Giới là game thẻ bài chiến thuật nhập vai phong cách thủy mặc do VGP phát hành tại Việt Nam trên Android và iOS, chính thức ra mắt ngày 09/12/2026. Người chơi hóa thân thành Mặc Sĩ, chiêu mộ hơn 200 danh tướng từ Kiếm Hiệp, Tam Quốc, Phong Thần và Tây Du, tự do phối đội hình không giới hạn phe phái, kích hoạt duyên phận và khắc chế thuộc tính để vượt ải, leo tháp Càn Khôn, săn Boss, đấu Võ Đài và Bang Chiến liên server.",
+    "website": "https://phadaotamgioi.vgplay.vn/",
+    "android": "https://play.google.com/store/apps/details?id=vn.vgplay.phadao.tamgioi",
+    "ios": "https://apps.apple.com/vn/app/ph%C3%A1-%C4%91%E1%BA%A3o-tam-gi%E1%BB%9Bi/id6775687533",
+    "seoTitle": "Phá Đảo Tam Giới - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Phá Đảo Tam Giới là game thẻ bài chiến thuật nhập vai phong cách thủy mặc do VGP phát hành tại Việt Nam trên Android và iOS, chính thức ra mắt ngày 09",
+    "seoKeywords": "Phá Đảo Tam Giới, tải game Phá Đảo Tam Giới, VGP, gift code Phá Đảo Tam Giới, Thẻ bài chiến thuật, Nhập vai",
+    "rating": 7.2,
+    "addedAt": "2026-12-09"
   }
 ]
