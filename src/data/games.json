@@ -49491,5 +49491,69 @@
     "seoDescription": "A Wasteland Full of Cats là game phiêu lưu tìm đồ vật ẩn thế giới mở do Devcats phát triển và phát hành cùng Bethesda, đã ra mắt trên Steam ngày 9/12/2026 vớ",
     "seoKeywords": "A Wasteland Full of Cats, tải game A Wasteland Full of Cats, Devcats, Bethesda, Fallout, game tìm đồ vật ẩn",
     "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "war-scar",
+    "name": "War Scar",
+    "publisher": "Hồi Ức DOTA - WAR3",
+    "genre": "MOBA",
+    "platforms": [
+      "PC",
+      "Mobile"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/fWgKHD27/war-scar-icon.webp",
+    "cover": "https://i.postimg.cc/FzqV1Vkr/war-scar-cover.webp",
+    "trailer": "",
+    "description": "War Scar là dự án MOBA 5vs5 của người Việt được giới thiệu qua fanpage Hồi Ức DOTA - WAR3, định hướng phát triển trên PC và mobile. Game lấy cảm hứng từ DOTA truyền thống với đi đường, farm rừng, mua đồ, giao tranh tổng và dàn tướng được fanpage nhắc tới lên tới 112 tướng, trong đó Kunkka - Admiral đã xuất hiện trong video thử nghiệm. Dự án đang hoàn thiện, tìm kiếm đơn vị đồng hành phát triển, chưa công bố nhà phát hành, ngày ra mắt hay link tải chính thức.",
+    "website": "https://www.facebook.com/hoiucdota",
+    "seoTitle": "War Scar - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "War Scar là dự án MOBA 5vs5 của người Việt được giới thiệu qua fanpage Hồi Ức DOTA - WAR3, định hướng phát triển trên PC và mobile. Game lấy cảm hứng ",
+    "seoKeywords": "War Scar, tải game War Scar, Hồi Ức DOTA - WAR3, MOBA War Scar, game MOBA Việt, DOTA",
+    "rating": 8.6,
+    "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "hyperbang",
+    "name": "HyperBang",
+    "publisher": "HypeG Games",
+    "genre": "Battle Royale, Sinh tồn",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/6610HtjY/hyperbang-icon.webp",
+    "cover": "https://i.postimg.cc/dQSBWwHr/hyperbang-cover.webp",
+    "trailer": "",
+    "description": "HyperBang là game battle royale góc nhìn từ trên xuống do HypeG Games phát triển và phát hành miễn phí trên Android và iOS, bản iOS ra mắt ngày 8/12/2026. Người chơi nhảy xuống bản đồ nhặt vũ khí, ghép hai khẩu súng giống nhau thành phiên bản mạnh hơn và sinh tồn trong vòng bo thu hẹp ở chế độ Solo hoặc Duo. Game có 10 anh hùng, nhiều bản đồ cơ chế riêng, xếp hạng từ Đồng đến Huyền thoại và cam kết không quảng cáo, không bán vật phẩm ảnh hưởng gameplay.",
+    "website": "https://hypeggames.com/hyperbang",
+    "android": "https://play.google.com/store/apps/details?id=com.hyperbang.game",
+    "ios": "https://apps.apple.com/vn/app/hyperbang/id6840230771",
+    "seoTitle": "HyperBang - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "HyperBang là game battle royale góc nhìn từ trên xuống do HypeG Games phát triển và phát hành miễn phí trên Android và iOS, bản iOS ra mắt ngày 8/12/2",
+    "seoKeywords": "HyperBang, tải game HyperBang, HypeG Games, battle royale, game sinh tồn, HyperBang Android, HyperBang iOS",
+    "rating": 8.3,
+    "addedAt": "2026-12-10"
+  },
+  {
+    "slug": "samkok-origin-quoc-chien",
+    "name": "Samkok Origin: Quốc Chiến",
+    "publisher": "Gamota",
+    "genre": "Chiến thuật thẻ tướng",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/KcsN9xqw/samkok-origin-quoc-chien-icon.webp",
+    "cover": "https://i.postimg.cc/NGP4NBJC/samkok-origin-quoc-chien-cover.webp",
+    "trailer": "",
+    "description": "Samkok Origin: Quốc Chiến (Samkok Origin: Conquest) là game chiến thuật thẻ tướng 3D đề tài Tam Quốc do Gabros Studio phát triển, Gamota phát hành, dự kiến ra mắt tháng 01/2027. Game nổi bật với cơ chế ban pick đội hình trước trận, quốc chiến liên server theo thời gian thực trên bản đồ mở, liên minh tranh đoạt thành trì và dàn danh tướng như Quan Vũ, Gia Cát Lượng, Lữ Bố theo phong cách 3D cartoon.",
+    "website": "https://nap.gamota.com/",
+    "seoTitle": "Samkok Origin: Quốc Chiến - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Samkok Origin: Quốc Chiến (Samkok Origin: Conquest) là game chiến thuật thẻ tướng 3D đề tài Tam Quốc do Gabros Studio phát triển, Gamota phát hành, dự",
+    "seoKeywords": "Samkok Origin: Quốc Chiến, tải game Samkok Origin: Quốc Chiến, Gamota, ban pick Samkok Origin, quốc chiến liên server, game Tam Quốc, game chiến thuật thẻ tướng",
+    "rating": 8.3,
+    "addedAt": "2026-12-10"
   }
 ]
