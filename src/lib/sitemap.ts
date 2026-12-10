@@ -2,8 +2,14 @@ import { getCollection } from 'astro:content';
 import games from '../data/games.json';
 import { categoryPagePath, gameCategoryPaths } from './gameCategory';
 import { gameImage, latestPostImageMap } from './gameArt';
-import { absoluteImage, xmlEscape } from './seo';
+import { absoluteImage } from './seo';
 import { groupPostsByTag, mapPost, sortPosts, tagDirectoryPagePath, POST_PAGE_SIZE, TAG_DIRECTORY_PAGE_SIZE } from './tags';
+
+function xmlEscape(value: string) {
+  return value.replace(/[&<>"']/g, (char) => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;',
+  })[char]!);
+}
 
 const PAGE_SIZE = 1000;
 const xmlDeclaration = '<?xml version="1.0" encoding="UTF-8"?>\n';
