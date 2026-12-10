@@ -3,6 +3,7 @@ title: "Machinarium 2 công bố phát hành năm 2027, Josef và Berta cùng gi
 description: "Amanita Design xác nhận Machinarium 2 phát hành năm 2027 trên PC, cho điều khiển cả Josef lẫn Berta trong chuyến phiêu lưu vẽ tay không lời thoại."
 image: https://i.ibb.co/5ht86nGs/machinarium-2-key-art.webp
 tags: ["Machinarium 2", "tải game machinarium 2", "Amanita Design", "cập nhật Machinarium 2", "Phiêu lưu"]
+game: machinarium-2
 date: "2026-12-10"
 ---
 

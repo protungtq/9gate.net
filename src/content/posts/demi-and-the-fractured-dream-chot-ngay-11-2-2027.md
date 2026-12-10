@@ -3,6 +3,7 @@ title: "Demi and the Fractured Dream chốt ngày ra mắt 11/2/2027, đã có d
 description: "Annapurna Interactive ấn định Demi and the Fractured Dream ra mắt 11/2/2027 trên console và PC, game hành động phiêu lưu đã có bản demo trên Steam."
 image: https://i.ibb.co/9HSxCNxs/demi-and-the-fractured-dream-key-art.webp
 tags: ["Demi and the Fractured Dream", "tải game demi and the fractured dream", "Annapurna Interactive", "cập nhật Demi and the Fractured Dream", "Hành động phiêu lưu"]
+game: demi-and-the-fractured-dream
 date: "2026-12-10"
 ---
 

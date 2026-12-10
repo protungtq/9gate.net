@@ -3,6 +3,7 @@ title: "A Wasteland Full of Cats ra mắt trên Steam giá 8,99 USD, mỗi bản
 description: "A Wasteland Full of Cats đã phát hành trên Steam ngày 9/12/2026 giá 8,99 USD, game tìm mèo ẩn lấy cảm hứng Fallout do Devcats làm cùng Bethesda."
 image: https://i.ibb.co/yFtGmMjr/a-wasteland-full-of-cats-key-art.webp
 tags: ["A Wasteland Full of Cats", "tải game a wasteland full of cats", "Devcats", "cập nhật A Wasteland Full of Cats", "Phiêu lưu"]
+game: a-wasteland-full-of-cats
 date: "2026-12-10"
 ---
 
