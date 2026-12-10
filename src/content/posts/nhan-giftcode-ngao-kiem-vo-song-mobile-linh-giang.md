@@ -1,5 +1,5 @@
 ---
-title: "Nhận giftcode Ngạo Kiếm Vô Song Mobile mừng máy chủ Linh Giang ra mắt"
+title: "Giftcode Ngạo Kiếm Vô Song Mobile mừng máy chủ Linh Giang, nhận mã tại đây"
 description: "myG tặng độc giả 9Gate 400 giftcode Ngạo Kiếm Vô Song Mobile mừng máy chủ Linh Giang khai mở 11h00 ngày 11/12/2026. Mỗi người nhận một mã riêng, hết mã là kết thúc."
 date: 2026-12-10T16:29:00+07:00
 image: https://i.postimg.cc/yxzxzNjg/nkvs-cover.webp
