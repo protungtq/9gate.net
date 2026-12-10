@@ -101,6 +101,9 @@ function youtubeEmbed(url: string): string {
 }
 
 const embedUrl = youtubeEmbed(game.trailer);
+const latestPost = relatedPosts[0];
+const previewImage = gameArt(game, postImg);
+const articleImage = latestPost?.image || previewImage;
 
 const ratingVal = game.rating ?? game.provisionalRating;
 const filledStars = ratingVal != null ? Math.round(ratingVal / 2) : 0;
@@ -262,9 +265,9 @@ const mobileActions = downloads.length ? downloads : website ? [website] : [];
           <GameGallery name={game.name} screenshots={game.legacy.screenshots} />
         )}
 
-        {(embedUrl || gameArt(game, postImg)) && (
+        {(embedUrl || latestPost || previewImage) && (
           <section id="trailer" class="game-panel scroll-mt-24 p-3 sm:p-4">
-            <h2 class="section-title mb-3 px-1">{videoLabel}</h2>
+            <h2 class="section-title mb-3 px-1">{embedUrl ? videoLabel : latestPost ? "Bài viết mới nhất" : "Hình ảnh game"}</h2>
             {embedUrl ? (
               <>
                 <button type="button" id="trailer-cover" aria-label={`Phát ${videoLabel.toLowerCase()} ${game.name}`} class="relative block w-full aspect-video rounded-xl overflow-hidden group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tap" data-embed={embedUrl}>
@@ -286,22 +289,25 @@ const mobileActions = downloads.length ? downloads : website ? [website] : [];
                   <iframe id="trailer-iframe" title={`${videoLabel} ${game.name}`} class="absolute inset-0 w-full h-full" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
                 </div>
               </>
-            ) : (
-              <div class="relative block w-full aspect-video rounded-xl overflow-hidden">
-                {gameArt(game, postImg) ? (
-                  <img src={gameArt(game, postImg)} alt={`${videoLabel} ${game.name}`} loading="lazy" class="absolute inset-0 w-full h-full object-cover" />
+            ) : latestPost ? (
+              <a href={`/p/${latestPost.slug}/`} aria-label={`Đọc bài mới nhất: ${latestPost.title}`} class="relative block w-full aspect-video rounded-xl overflow-hidden group focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tap">
+                {articleImage ? (
+                  <img src={articleImage} alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />
                 ) : (
                   <div class="absolute inset-0 bg-gradient-to-br from-slate-600 to-slate-950 grid place-items-center">
-                    {game.icon && <img src={game.icon} alt={game.name} class="h-[72%] aspect-square object-cover rounded-[22%] opacity-80" />}
+                    {game.icon && <img src={game.icon} alt="" class="h-[72%] aspect-square object-cover rounded-[22%] opacity-80" />}
                   </div>
                 )}
                 <div class="absolute inset-0 bg-black/20"></div>
-                <span class="absolute inset-0 grid place-items-center">
-                  <span class="w-16 h-16 rounded-full bg-white grid place-items-center shadow-xl text-tap">
+                <span class="absolute inset-0 grid content-center justify-items-center gap-2" aria-hidden="true">
+                  <span class="w-16 h-16 rounded-full bg-white grid place-items-center shadow-xl text-tap group-hover:scale-110 transition">
                     <svg class="w-7 h-7 ml-1" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
                   </span>
+                  <span class="rounded-full bg-slate-950/80 px-3 py-1 text-sm font-semibold text-white">Đọc bài mới nhất</span>
                 </span>
-              </div>
+              </a>
+            ) : (
+              <img src={previewImage} alt={game.name} loading="lazy" class="block w-full aspect-video rounded-xl object-cover" />
             )}
           </section>
         )}
