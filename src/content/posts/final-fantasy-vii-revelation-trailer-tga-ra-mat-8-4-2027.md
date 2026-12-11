@@ -2,7 +2,7 @@
 title: "Final Fantasy VII Revelation tung trailer TGA, ra mắt 8/4/2027"
 description: "Final Fantasy VII Revelation của Square Enix tung trailer Battle for the Planet tại The Game Awards 2026, hé lộ Kadaj từ Advent Children và chốt ngày ra mắt 8/4/2027 trên PS5, Switch 2, Xbox Series X|S và PC."
 date: 2026-12-11T09:15:00+07:00
-image: "https://i.ibb.co/Kj42KZjS/final-fantasy-vii-revelation-cover.webp"
+image: "https://i.postimg.cc/g2RgJfgq/final-fantasy-vii-revelation-cover.webp"
 game: final-fantasy-vii-revelation
 type: "Cập nhật"
 tags: [Final Fantasy VII Revelation, "tải game Final Fantasy VII Revelation", Square Enix, "trailer Final Fantasy VII Revelation", "Nhập vai hành động", JRPG]
@@ -27,7 +27,7 @@ Trailer thứ tư của Final Fantasy VII Revelation được trình chiếu t�
 
 Cần lưu ý ngày 8/4/2027 không phải thông tin mới tại TGA: Square Enix đã công bố ngày phát hành chính thức từ sự kiện State of Play ngày 3/9/2026, còn tên gọi Revelation được giới thiệu tại Summer Game Fest ngày 5/6/2026. Trailer tại TGA chủ yếu bổ sung hình ảnh mới và khẳng định lại lịch ra mắt đồng loạt trên mọi nền tảng.
 
-![Final Fantasy VII Revelation - Cloud đối đầu quái vật](https://i.ibb.co/8H5QjCt/final-fantasy-vii-revelation-1.webp)
+![Final Fantasy VII Revelation - Cloud đối đầu quái vật](https://i.postimg.cc/zGWxB9xj/final-fantasy-vii-revelation-1.webp)
 
 ## Hồi kết của bộ ba Remake: ngăn Meteor, đối đầu Sephiroth
 
@@ -39,7 +39,7 @@ Square Enix cho biết người chơi có thể khám phá một hành tinh mở
 
 Hệ thống chiến đấu lai giữa hành động thời gian thực và ra lệnh theo lượt được hoàn thiện thêm, cho phép đổi nhân vật điều khiển và thay đổi đội hình bất cứ lúc nào khi khám phá. Điểm mới đáng chú ý là FITS, hệ thống trang phục chiến thuật mang lại năng lực theo lớp nhân vật gồm Warrior, Knight, Black Mage và Summoner. Game còn bổ sung súng móc (grappling gun) để leo mái nhà, di chuyển nhanh, cùng cơ chế chọn thành viên thực hiện nhiệm vụ nhất định để tác động tới cách sự kiện diễn ra.
 
-![Final Fantasy VII Revelation - Vincent Valentine chiến đấu](https://i.ibb.co/VckZZ2hk/final-fantasy-vii-revelation-2.webp)
+![Final Fantasy VII Revelation - Vincent Valentine chiến đấu](https://i.postimg.cc/rwWfmvfg/final-fantasy-vii-revelation-2.webp)
 
 ## Đặt trước, các phiên bản và DLC
 

@@ -2,7 +2,7 @@
 title: "The Witcher IV ra mắt 2028, Lady Gaga đóng Aurelia"
 description: "The Witcher IV của CD PROJEKT RED nhắm ra mắt năm 2028 trên PS5, Xbox Series X|S và PC. Lady Gaga lồng tiếng và motion capture cho Aurelia Vanderhoff."
 date: 2026-12-11T09:15:00+07:00
-image: "https://i.ibb.co/LXJ7sFfn/the-witcher-iv-cover.webp"
+image: "https://files.catbox.moe/bkivy3.webp"
 game: the-witcher-iv
 type: "Cập nhật"
 tags: ["The Witcher IV", "tải game The Witcher IV", "CD PROJEKT RED", "Lady Gaga The Witcher IV", "RPG thế giới mở", "Action RPG"]
@@ -24,7 +24,7 @@ tags: ["The Witcher IV", "tải game The Witcher IV", "CD PROJEKT RED", "Lady Ga
 
 Lady Gaga đảm nhận cả phần lồng tiếng lẫn motion capture cho Aurelia Vanderhoff, thống đốc Nilfgaard cai quản Cintra — quê hương của Ciri. Theo CD PROJEKT RED, Aurelia che giấu một bí mật quái vật đen tối dưới vẻ ngoài vương giả, và là nhân vật trung tâm của vùng đất Cintra mới được hé lộ. Nữ ca sĩ trực tiếp xuất hiện trên sân khấu The Game Awards 2026 để giới thiệu vai diễn này.
 
-![Aurelia Vanderhoff do Lady Gaga thủ vai trong The Witcher IV](https://i.ibb.co/Z16JZ9Tj/the-witcher-iv-1.webp)
+![Aurelia Vanderhoff do Lady Gaga thủ vai trong The Witcher IV](https://files.catbox.moe/p108jd.webp)
 
 ## Trailer "World on the Brink" hé lộ điều gì?
 
@@ -32,7 +32,7 @@ Trailer điện ảnh mới cho thấy Ciri chính thức bước đi trên con 
 
 Người chơi sẽ khám phá hai vùng đất lớn: Kovir ở phương bắc xa xôi và Cintra, nơi các gia tộc quý tộc chia rẽ giữa phe trung thành với Nilfgaard và phe yêu nước muốn giành lại độc lập. Geralt of Rivia cũng trở lại trong trailer để dẫn dắt Ciri, bên cạnh sự trở lại của Iorveth, chỉ huy Scoia'tael từ The Witcher 2.
 
-![Ciri nhìn ra vùng núi Kovir trong The Witcher IV](https://i.ibb.co/FC2HqPw/the-witcher-iv-2.webp)
+![Ciri nhìn ra vùng núi Kovir trong The Witcher IV](https://files.catbox.moe/0d7ovf.webp)
 
 ## The Witcher IV ra mắt khi nào, chơi trên máy nào?
 

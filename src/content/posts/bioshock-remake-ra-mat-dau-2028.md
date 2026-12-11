@@ -2,7 +2,7 @@
 title: "BioShock Remake ra mắt đầu 2028 trên PS5, Xbox, PC"
 description: "BioShock Remake do Certain Affinity và Lightkeeper phát triển, 2K phát hành, ra mắt đầu 2028 trên PS5, Xbox Series X|S và PC; BioShock Memento Mori là phần mới ra sau."
 date: 2026-12-11T09:15:00+07:00
-image: "https://i.ibb.co/XxmxtL20/bioshock-remake-cover.webp"
+image: "https://files.catbox.moe/nldrmv.webp"
 game: bioshock-remake
 type: "Cập nhật"
 tags: [BioShock Remake, "tải game BioShock Remake", 2K, "ra mắt BioShock Remake", FPS, "hành động nhập vai"]
@@ -24,7 +24,7 @@ tags: [BioShock Remake, "tải game BioShock Remake", 2K, "ra mắt BioShock Rem
 
 Đây không phải bản remaster: 2K xác nhận BioShock được sản xuất mới hoàn toàn, dựng lại nền tảng của bản gốc với khu vực mở rộng, cảnh và tình tiết truyện mới cùng nhiều bí mật chưa từng công bố. Người chơi trở lại Rapture — thành phố dưới đáy biển từng là thiên đường rồi sụp đổ — trong vai Jack, lần theo sự thật đằng sau sự tàn lụi của nơi này.
 
-![Thành phố Rapture trong BioShock Remake](https://i.ibb.co/GQ3YpgRW/bioshock-remake-1.webp)
+![Thành phố Rapture trong BioShock Remake](https://files.catbox.moe/bx443o.webp)
 
 Những địa điểm quen thuộc sẽ chứa bí mật mới, các khu vực được mở rộng để khám phá sâu hơn, và mối đe dọa mới khiến cả người chơi cũ cũng phải dè chừng. Cư dân còn sống sót của Rapture hoặc ẩn náu, hoặc bị nghiện ADAM — chất biến đổi DNA đang cạn dần.
 
@@ -32,7 +32,7 @@ Những địa điểm quen thuộc sẽ chứa bí mật mới, các khu vực 
 
 Hệ thống chiến đấu cổ điển của BioShock được làm lại cho thời nay: súng bắn chặt chẽ hơn, điều khiển hiện đại hóa, kẻ địch mới. Người chơi vẫn kết hợp vũ khí nhặt được với Plasmid — năng lực biến đổi gen như gọi bầy côn trùng từ tay, phóng điện vào phòng ngập nước hay đóng băng kẻ địch rồi đập vỡ bằng cờ lê — để đối đầu đám Splicer bị ADAM hủy hoại.
 
-![Chiến đấu góc nhìn thứ nhất trong BioShock Remake](https://i.ibb.co/zk0nQLF/bioshock-remake-2.webp)
+![Chiến đấu góc nhìn thứ nhất trong BioShock Remake](https://files.catbox.moe/sfc4t3.webp)
 
 2K nhấn mạnh những khoảnh khắc làm nên tên tuổi BioShock đều được giữ nguyên, đồng thời bổ sung bí mật và câu chuyện ẩn mới trong Rapture.
 

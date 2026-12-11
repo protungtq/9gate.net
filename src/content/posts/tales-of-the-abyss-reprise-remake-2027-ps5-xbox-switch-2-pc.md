@@ -2,7 +2,7 @@
 title: "Tales of the Abyss Reprise remake ra mắt 2027 trên PS5, Xbox, Switch 2 và PC"
 description: "Tales of the Abyss Reprise là bản remake action RPG của Bandai Namco, ra mắt năm 2027 trên PS5, Xbox Series X|S, Nintendo Switch 2 và PC qua Steam."
 date: 2026-12-11T09:15:00+07:00
-image: "https://i.ibb.co/35M9tc2M/tales-of-the-abyss-reprise-cover.webp"
+image: "https://files.catbox.moe/2o6xc2.webp"
 game: tales-of-the-abyss-reprise
 type: "Cập nhật"
 tags: ["Tales of the Abyss Reprise", "tải game Tales of the Abyss Reprise", "Bandai Namco", "remake Tales of the Abyss Reprise", "Action RPG", "JRPG"]
@@ -24,7 +24,7 @@ tags: ["Tales of the Abyss Reprise", "tải game Tales of the Abyss Reprise", "B
 
 Tales of the Abyss Reprise được xây dựng lại với đồ họa cel-shaded, thiết kế nhân vật làm mới và thế giới Auldrant được tái hiện chi tiết hơn. Đây là bản remake riêng, tách khỏi dự án Tales Remastered Project của Bandai Namco.
 
-![Tales of the Abyss Reprise khám phá thế giới Auldrant](https://i.ibb.co/6cYs24g3/tales-of-the-abyss-reprise-1.webp)
+![Tales of the Abyss Reprise khám phá thế giới Auldrant](https://files.catbox.moe/x4ur6d.webp)
 
 ## Cốt truyện Luke fon Fabre và lời tiên tri Score
 
@@ -34,7 +34,7 @@ Người chơi theo chân Luke fon Fabre, quý tộc trẻ mất trí nhớ, sau
 
 Hệ thống chiến đấu được làm lại hoàn toàn: trận đấu chuyển liền mạch từ khám phá và cảnh sự kiện sang hành động thời gian thực. Người chơi điều khiển Luke, dùng Fonons để đổi phong cách chiến đấu, tung Artes, kết hợp hỗ trợ đồng đội, chạy tường và chuỗi combo tận dụng địa hình.
 
-![Tales of the Abyss Reprise chiến đấu thời gian thực](https://i.ibb.co/cSK2kNCJ/tales-of-the-abyss-reprise-2.webp)
+![Tales of the Abyss Reprise chiến đấu thời gian thực](https://files.catbox.moe/0cyesq.webp)
 
 ## Ngày ra mắt và nền tảng
 
