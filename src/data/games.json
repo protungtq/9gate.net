@@ -50066,5 +50066,52 @@
     "seoKeywords": "Sea of Remnants, tải game Sea of Remnants, NetEase Games, Joker Studio, Nhập vai, Game hải tặc",
     "rating": 8.1,
     "addedAt": "2026-12-12"
+  },
+  {
+    "slug": "path-of-exile-2",
+    "name": "Path of Exile 2",
+    "publisher": "Grinding Gear Games",
+    "genre": "ARPG",
+    "platforms": [
+      "PC",
+      "Mac",
+      "PS5",
+      "Xbox Series X|S"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/BvWjLfLk/path-of-exile-2-icon.webp",
+    "cover": "https://i.postimg.cc/jjVDwYwZ/path-of-exile-2-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=NpK-q2hoazc",
+    "description": "Path of Exile 2 là game ARPG của Grinding Gear Games, rời Early Access với bản 1.0 lúc 02:00 sáng 12/12/2026 giờ Việt Nam và chuyển miễn phí trên PC, Mac, PS5, Xbox Series X|S. Bản 1.0 thêm Act 5-6 khép lại campaign 6 Act, hai class Duelist và Shadow nâng tổng số class lên 10, cùng Challenge League Conquerors of Wraeclast.",
+    "website": "http://www.pathofexile2.com",
+    "seoTitle": "Path of Exile 2 - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Path of Exile 2 là game ARPG của Grinding Gear Games, rời Early Access với bản 1.0 lúc 02:00 sáng 12/12/2026 giờ Việt Nam và chuyển miễn phí trên PC, ",
+    "seoKeywords": "Path of Exile 2, tải game Path of Exile 2, Grinding Gear Games, Path of Exile 2 miễn phí, ARPG",
+    "rating": 8.6,
+    "addedAt": "2026-12-12"
+  },
+  {
+    "slug": "wuthering-waves",
+    "name": "Wuthering Waves",
+    "publisher": "Kuro Games",
+    "genre": "Nhập vai hành động",
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series X/S",
+      "iOS",
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://files.catbox.moe/1iqh86.webp",
+    "cover": "https://files.catbox.moe/39393b.webp",
+    "trailer": "https://www.youtube.com/watch?v=cChHhTZMWlI",
+    "description": "Wuthering Waves là game nhập vai hành động thế giới mở miễn phí của Kuro Games, nơi người chơi vào vai Rover đồng hành cùng các Resonator khám phá thế giới mở rộng lớn. Bản 4.0 Embers of the Everbright ra mắt 22/12/2026 mở chương thường niên đầu tiên tại New Federation với khu vực Sierra Buffalo, Strider Mechsuit miễn phí và hai Resonator mới Anna, Lucielle.",
+    "website": "https://wutheringwaves.kurogames.com/main/",
+    "seoTitle": "Wuthering Waves - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Wuthering Waves là game nhập vai hành động thế giới mở miễn phí của Kuro Games, nơi người chơi vào vai Rover đồng hành cùng các Resonator khám phá thế giới mở rộng lớn",
+    "seoKeywords": "Wuthering Waves, tải game Wuthering Waves, Kuro Games, cập nhật Wuthering Waves 4.0, game nhập vai hành động",
+    "rating": 8.9,
+    "addedAt": "2026-12-12"
   }
 ]
