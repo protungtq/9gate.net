@@ -2,7 +2,7 @@
 title: "Tổng Tài Gờ Ráp đếm ngược 16/12, đã có Google Play"
 description: "Tổng Tài Gờ Ráp của Công ty TNHH ZIE ra mắt 16/12/2026 trên Zalo Games, nay đã có thêm trang Google Play bên cạnh App Store, kèm sự kiện like fanpage nhận giftcode."
 date: 2026-12-14T10:58:50+07:00
-image: "https://files.catbox.moe/e4vstb.webp"
+image: "https://i.postimg.cc/RVWJVX73/tong-tai-go-rap-cover-v2.webp"
 game: tong-tai-go-rap
 type: "Cập nhật"
 tags: [Tổng Tài Gờ Ráp, "tải game Tổng Tài Gờ Ráp", Zalo Games, "Tổng Tài Gờ Ráp Google Play", "giftcode Tổng Tài Gờ Ráp", "Game nhập vai nhàn rỗi"]
@@ -28,7 +28,7 @@ Khác với thời điểm đầu tháng 12 khi chỉ có trang App Store, hiệ
 
 Trên iOS, trang App Store cho biết game có dung lượng khoảng 507 MB, yêu cầu iOS 15.6 trở lên và miễn phí tải kèm mua hàng trong ứng dụng. Người chơi nên chuẩn bị sẵn dung lượng trống, cập nhật hệ điều hành nếu cần và chỉ tải từ hai trang chính thức trên hoặc qua Zalo Games để tránh nhầm lẫn. Cần lưu ý mốc ra mắt chính thức vẫn là 16/12/2026 trên Zalo Games; nhà phát hành chưa công bố giờ mở server cụ thể, vì vậy người chơi nên theo dõi fanpage trong ngày ra mắt thay vì tin các mốc giờ lan truyền không nguồn.
 
-![Tổng Tài Gờ Ráp đấu lôi đài leo hạng đồng nghiệp](https://files.catbox.moe/ymxf1e.webp)
+![Tổng Tài Gờ Ráp đấu lôi đài leo hạng đồng nghiệp](https://i.postimg.cc/fbfJgFNg/tong-tai-go-rap-1-v2.webp)
 
 ## Giftcode trước ngày ra mắt: like fanpage nhận phúc lợi nhậm chức
 
@@ -42,7 +42,7 @@ Tổng Tài Gờ Ráp đặt người chơi tại chiếc bàn làm việc: thu 
 
 Về sức mạnh, game có 12 loại trang bị cốt lõi với 9 bậc phẩm chất, mỗi món mang hiệu ứng riêng như Choáng, Hút HP, Miễn Dịch hay Phản Đòn. Người chơi đánh ải, săn boss với chiến đấu tự động, đấu lôi đài leo bảng xếp hạng toàn server, đồng thời phát triển 5 hệ sức mạnh phụ gồm Thú Cưng, Đồ Chơi Trend, Tài Vận, Sưu Tập và Phương Tiện. Tính năng hẹn hò công sở mở buff vĩnh viễn qua trò chuyện, tặng quà, còn bang hội giúp chinh phục thử thách lớn cùng người chơi khác.
 
-![Tổng Tài Gờ Ráp trang bị và các hệ sức mạnh phụ](https://files.catbox.moe/9rjo9c.webp)
+![Tổng Tài Gờ Ráp trang bị và các hệ sức mạnh phụ](https://i.postimg.cc/qRmgp3z4/tong-tai-go-rap-2-v2.webp)
 
 ## Người chơi cần chuẩn bị gì trước 16/12?
 
