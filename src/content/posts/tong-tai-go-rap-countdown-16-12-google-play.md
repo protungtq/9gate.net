@@ -1,7 +1,7 @@
 ---
 title: "Tổng Tài Gờ Ráp đếm ngược 16/12, đã có Google Play"
 description: "Tổng Tài Gờ Ráp của Công ty TNHH ZIE ra mắt 16/12/2026 trên Zalo Games, nay đã có thêm trang Google Play bên cạnh App Store, kèm sự kiện like fanpage nhận giftcode."
-date: 2026-12-14T10:33:44+07:00
+date: 2026-12-14T10:58:50+07:00
 image: "https://files.catbox.moe/e4vstb.webp"
 game: tong-tai-go-rap
 type: "Cập nhật"

@@ -1,7 +1,7 @@
 ---
 title: "Silver Palace ra mắt toàn cầu 14/12, tặng nhân vật 5 sao"
 description: "Silver Palace của Silver Studio và Elementa mở server toàn cầu 10:00 ngày 14/12/2026 giờ Việt Nam trên PC, PS5, iOS, Android, tặng Cynthia II 5 sao và hơn 100 lượt quay miễn phí."
-date: 2026-12-14T10:33:44+07:00
+date: 2026-12-14T10:58:50+07:00
 image: "https://i.postimg.cc/rw9WRzHw/silver-palace-cover.webp"
 game: silver-palace
 type: "Cập nhật"

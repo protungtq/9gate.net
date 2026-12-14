@@ -1,7 +1,7 @@
 ---
 title: "Sandcastle ra mắt Steam ngày mai 15/12, đã Steam Deck Verified"
 description: "Sandcastle của Bubblebird Studio, do Future Friends Games phát hành, ra mắt trên Steam ngày 15/12/2026, đã đạt Steam Deck Verified, giá chưa công bố và có demo miễn phí."
-date: 2026-12-14T10:33:44+07:00
+date: 2026-12-14T10:58:50+07:00
 image: "https://i.postimg.cc/g0khVm9T/sandcastle-cover.webp"
 game: sandcastle
 type: "Cập nhật"
