@@ -2,7 +2,7 @@
 title: "BLUMON mở Closed Beta đến 10/1, ra mắt 30/1/2027"
 description: "BLUMON, MMORPG 2.5D tranh mực vẽ tay của Team BLUMON (Thái Lan), đang mở Closed Beta đến 10/01/2027 trên web, iOS, Android, PC và Mac, hẹn Grand Opening 30/01/2027."
 date: 2026-12-13T06:09:38+07:00
-image: "https://files.catbox.moe/x74xn8.webp"
+image: "https://i.postimg.cc/L5gm7z8N/blumon-cover-v3.webp"
 game: blumon
 type: "Game mới"
 tags: [BLUMON, "tải game BLUMON", "BLUMON: Closed Beta", "Team BLUMON", "game MMORPG", "game nhập vai", "game mobile"]
@@ -31,7 +31,7 @@ BLUMON, MMORPG 2.5D phong cách tranh mực vẽ tay do Team BLUMON (Thái Lan) 
 
 Khi phong ấn vỡ, boss thế giới của tầng sẽ thức tỉnh và mọi kênh cùng đánh một boss duy nhất, người chơi ở mọi cấp độ đều tham gia được. Hạ boss xong, tầng tiếp theo mở cho toàn bộ máy chủ với chủ đề, nguyên tố và ít nhất một cơ chế chiến đấu mới. Tầng 1 là Ardennes, vùng Rừng Biên Giới Sương Mù cấp 1–50 với 10 khu vực, thị trấn đèn lồng ấm áp, mê cung dưới lòng đất và các boss khu vực như Gargoyle hay Thống Chế Con Rối.
 
-![Người chơi BLUMON cùng hợp sức đánh boss thế giới ở tầng 1 Ardennes](https://files.catbox.moe/q32qp0.webp)
+![Người chơi BLUMON cùng hợp sức đánh boss thế giới ở tầng 1 Ardennes](https://i.postimg.cc/ZnvJgr51/blumon-1-v3.webp)
 
 ## 12 nhánh nghề, Hội Nhà Thám Hiểm hạng F đến S
 
@@ -39,7 +39,7 @@ BLUMON có 12 nhánh nghề khởi đầu. Người chơi bắt đầu với th�
 
 Nhịp chơi hằng ngày xoay quanh Hội Nhà Thám Hiểm với hệ thống hạng từ F đến S. Bảng hợp đồng mỗi ngày gồm diệt quái, thu thập, giao đồ và vượt phòng mê cung để nhận EXP, Zen và điểm Guild Point (GP) thăng hạng; cô hầu gái Lumi của Hội còn gợi ý sẵn ba hợp đồng phù hợp để nhận cùng lúc. Hạng Hội không khóa tầng tháp, cốt truyện hay boss nào. Ngoài chiến đấu, game có khai khoáng, hái lượm, may vá, rèn và cường hóa trang bị, thu phục thú cưng từ quái rừng và tọa kỵ theo lớp nhân vật.
 
-![Hội Nhà Thám Hiểm trong BLUMON, nơi nhận hợp đồng thăng hạng F đến S](https://files.catbox.moe/ppbbpf.webp)
+![Hội Nhà Thám Hiểm trong BLUMON, nơi nhận hợp đồng thăng hạng F đến S](https://i.postimg.cc/dDMJKLh6/blumon-2-v3.webp)
 
 ## Auto miễn phí, không pay-to-win, đăng ký trước nhận quà
 
