@@ -2,7 +2,7 @@
 title: Garden Rushers ra mắt Android, thủ thành hợp nhất rau củ
 description: Garden Rushers của NOODLE GAMES LIMITED đã phát hành miễn phí trên Google Play (Android), lối chơi thủ thành hợp nhất đội quân trái cây, rau củ chống từng đợt kẻ địch và boss.
 date: 2026-12-12T09:20:13+07:00
-image: https://i.postimg.cc/mk1TqQgK/garden-rushers-cover-v3.webp
+image: https://i.ibb.co/212dNYTq/garden-rushers-cover-v3.webp
 game: garden-rushers
 type: "Game mới"
 tags: [Garden Rushers, "tải game Garden Rushers", "NOODLE GAMES LIMITED", "game thủ thành", "game hợp nhất", "game Android"]
@@ -26,7 +26,7 @@ Trong Garden Rushers, người chơi thu thập các đơn vị phòng thủ, gh
 
 Dàn nhân vật mang phong cách hài hước với cà chua cầm kiếm, cà rốt cầm cung cùng nhiều loại nông sản khác, mỗi đơn vị có kỹ năng và vai trò riêng để người chơi xây dựng đội hình theo sở thích.
 
-![Garden Rushers bố trí đội hình rau củ trên lưới chiến đấu](https://i.postimg.cc/gr9GPnx4/garden-rushers-1-v3.webp)
+![Garden Rushers bố trí đội hình rau củ trên lưới chiến đấu](https://i.ibb.co/PvCwy1Xv/garden-rushers-1-v3.webp)
 
 ## Phép thuật, Totem và nâng cấp ngay trong trận
 
@@ -34,7 +34,7 @@ Ngoài đội hình chính, Garden Rushers trang bị phép thuật, Totem và t
 
 Rời chiến trường, người chơi mở gói thẻ, thu thập mảnh và tích lũy điểm thông thạo để nâng cấp chiến binh, mở khóa diện mạo cùng kỹ năng mới, đồng thời củng cố lâu đài của mình theo tiến trình chơi.
 
-![Garden Rushers chạm trán boss trong trận thủ thành](https://i.postimg.cc/xqr9ScXt/garden-rushers-2-v3.webp)
+![Garden Rushers chạm trán boss trong trận thủ thành](https://i.ibb.co/wNwyN5Fd/garden-rushers-2-v3.webp)
 
 ## Hỏi nhanh
 

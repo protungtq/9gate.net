@@ -2,7 +2,7 @@
 title: Hào Khí Đại Nam mở chơi thử, máy chủ chính thức tháng 1/2027
 description: Hào Khí Đại Nam là game nhập vai lịch sử thời Trần chơi miễn phí trên trình duyệt, 12 bản đồ ba cuộc kháng chiến chống Nguyên Mông, bản chơi thử đến hết 12/2026.
 date: 2026-12-13T12:35:09+07:00
-image: https://i.postimg.cc/Cxys9mdZ/hao-khi-dai-nam-cover-v3.webp
+image: https://i.ibb.co/BHDypQ0m/hao-khi-dai-nam-cover-v3.webp
 game: hao-khi-dai-nam
 type: "Cập nhật"
 tags: [Hào Khí Đại Nam, "tải game Hào Khí Đại Nam", "Hào Khí Đại Nam: chơi thử", "game nhập vai lịch sử", "game thời Trần", "game trình duyệt"]
@@ -26,13 +26,13 @@ Hào Khí Đại Nam là game nhập vai lịch sử thời Trần chơi miễn 
 
 Người chơi vào vai tráng sĩ dân binh, đi qua ba cuộc kháng chiến chống Nguyên Mông năm 1258, 1285 và 1287-1288. Game đã mở đủ 12 bản đồ từ trại Quy Hóa, Bình Lệ Nguyên, Đông Bộ Đầu đến Vân Đồn, sông Bạch Đằng và đường rút Lạng Sơn, cấp độ từ 1 đến 60. Mỗi bản đồ kết thúc bằng một trận đánh có thật trong sử và một boss, sát cánh cùng Trần Hưng Đạo, Trần Quốc Toản, Yết Kiêu và Phạm Ngũ Lão.
 
-![Doanh trại Quy Hóa trong Hào Khí Đại Nam](https://i.postimg.cc/bwX943dn/hao-khi-dai-nam-1-v3.webp)
+![Doanh trại Quy Hóa trong Hào Khí Đại Nam](https://i.ibb.co/KxbvBrQP/hao-khi-dai-nam-1-v3.webp)
 
 ## Năm hệ ngũ hành, tổ đội và bang hội
 
 Đạt cấp 5, người chơi vào Giảng Võ Đường thắng năm võ sinh rồi chọn một trong năm hệ Kim, Mộc, Thủy, Hỏa, Thổ. Mỗi hệ có 6 chiêu và 3 nội tại, đánh vào hệ mình khắc được thêm 25% sát thương, từ cấp 30 học thêm một tuyệt học của hệ khác. Game có tổ đội, bang hội, chat, tỉ thí, Chợ trời mua bán, boss thế giới lúc 10:00 và 22:00 hằng ngày, chiến trường Đông Bộ Đầu và Chương Dương, Thủ thành Thăng Long sáng thứ Bảy cùng Bang chiến hằng tuần.
 
-![Bãi Thiên Mạc trong Hào Khí Đại Nam](https://i.postimg.cc/K8XDCJ4k/hao-khi-dai-nam-2-v3.webp)
+![Bãi Thiên Mạc trong Hào Khí Đại Nam](https://i.ibb.co/WhJjD3m/hao-khi-dai-nam-2-v3.webp)
 
 ## Không nạp mua Vàng, code TANTHU cho người mới
 
