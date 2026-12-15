@@ -50390,5 +50390,79 @@
     "slug": "gam-hoa-mong",
     "trailer": "",
     "website": ""
+  },
+  {
+    "slug": "lord-of-graves-tower-defense",
+    "name": "Lord of Graves: Tower Defense",
+    "publisher": "BeeCooker Games",
+    "genre": "Thủ thành, chiến thuật",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/q33FVVhT/lord-of-graves-icon.webp",
+    "cover": "https://i.ibb.co/XZtN78nS/lord-of-graves-cover.webp",
+    "trailer": "",
+    "description": "Lord of Graves: Tower Defense là game thủ thành vẽ tay do BeeCooker Games phát hành miễn phí trên Android qua Google Play, chơi offline. Người chơi vào vai Mortimer, pháp sư tử thần giữ Cursed Border, gọi xác kẻ địch dậy thành quân xương, dựng bốn loại tháp rẽ nhánh, dẫn sáu chỉ huy qua 60 màn, hơn 60 loại địch và 21 boss.",
+    "website": "https://beecookergames.itch.io/lord-of-graves",
+    "android": "https://play.google.com/store/apps/details?id=com.princexevil.necromancer",
+    "ios": "",
+    "pcDownload": "",
+    "seoTitle": "Lord of Graves: Tower Defense - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Lord of Graves: Tower Defense của BeeCooker Games là game thủ thành dark fantasy miễn phí trên Android, chơi offline, biến xác địch thành quân đội xương.",
+    "seoKeywords": "Lord of Graves: Tower Defense, tải game Lord of Graves, BeeCooker Games, game thủ thành, game Android",
+    "rating": 8.1,
+    "addedAt": "2026-12-15"
+  },
+  {
+    "addedAt": "2026-12-15",
+    "android": "https://play.google.com/store/apps/details?id=com.abydos.game",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/DHn34ycw/abydos-cover.webp",
+    "description": "Abydos là MMORPG góc nhìn isometric đã mở tải miễn phí trên Android, Windows và macOS, bản iPhone sắp ra mắt. Người chơi hóa thân lữ khách giữa ốc đảo xanh và tàn tích Pharaoh, chiến đấu căn thời điểm với 8 loại vũ khí, nhận đất dựng nhà cạnh hàng xóm, trồng trọt, câu cá, chế tạo và buôn bán tại Grand Market trong một thế giới trực tuyến chung.",
+    "genre": "MMORPG, nhập vai hành động, xây dựng nhà cửa",
+    "icon": "https://i.ibb.co/BkGbm3j/abydos-icon.webp",
+    "ios": "",
+    "name": "Abydos",
+    "pcDownload": "https://apps.microsoft.com/detail/9P67T4PMD32Q",
+    "platforms": [
+      "Android",
+      "Windows",
+      "macOS"
+    ],
+    "publisher": "",
+    "rating": 7.7,
+    "seoDescription": "Abydos là MMORPG thế giới mở miễn phí trên Android, Windows, macOS với 8 loại vũ khí, xây nhà, trồng trọt và chợ Grand Market.",
+    "seoKeywords": "Abydos, tải game Abydos, game MMORPG, game nhập vai hành động, game thế giới mở, game Android, game PC",
+    "seoTitle": "Abydos - Tải game, cập nhật, review | 9Gate",
+    "slug": "abydos",
+    "trailer": "",
+    "website": "https://abydos.app/#download"
+  },
+  {
+    "addedAt": "2026-12-15",
+    "android": "https://play.google.com/store/apps/details?id=com.fleon.switchlings",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/WN1MCCxT/switchlings-cover.webp",
+    "description": "Switchlings là game giải đố kiểu Sokoban do Fleon Labs phát hành, ra mắt ngày 14/1/2027 trên iPhone, iPad, Mac, Apple TV và Android. Mỗi nhân vật chỉ đi theo mũi tên trên đầu và tráo mũi tên khi va vào nhân vật khác; người chơi đưa tất cả về đúng nhà qua 300 màn trong 10 thế giới, chơi miễn phí thế giới đầu, hỗ trợ tiếng Việt và không quảng cáo.",
+    "genre": "Giải đố, puzzle kiểu Sokoban",
+    "icon": "https://i.ibb.co/s9w1wMGJ/switchlings-icon.webp",
+    "ios": "https://apps.apple.com/us/app/switchlings/id6818995219",
+    "name": "Switchlings",
+    "pcDownload": "",
+    "platforms": [
+      "iOS",
+      "Android",
+      "macOS",
+      "tvOS"
+    ],
+    "publisher": "Fleon Labs",
+    "rating": 7.2,
+    "seoDescription": "Switchlings của Fleon Labs là game giải đố đổi mũi tên kiểu Sokoban, ra mắt 14/1/2027 trên iOS, Android, Mac và Apple TV, có tiếng Việt.",
+    "seoKeywords": "Switchlings, tải game Switchlings, Fleon Labs, game giải đố, game Android, game iOS",
+    "seoTitle": "Switchlings - Tải game, cập nhật, review | 9Gate",
+    "slug": "switchlings",
+    "trailer": "https://www.youtube.com/watch?v=CvKsfLR97-k",
+    "website": "https://fleon.com/games/switchlings"
   }
 ]
