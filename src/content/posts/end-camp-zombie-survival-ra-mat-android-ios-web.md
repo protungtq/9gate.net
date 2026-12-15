@@ -68,5 +68,5 @@ Về monetization, nhà phát triển khẳng định game không bán sức m�
 
 ## Xem thêm về End Camp: Zombie Survival
 
-- Đánh giá End Camp: Zombie Survival trên Game8: https://game8.info/end-camp-zombie-survival-minh-tu-dung-trai-song-sot/
-- Hướng dẫn chơi End Camp: Zombie Survival trên Game Thủ Việt: https://gamethuviet.com/p/end-camp-huong-dan-sinh-ton-ngay-dau/
+- [Đánh giá End Camp: Zombie Survival trên Game8](https://game8.info/end-camp-zombie-survival-minh-tu-dung-trai-song-sot/)
+- [Hướng dẫn chơi End Camp: Zombie Survival trên Game Thủ Việt](https://gamethuviet.com/p/end-camp-huong-dan-sinh-ton-ngay-dau/)

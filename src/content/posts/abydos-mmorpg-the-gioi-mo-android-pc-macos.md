@@ -68,4 +68,4 @@ Trang chính thức và Google Play chưa ghi ngày ra mắt cụ thể cũng nh
 **Một tài khoản Abydos dùng được trên nhiều máy không?**
 Được. Một tài khoản miễn phí dùng chung một nhân vật trên điện thoại và máy tính.
 
-Xem thêm đánh giá Abydos trên Game8: https://game8.info/abydos-minh-vao-the-gioi-oc-dao-xay-nha-danh-quai/
+Xem thêm [đánh giá Abydos trên Game8](https://game8.info/abydos-minh-vao-the-gioi-oc-dao-xay-nha-danh-quai/).

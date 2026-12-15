@@ -66,4 +66,4 @@ Nhân dịp ra mắt, Fleon Labs tổ chức sự kiện giới hạn The Mainfr
 **Hỏi:** Switchlings có bao nhiêu màn chơi?
 **Đáp:** Game có 300 màn trong 10 thế giới, chưa kể 30 màn của thế giới sự kiện The Mainframe và các màn tự tạo bằng Level Designer ở bản đầy đủ.
 
-Xem thêm hướng dẫn chơi Switchlings trên Game Thủ Việt: https://gamethuviet.com/p/huong-dan-choi-switchlings-cho-nguoi-moi/
+Xem thêm [hướng dẫn chơi Switchlings trên Game Thủ Việt](https://gamethuviet.com/p/huong-dan-choi-switchlings-cho-nguoi-moi/).

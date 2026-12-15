@@ -60,5 +60,5 @@ Game có 20 loại tháp thuộc 4 dòng với 8 nhánh chuyên biệt, 7 anh h�
 
 ## Xem thêm về Titan Blood TD
 
-- Đánh giá Titan Blood TD trên Game8: https://game8.info/titan-blood-td-minh-thu-thanh-tren-xac-than/
-- Hướng dẫn chơi Titan Blood TD trên Game Thủ Việt: https://gamethuviet.com/p/titan-blood-td-huong-dan-choi-cho-nguoi-moi/
+- [Đánh giá Titan Blood TD trên Game8](https://game8.info/titan-blood-td-minh-thu-thanh-tren-xac-than/)
+- [Hướng dẫn chơi Titan Blood TD trên Game Thủ Việt](https://gamethuviet.com/p/titan-blood-td-huong-dan-choi-cho-nguoi-moi/)
