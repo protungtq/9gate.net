@@ -50208,5 +50208,47 @@
     "seoKeywords": "Hào Khí Đại Nam, tải game Hào Khí Đại Nam, game nhập vai lịch sử, game thời Trần, game trình duyệt",
     "rating": 8.4,
     "addedAt": "2026-12-13"
+  },
+  {
+    "addedAt": "2026-12-15",
+    "category": "pc",
+    "cover": "https://i.ibb.co/Kcdrjc11/sublight-corroded-key-art.webp",
+    "description": "Sublight là game hành động roguelike dòng bullet heaven lấy bối cảnh không gian do studio một người Codebrew Software (Anh) phát triển, hiện đang Early Access trên Steam cho Windows và Linux. Người chơi điều khiển chiến hạm vượt qua các đợt kẻ địch leo thang, nâng cấp vũ khí, mở khóa tàu mới và thử nghiệm nhiều hướng build khác nhau. Bản cập nhật lớn đầu tiên Corroded đã bổ sung phe drone tự lắp ráp cùng 2 tàu chơi được mới.",
+    "genre": "Hành động roguelike, bullet heaven",
+    "icon": "https://i.ibb.co/C57dNjGR/sublight-icon.webp",
+    "name": "Sublight",
+    "pcDownload": "https://store.steampowered.com/app/3829310/Sublight/",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "Codebrew Software",
+    "rating": 8.2,
+    "seoDescription": "Sublight là game bullet heaven roguelike không gian của Codebrew Software trên Steam: điều khiển chiến hạm, nâng cấp vũ khí và đối đầu bầy drone tự lắp ráp trong bản cập nhật Corroded.",
+    "seoKeywords": "Sublight, tải game Sublight, Sublight PC, cập nhật Sublight, Sublight Corroded, Codebrew Software, game bullet heaven, game roguelike không gian",
+    "seoTitle": "Sublight - Tải game, cập nhật, review | 9Gate",
+    "slug": "sublight",
+    "trailer": "",
+    "website": "https://store.steampowered.com/app/3829310/Sublight/"
+  },
+  {
+    "addedAt": "2026-12-15",
+    "category": "pc",
+    "cover": "https://i.ibb.co/LD0vcJKy/sunken-realms-cover.webp",
+    "description": "Sunken Realms là game nhập vai hành động dungeon crawler pha yếu tố rogue-lite do Magic Puncher Games phát triển và phát hành trên Steam ngày 18/9/2026. Người chơi vào vai người con đi tìm câu trả lời về người cha mất tích, khám phá thành phố ngầm bỏ hoang ở vùng đất Aedaria, đánh quái, chế trang bị và học phép thuật bị lãng quên. Bản cập nhật Deep Company ngày 15/12/2026 bổ sung co-op tối đa 4 người ở Rogue mode.",
+    "genre": "Nhập vai hành động, dungeon crawler",
+    "icon": "https://i.ibb.co/1Jvjph5D/sunken-realms-icon.webp",
+    "name": "Sunken Realms",
+    "pcDownload": "https://store.steampowered.com/app/1897860/Sunken_Realms/",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "Magic Puncher Games",
+    "rating": 8.1,
+    "seoDescription": "Sunken Realms là ARPG dungeon crawler rogue-lite của Magic Puncher Games trên Steam, khám phá thành phố ngầm Aedaria, co-op 4 người ở Rogue mode từ 15/12/2026.",
+    "seoKeywords": "Sunken Realms, tải game Sunken Realms, Sunken Realms PC, Magic Puncher Games, Deep Company, game nhập vai hành động",
+    "seoTitle": "Sunken Realms - Tải game, cập nhật, review | 9Gate",
+    "slug": "sunken-realms",
+    "trailer": "",
+    "website": "https://store.steampowered.com/app/1897860/Sunken_Realms/"
   }
 ]
