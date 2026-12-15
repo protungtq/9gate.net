@@ -50250,5 +50250,79 @@
     "slug": "sunken-realms",
     "trailer": "",
     "website": "https://store.steampowered.com/app/1897860/Sunken_Realms/"
+  },
+  {
+    "slug": "kvk-ky-nguyen-bong-toi",
+    "name": "KvK: Kỷ Nguyên Bóng Tối",
+    "publisher": "Funtap",
+    "genre": "Chiến thuật SLG, xây thành, MOBA",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://files.catbox.moe/i7g4yq.webp",
+    "cover": "https://files.catbox.moe/hfw7jb.webp",
+    "trailer": "",
+    "website": "https://www.facebook.com/kvkofficialVN",
+    "android": "https://play.google.com/store/apps/details?id=com.fourx.blackkey.kvk.gp.vn",
+    "ios": "https://apps.apple.com/vn/app/kvk-k%E1%BB%B7-nguy%C3%AAn-b%C3%B3ng-t%E1%BB%91i/id6779458035",
+    "rating": 8.2,
+    "addedAt": "2026-12-15",
+    "description": "KvK: Kỷ Nguyên Bóng Tối là game chiến thuật SLG do Funtap phát hành tại Việt Nam trên Android và iOS, kết hợp xây dựng vương quốc, điều khiển anh hùng thời gian thực kiểu MOBA và chiến tranh liên minh. Người chơi khôi phục lâu đài đổ nát, huấn luyện quân đội, chiêu mộ anh hùng và tranh đoạt lãnh thổ trên bản đồ thế giới để giành lại Vương Miện Cổ.",
+    "seoTitle": "KvK: Kỷ Nguyên Bóng Tối - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "KvK: Kỷ Nguyên Bóng Tối là game SLG xây thành pha MOBA do Funtap phát hành tại Việt Nam trên Android, iOS, với chiến tranh liên minh và thử thách sinh tồn 5 phút.",
+    "seoKeywords": "KvK: Kỷ Nguyên Bóng Tối, tải game KvK, Funtap, game SLG, game chiến thuật mobile"
+  },
+  {
+    "addedAt": "2026-12-15",
+    "android": "https://play.google.com/store/apps/details?id=com.titanbloodtd.game",
+    "category": "mobile",
+    "cover": "https://files.catbox.moe/10byk4.webp",
+    "description": "Titan Blood TD là game thủ thành do Two Kages phát triển và Gamota phát hành, lên App Store ngày 24/11/2026, chơi miễn phí trên Android, iOS và Web. Người chơi dựng phòng tuyến dọc con đường vắt ngang thi thể Titan để chặn Giáo Phái Máu tiến về Kaleon, với 20 tháp thuộc 4 dòng, 8 nhánh chuyên biệt, 7 anh hùng tự tay ngắm kỹ năng, 10 màn chơi, 28 loại kẻ địch và 6 trùm.",
+    "genre": "Thủ thành, chiến thuật",
+    "icon": "https://files.catbox.moe/h9w432.webp",
+    "ios": "https://apps.apple.com/vn/app/titan-blood-td/id6829691445",
+    "name": "Titan Blood TD",
+    "pcDownload": "https://titanblood.gig.vn",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "publisher": "Gamota",
+    "rating": 7.6,
+    "seoDescription": "Titan Blood TD của Two Kages và Gamota là game thủ thành miễn phí trên Android, iOS, Web với 20 tháp, 7 anh hùng và chiến trường trên xác Titan.",
+    "seoKeywords": "Titan Blood TD, tải game Titan Blood TD, Gamota, Two Kages, game thủ thành, tower defense",
+    "seoTitle": "Titan Blood TD - Tải game, cập nhật, review | 9Gate",
+    "slug": "titan-blood-td",
+    "trailer": "",
+    "website": "https://titanblood.gig.vn"
+  },
+  {
+    "slug": "end-camp-zombie-survival",
+    "name": "End Camp: Zombie Survival",
+    "publisher": "Libiny Solutions LLC",
+    "genre": "Sinh tồn, chế tạo, xây căn cứ",
+    "platforms": [
+      "Android",
+      "iOS",
+      "Mac",
+      "Web"
+    ],
+    "category": "mobile",
+    "icon": "https://files.catbox.moe/6q456f.webp",
+    "cover": "https://files.catbox.moe/fppjs3.webp",
+    "trailer": "",
+    "description": "End Camp: Zombie Survival là game sinh tồn góc nhìn từ trên xuống do Libiny Solutions LLC phát triển và phát hành miễn phí trên Android, iOS, Mac và trình duyệt Web, không quảng cáo. Người chơi lục tìm nguyên liệu ở thung lũng phong tỏa Halden Valley, chế tạo vũ khí và thuốc men, dựng trại chống bầy xác sống và theo đuổi cốt truyện tám chương trước chuyến trực thăng cuối cùng vào ngày 60.",
+    "website": "https://www.endcamp.com/",
+    "android": "https://play.google.com/store/apps/details?id=com.iamlukethedev.endcamp",
+    "ios": "https://apps.apple.com/app/end-camp-zombie-survival/id6831962963",
+    "pcDownload": "https://play.endcamp.com/",
+    "seoTitle": "End Camp: Zombie Survival - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "End Camp: Zombie Survival của Libiny Solutions LLC là game sinh tồn, chế tạo và xây căn cứ miễn phí không quảng cáo trên Android, iOS, Mac và Web.",
+    "seoKeywords": "End Camp: Zombie Survival, tải game End Camp, Libiny Solutions, game sinh tồn zombie, game xây căn cứ",
+    "rating": 7.3,
+    "addedAt": "2026-12-15"
   }
 ]
