@@ -50344,5 +50344,51 @@
     "seoDescription": "Crazyracing KartRider của Nexon trở lại trên PC, mở đăng ký CBT Hàn Quốc 17/12/2026 với client 64-bit DirectX 11 và 5 engine đua xe kart làm lại cân bằng.",
     "seoKeywords": "Crazyracing KartRider, tải game Crazyracing KartRider, KartRider PC, Nexon, 크레이지레이싱 카트라이더, game đua xe kart",
     "addedAt": "2026-12-15"
+  },
+  {
+    "slug": "retro-arcade-tycoon",
+    "name": "Retro Arcade Tycoon",
+    "publisher": "Adposter Design",
+    "genre": "Mô phỏng quản lý, casual",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/Q3KcxtRT/retro-arcade-tycoon-icon.webp",
+    "cover": "https://i.ibb.co/FLjCrfcW/retro-arcade-tycoon-cover.webp",
+    "trailer": "",
+    "description": "Retro Arcade Tycoon là game mô phỏng quản lý do Adposter Design phát hành miễn phí trên Android qua Google Play, có quảng cáo và mua vật phẩm trong game. Người chơi vào vai Pang Ge mở tiệm game thùng thập niên 90, nâng cấp máy arcade, sưu tầm game cổ điển, trang trí cửa tiệm và mở rộng thành trung tâm giải trí của thành phố.",
+    "website": "",
+    "android": "https://play.google.com/store/apps/details?id=com.ultralisk.game307.android.i18n",
+    "ios": "",
+    "pcDownload": "",
+    "seoTitle": "Retro Arcade Tycoon - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Retro Arcade Tycoon của Adposter Design là game mô phỏng mở tiệm game thùng thập niên 90, miễn phí trên Android qua Google Play.",
+    "seoKeywords": "Retro Arcade Tycoon, tải game Retro Arcade Tycoon, Adposter Design, game mô phỏng quản lý, game Android",
+    "rating": 7.6,
+    "addedAt": "2026-12-15"
+  },
+  {
+    "addedAt": "2026-12-15",
+    "android": "https://play.google.com/store/apps/details?id=com.woloin.huazhiwu.yuenan",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/27n9MSWR/gam-hoa-mong-cover.webp",
+    "description": "Gấm Hoa Mộng là game cung đấu kết hợp thời trang cổ phong do Gamota phát hành tại Việt Nam, đã có mặt miễn phí trên Android qua Google Play. Người chơi nhập vai mỹ nhân chốn hoàng cung Trung Hoa cổ đại, tự chọn hướng truyện và tuyến tri kỷ, phối xiêm y, trang điểm tạo nét mặt, đồng hành cùng mèo cam, nuôi dưỡng hậu duệ, dựng dinh thự và gia nhập hội nhóm.",
+    "genre": "Cung đấu, thời trang cổ phong, mô phỏng đời sống",
+    "icon": "https://i.ibb.co/6cynRgRQ/gam-hoa-mong-icon.webp",
+    "ios": "",
+    "name": "Gấm Hoa Mộng",
+    "pcDownload": "",
+    "platforms": [
+      "Android"
+    ],
+    "publisher": "Gamota",
+    "rating": 8.4,
+    "seoDescription": "Gấm Hoa Mộng của Gamota là game cung đấu pha thời trang cổ phong miễn phí trên Android, có tiếng Việt, tuyến tri kỷ, mèo cam và đời sống quý tộc.",
+    "seoKeywords": "Gấm Hoa Mộng, tải game Gấm Hoa Mộng, Gamota, game cung đấu, game thời trang cổ phong",
+    "seoTitle": "Gấm Hoa Mộng - Tải game, cập nhật, review | 9Gate",
+    "slug": "gam-hoa-mong",
+    "trailer": "",
+    "website": ""
   }
 ]
