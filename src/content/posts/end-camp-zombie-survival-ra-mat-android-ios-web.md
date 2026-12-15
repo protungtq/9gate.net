@@ -65,3 +65,8 @@ Về monetization, nhà phát triển khẳng định game không bán sức m�
 
 **Hỏi:** End Camp: Zombie Survival có chơi cùng bạn bè được không?
 **Đáp:** Có. Ngoài chơi đơn, game có co-op Hold the Road, thử thách tuần Proving Grounds, giao thương tại Crossroads từ cấp 5 và mời bạn vào trại cùng chiến đấu.
+
+## Xem thêm về End Camp: Zombie Survival
+
+- Đánh giá End Camp: Zombie Survival trên Game8: https://game8.info/end-camp-zombie-survival-minh-tu-dung-trai-song-sot/
+- Hướng dẫn chơi End Camp: Zombie Survival trên Game Thủ Việt: https://gamethuviet.com/p/end-camp-huong-dan-sinh-ton-ngay-dau/

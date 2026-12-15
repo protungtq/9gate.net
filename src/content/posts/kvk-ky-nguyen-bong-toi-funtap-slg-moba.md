@@ -61,3 +61,8 @@ Sự luân phiên giữa quản trị hậu phương, thao tác tay trong giao t
 
 **Hỏi:** Tải game ở đâu?
 **Đáp:** Android tải trên Google Play, iOS tải trên App Store qua các liên kết chính thức trong phần Thông tin nhanh.
+
+## Xem thêm về KvK: Kỷ Nguyên Bóng Tối
+
+- Đánh giá KvK: Kỷ Nguyên Bóng Tối trên Game8: https://game8.info/kvk-ky-nguyen-bong-toi-minh-thu-slg-kieu-moba/
+- Hướng dẫn chơi KvK: Kỷ Nguyên Bóng Tối trên Game Thủ Việt: https://gamethuviet.com/p/huong-dan-tan-thu-kvk-ky-nguyen-bong-toi/
