@@ -50324,5 +50324,25 @@
     "seoKeywords": "End Camp: Zombie Survival, tải game End Camp, Libiny Solutions, game sinh tồn zombie, game xây căn cứ",
     "rating": 7.3,
     "addedAt": "2026-12-15"
+  },
+  {
+    "slug": "crazyracing-kartrider",
+    "name": "Crazyracing KartRider",
+    "publisher": "Nexon",
+    "genre": "Đua xe kart, đua xe online nhiều người chơi",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.ibb.co/k6qr0c7v/f289c385cbbd.webp",
+    "cover": "https://i.ibb.co/ZpNjNGc3/bdf4a1a77252.webp",
+    "trailer": "https://www.youtube.com/embed/a_i0FxbVkSc",
+    "description": "Crazyracing KartRider (크레이지레이싱 카트라이더) là game đua xe kart online nhiều người chơi trên PC do Nexon tái phát hành với nguyên tên gốc, mở đăng ký Closed Beta tại Hàn Quốc từ 17/12/2026 qua trang chính thức. Bản trở lại hiện đại hóa client 64-bit hỗ trợ DirectX 11, làm gọn giao diện sảnh và làm lại hệ thống engine xe tốc độ gồm X (Dual Booster), V1 (Exceed), JIU (Draft), R (Instant Booster) và NEW (lái cơ bản) với chỉ số tốc độ nền cân bằng ngang nhau, một phần engine sẽ chơi thử ngay trong đợt CBT. Bản gốc ra mắt ngày 1/6/2004 và đóng cửa tại Hàn Quốc ngày 31/3/2023, trong khi KartRider: Drift cũng đã đóng cửa ngày 16/10/2025.",
+    "website": "https://kart.nexon.com",
+    "pcDownload": "https://kart.nexon.com",
+    "seoTitle": "Crazyracing KartRider - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Crazyracing KartRider của Nexon trở lại trên PC, mở đăng ký CBT Hàn Quốc 17/12/2026 với client 64-bit DirectX 11 và 5 engine đua xe kart làm lại cân bằng.",
+    "seoKeywords": "Crazyracing KartRider, tải game Crazyracing KartRider, KartRider PC, Nexon, 크레이지레이싱 카트라이더, game đua xe kart",
+    "addedAt": "2026-12-15"
   }
 ]
