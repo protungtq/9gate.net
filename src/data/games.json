@@ -50562,5 +50562,72 @@
     "seoKeywords": "Aliens: Fireteam Elite 2, tải game Aliens Fireteam Elite 2, cập nhật Aliens Fireteam Elite 2, Daybreak Game Company, Cold Iron Studios, game bắn súng co-op, Aliens Fireteam Elite 2 Switch 2, Aliens Fireteam Elite 2 PC",
     "rating": 8.4,
     "addedAt": "2026-12-16"
+  },
+  {
+    "addedAt": "2026-12-16",
+    "android": "https://play.google.com/store/apps/details?id=app.gajami.dcr",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/zV50bMFB/dead-city-radio-cover.webp",
+    "description": "Dead City Radio là game hành động sinh tồn nhịp điệu do gajami phát hành miễn phí trên Android và iOS. Người chơi lái xe tải chở ban nhạc Brake Check qua thành phố zombie, ban nhạc 5 vị trí tấn công đúng nhịp hơn 30 bản nhạc gốc, cứu nhạc công, mở Solo và Duet, đấu trùm qua 9 chương truyện 44 tập. Bản 1.0.17 đã bổ sung tiếng Việt.",
+    "genre": "Hành động, sinh tồn, nhịp điệu",
+    "icon": "https://i.ibb.co/HDtRGMWf/dead-city-radio-icon.webp",
+    "ios": "https://apps.apple.com/app/dead-city-radio/id6825131846",
+    "name": "Dead City Radio",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "publisher": "gajami",
+    "rating": 8.1,
+    "seoDescription": "Dead City Radio của gajami: lái xe chở ban nhạc đánh zombie theo nhịp nhạc, miễn phí trên Android, iOS, đã có tiếng Việt.",
+    "seoKeywords": "Dead City Radio, tải game Dead City Radio, gajami, game sinh tồn, game nhịp điệu, game zombie",
+    "seoTitle": "Dead City Radio - Tải game, cập nhật, review | 9Gate",
+    "slug": "dead-city-radio",
+    "trailer": "",
+    "website": "https://dead-city-radio.web.app/"
+  },
+  {
+    "addedAt": "2026-12-16",
+    "android": "https://play.google.com/store/apps/details?id=games.briarwatch.defence",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/M5cVmYGM/oathwall-kingdom-defense-cover.webp",
+    "description": "Oathwall: Kingdom Defense là game chiến thuật thủ thành do Avalanche Apps Australia phát hành miễn phí trên Android qua Google Play. Người chơi điều phối cung thủ trên mặt thành, mở cổng thả bộ binh, gọi đợt quái tới sớm để nhận vàng thưởng, chiêu mộ 21 anh hùng với kỹ năng tối thượng, dùng phép Thiên Thạch, Băng Giá, Hố Đen và Lá Chắn, đồng thời xây dựng thị trấn qua 5 vùng đất từ Meadow March tới Cinder Throne.",
+    "genre": "Chiến thuật, thủ thành",
+    "icon": "https://i.ibb.co/ccsgqTcy/oathwall-kingdom-defense-icon.webp",
+    "name": "Oathwall: Kingdom Defense",
+    "platforms": [
+      "Android"
+    ],
+    "publisher": "Avalanche Apps Australia",
+    "rating": 7.9,
+    "seoDescription": "Oathwall: Kingdom Defense của Avalanche Apps Australia là game thủ thành miễn phí trên Android với 21 anh hùng, phép thuật và xây dựng vương quốc.",
+    "seoKeywords": "Oathwall: Kingdom Defense, tải game Oathwall: Kingdom Defense, Avalanche Apps Australia, game thủ thành, game chiến thuật",
+    "seoTitle": "Oathwall: Kingdom Defense - Tải game, cập nhật, review | 9Gate",
+    "slug": "oathwall-kingdom-defense",
+    "trailer": "",
+    "website": "http://avalancheapps.com.au"
+  },
+  {
+    "slug": "eight-trigrams-demon-hunt",
+    "name": "Eight Trigrams: Demon Hunt",
+    "publisher": "Geek Games",
+    "genre": "Hành động roguelike, nhập vai, săn ma",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/vvMcznsD/eight-trigrams-demon-hunt-icon.webp",
+    "cover": "https://i.ibb.co/mVm9Fzcf/eight-trigrams-demon-hunt-cover.webp",
+    "trailer": "",
+    "description": "Eight Trigrams: Demon Hunt là game nhập vai hành động roguelike phong cách anime do Geek Games phát hành trên Android, miễn phí kèm mua vật phẩm trong game. Người chơi vào vai Hộ Phong Ấn của Học viện Bất Tử, sửa phong ấn ma thần Xi Vưu sau đêm nguyệt thực, chiến đấu thời gian thực với combo, né đòn bất khả xâm phạm, 4 kỹ năng mỗi anh hùng, 6 thần hộ mệnh 19 hình thái và Ngũ Hành khắc chế. Hệ build gồm 8 nhánh Bát Quái cùng hơn 80 Thẻ Linh Hồn xếp Thượng, Trung, Hạ, nhiều chế độ từ cốt truyện 5 anh hùng, tháp 60 tầng, battle royale 6 người tới co-op trực tuyến tối đa 4 người và Bang Hội Chiến.",
+    "website": "",
+    "android": "https://play.google.com/store/apps/details?id=com.geekGame.wxzs",
+    "ios": "",
+    "pcDownload": "",
+    "seoTitle": "Eight Trigrams: Demon Hunt - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "Eight Trigrams: Demon Hunt của Geek Games là game hành động roguelike anime trên Android, build Bát Quái, hơn 80 Thẻ Linh Hồn, co-op 4 người săn ma.",
+    "seoKeywords": "Eight Trigrams: Demon Hunt, tải game Eight Trigrams: Demon Hunt, Geek Games, game hành động roguelike, game săn ma, game Android",
+    "rating": 7.9,
+    "addedAt": "2026-12-16"
   }
 ]
