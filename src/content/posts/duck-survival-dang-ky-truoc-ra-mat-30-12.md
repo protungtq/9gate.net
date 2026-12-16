@@ -1,52 +1,55 @@
 ---
-title: "Duck Survival mở đăng ký trước, dự kiến ra mắt 30/12"
-description: "Duck Survival: Đại Chiến Zombie của Funtap mở đăng ký trước trên Android và iOS, App Store ghi dự kiến ra mắt 30/12/2026, tặng 777 lượt quay khi đăng nhập."
-date: 2026-12-09T08:00:00+07:00
+title: "Duck Survival: Đại Chiến Zombie chính thức ra mắt 8h sáng 17/12"
+description: "Duck Survival: Đại Chiến Zombie chính thức ra mắt lúc 8h sáng 17/12/2026 tại Đông Nam Á gồm Việt Nam, sản phẩm của Joy Games, Funtap Games đồng hành phát hành."
+date: 2026-12-16T18:15:00+07:00
 image: https://i.ibb.co/r2kWQ37z/duck-survival-cover.webp
 game: duck-survival
 type: "Cập nhật"
-tags: ["Duck Survival: Đại Chiến Zombie", "tải game Duck Survival", "Funtap", "đăng ký trước", "thủ thành roguelike"]
+tags: ["Duck Survival: Đại Chiến Zombie", "tải game Duck Survival", "Funtap", "cập nhật Duck Survival: Đại Chiến Zombie", "thủ thành roguelike"]
 ---
 
-Duck Survival: Đại Chiến Zombie đã mở đăng ký trước tại Việt Nam trên Android và iOS. Trên App Store, game được ghi dự kiến ra mắt ngày 30/12/2026. Người chơi đăng nhập khi game mở cửa sẽ nhận 777 lượt quay, trang phục vịt phiên bản Đông Nam Á giới hạn và vũ khí Gatling cấp Epic.
+Duck Survival: Đại Chiến Zombie sẽ chính thức ra mắt vào lúc 8h sáng ngày 17/12/2026 tại thị trường Đông Nam Á, trong đó có Việt Nam. Đây là sản phẩm của Joy Games, với Funtap Games đồng hành phát hành. Game kết hợp bắn súng roguelike với thủ thành trên nền đồ họa 3D hoạt hình, đưa người chơi vào vai chỉ huy căn cứ của biệt đội vịt chống lại từng đợt zombie tấn công vào ban đêm.
 
 ## Thông tin nhanh
 
 - **Tên game:** Duck Survival: Đại Chiến Zombie
-- **Nhà phát hành tại Việt Nam:** Funtap
+- **Nhà phát triển:** Joy Games
+- **Nhà phát hành:** Funtap Games đồng hành phát hành tại Đông Nam Á, gồm Việt Nam
 - **Thể loại:** Bắn súng roguelike kết hợp thủ thành sinh tồn
 - **Nền tảng:** Android, iOS
-- **Dự kiến ra mắt:** 30/12/2026 (theo App Store)
-- **Trang đăng ký trước:** https://ducksurvival.funtap.games/p-reg/vi/index.html
-- **Fanpage:** https://www.facebook.com/vnducksurvivalofficial
+- **Thời gian ra mắt chính thức:** 8h sáng 17/12/2026
+- **Trang chủ:** https://ducksurvival.funtap.vn/
+- **Fanpage:** https://www.facebook.com/DuckSurvivalFuntap
 - **Google Play:** https://play.google.com/store/apps/details?id=com.mrtgd2vn.google
-- **App Store:** https://apps.apple.com/sg/app/duck-survival-zombie-battle/id6810984029
+- **App Store:** https://apps.apple.com/vn/app/duck-survival-%C4%91%E1%BA%A1i-chi%E1%BA%BFn-zombie/id6753837740
 
-## Ban ngày dựng căn cứ, ban đêm giữ thành
+## Ban ngày xây căn cứ, ban đêm thủ thành chống zombie
 
-Duck Survival đặt người chơi vào vai chỉ huy căn cứ sinh tồn của lục địa vịt, nơi từng đợt zombie đột biến kéo đến sau khi trời tối. Ban ngày là lúc thu thập tài nguyên, mở rộng căn cứ, chiêu mộ binh lính và bố trí các công trình phòng thủ như tháp súng máy. Khi màn đêm buông xuống, zombie cùng những con boss khổng lồ tràn tới, và nhiệm vụ duy nhất là giữ vững phòng tuyến đến bình minh.
+Nhịp chơi cốt lõi của Duck Survival xoay quanh chu kỳ ngày và đêm. Ban ngày là thời gian thu thập tài nguyên, xây dựng và nâng cấp căn cứ, chiêu mộ binh lính vịt và bố trí các công trình phòng thủ. Khi màn đêm buông xuống, từng đợt zombie cùng nhiều Boss Zombie tràn tới tấn công, và nhiệm vụ của người chơi là giữ vững phòng tuyến đến bình minh.
 
 ![Đội quân vịt bảo vệ căn cứ trong Duck Survival](https://i.ibb.co/gZnBZ47H/duck-survival-1.webp)
 
-Nhịp ngày - đêm này khiến mỗi quyết định xây dựng đều có cái giá của nó: dồn tài nguyên mở rộng căn cứ hay nâng cấp hỏa lực cho đêm nay là bài toán người chơi phải cân đối liên tục, vì các đêm sau càng lúc càng khốc liệt.
+Cách phân bổ tài nguyên giữa mở rộng căn cứ và nâng cấp hỏa lực sẽ quyết định khả năng trụ vững qua những đêm sau, khi số lượng và sức mạnh của zombie ngày càng tăng.
 
-## Đội hình vịt, kỹ năng ngẫu nhiên và 5 hệ nguyên tố
+## Chọn và kết hợp kỹ năng theo phong cách roguelike
 
-Thay vì những người sống sót quen thuộc, Duck Survival cho người chơi chiêu mộ các anh hùng vịt với phong cách chiến đấu và hướng phát triển riêng, từ hỏa lực hạng nặng đến hỗ trợ. Đội hình có thể tùy biến để khắc chế từng loại kẻ địch, gồm zombie đột kích nhanh, quái áp chế tầm xa và đám tinh anh lì đòn. Game cũng có kho trang phục đa dạng để sưu tầm và thay đổi diện mạo đội quân.
+Chất roguelike thể hiện ở hệ thống kỹ năng: trong mỗi trận, người chơi lựa chọn và kết hợp các kỹ năng như tia sét liên hoàn, lửa hay kỹ năng gây sát thương diện rộng để tạo thành bộ combo riêng. Việc ghép đúng kỹ năng với đội hình vịt và hệ thống phòng thủ giúp mỗi lần thủ thành có một hướng xây dựng khác nhau, thay vì đi theo một công thức cố định.
 
 ![Các anh hùng vịt trong Duck Survival](https://i.ibb.co/xKT6JsW2/duck-survival-2.webp)
 
-Chất roguelike nằm ở hệ thống kỹ năng ngẫu nhiên: mỗi lần lên cấp giữa trận, người chơi chọn một kỹ năng mới như triệu hồi thiên thạch, dựng lá chắn băng hay bắn tia laser xuyên phá, nên không trận nào giống trận nào. Kết hợp thêm 5 hệ nguyên tố gồm Lửa, Sét, Băng, Năng lượng và Vật lý, việc ghép tướng, kỹ năng và tháp phòng thủ cùng thuộc tính sẽ kích hoạt hiệu ứng cộng hưởng mạnh.
+Bên cạnh việc vượt ải thủ thành, game còn có chế độ PvP và bảng xếp hạng để người chơi so tài, cùng tính năng tự động chiến đấu và treo máy nhận quà dành cho những ai không có nhiều thời gian cày cuốc. Hệ thống Bang hội, đua Top và các sự kiện theo mùa cũng là những hoạt động cộng đồng được nhà phát hành giới thiệu ngay từ giai đoạn ra mắt.
 
-Ngoài thủ thành, game còn có thám hiểm hầm ngục, đánh Boss bang hội và Đấu trường PvP, cùng hệ thống trang bị và đá quý để bồi dưỡng đội hình lâu dài.
+## Phúc lợi ra mắt: Vịt Linh, 777 lượt chiêu mộ và Gatling giới hạn
+
+Nhân dịp ra mắt chính thức, Duck Survival: Đại Chiến Zombie tung loạt phúc lợi cho người chơi mới. Đăng nhập đủ 7 ngày, người chơi sẽ nhận Vịt Linh; game cũng tặng 777 lượt chiêu mộ miễn phí cùng vũ khí Gatling phiên bản giới hạn. Ngoài ra, nhiều Giftcode sẽ được phát hành trong giai đoạn mở cửa để hỗ trợ người chơi khởi đầu.
 
 ## Hỏi nhanh
 
-**Duck Survival ra mắt khi nào?**
-App Store ghi dự kiến 30/12/2026. Đây là mốc dự kiến trên store, có thể thay đổi; người chơi nên đăng ký trước để nhận thông báo khi game mở cửa.
+**Duck Survival: Đại Chiến Zombie ra mắt khi nào?**
+Game chính thức ra mắt lúc 8h sáng 17/12/2026 tại Đông Nam Á, gồm Việt Nam, trên Android và iOS.
 
-**Đăng ký trước Duck Survival được gì?**
-Theo trang Google Play bản Việt Nam, đăng nhập khi ra mắt sẽ nhận 777 lượt quay, trang phục vịt phiên bản Đông Nam Á giới hạn và vũ khí Gatling cấp Epic.
+**Ai phát hành Duck Survival tại Việt Nam?**
+Đây là sản phẩm của Joy Games, với Funtap Games đồng hành phát hành.
 
-**Duck Survival chơi trên nền tảng nào?**
-Game có mặt trên Android và iOS, miễn phí kèm mua hàng trong ứng dụng. Bản iOS yêu cầu iOS 15 trở lên theo App Store.
+**Người chơi mới nhận được phúc lợi gì?**
+Đăng nhập 7 ngày nhận Vịt Linh, 777 lượt chiêu mộ miễn phí, Gatling phiên bản giới hạn cùng nhiều Giftcode trong giai đoạn ra mắt.
