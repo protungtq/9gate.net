@@ -50464,5 +50464,26 @@
     "slug": "switchlings",
     "trailer": "https://www.youtube.com/watch?v=CvKsfLR97-k",
     "website": "https://fleon.com/games/switchlings"
+  },
+  {
+    "slug": "codex-mortis",
+    "name": "CODEX MORTIS",
+    "publisher": "CRUNCHFEST",
+    "genre": "Roguelite deckbuilder, bullet hell, survivors-like",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.ibb.co/35WQ1vFZ/b92cefda6148.webp",
+    "cover": "https://i.ibb.co/JjJ6sXnD/9107f051846e.webp",
+    "trailer": "https://www.youtube.com/embed/7Qt40H_A-A0",
+    "description": "CODEX MORTIS là game roguelite deckbuilder dòng survivors-like pha bullet hell góc nhìn isometric do nhà phát triển độc lập GROLAF thực hiện và CRUNCHFEST phát hành trên Steam cho Windows và Linux, mở Early Access ngày 26/3/2026 rồi lên bản 1.0 ngày 24/9/2026 với giá 3,99 USD. Điểm gây chú ý nhất của trò chơi là toàn bộ sản phẩm được làm 100% bằng AI, từ phần code vibe-code bằng Claude Code tới hình ảnh tạo bằng ChatGPT, không dùng engine truyền thống. Người chơi kết hợp 200 phép thuật thuộc 10 trường phái hắc ám, mở khóa 31 hero và sinh tồn một mình hoặc co-op online tối đa 4 người. Ngày 15/12/2026, CODEX MORTIS nhận cập nhật lớn mở đầu campaign cốt truyện The Last Voice theo kế hoạch 6 màn phát hành từng tập, kèm màn Giáng sinh The Unending Carol.",
+    "website": "https://store.steampowered.com/app/4084120/CODEX_MORTIS/",
+    "pcDownload": "https://store.steampowered.com/app/4084120/CODEX_MORTIS/",
+    "seoTitle": "CODEX MORTIS - Tải game, cập nhật, review | 9Gate",
+    "seoDescription": "CODEX MORTIS là roguelite deckbuilder bullet hell làm 100% bằng AI của GROLAF và CRUNCHFEST trên Steam, co-op 4 người, campaign The Last Voice từ 15/12/2026.",
+    "seoKeywords": "CODEX MORTIS, tải game CODEX MORTIS, CODEX MORTIS PC, cập nhật CODEX MORTIS, The Last Voice, The Unending Carol, GROLAF, CRUNCHFEST, game roguelite deckbuilder, game bullet hell",
+    "rating": 8.3,
+    "addedAt": "2026-12-16"
   }
 ]
