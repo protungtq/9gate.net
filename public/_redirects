@@ -478,7 +478,6 @@
 /game/vuong-gia-vinh-dieu-554/ /game/vuong-gia-vinh-dieu/ 301
 /game/vuong-gia-vinh-dieu-554 /game/vuong-gia-vinh-dieu/ 301
 
-/tin/* /p/:splat 301
 
 # URL cu dang /data/game/* ve /game/*
 /data/game/cn/vuong-gia-vinh-dieu-554.html /game/vuong-gia-vinh-dieu/ 301
@@ -724,3 +723,5 @@
 /data/game/vuong-gia-vinh-dieu-554 /game/vuong-gia-vinh-dieu/ 301
 /data/game/vn/360mobi-ngoi-sao-bong-da-1068.html /game/360mobi-ngoi-sao-bong-da/ 301
 /game/vn/360mobi-ngoi-sao-bong-da-1068.html /game/360mobi-ngoi-sao-bong-da/ 301
+
+/tin/* /p/:splat 301
