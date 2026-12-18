@@ -50921,5 +50921,55 @@
     "seoTitle": "Tải game Dungeon Vending: Idle RPG Android - Idle RPG",
     "seoDescription": "Dungeon Vending: Idle RPG của 제트 là game idle RPG Android đặt máy bán hàng qua 100 hầm ngục, thuê 35 thợ săn, gom 85 món trang bị và thu tiền offline.",
     "seoKeywords": "Dungeon Vending: Idle RPG, tải game Dungeon Vending: Idle RPG, 제트, game idle RPG, game Android, game quản lý"
+  },
+  {
+    "addedAt": "2026-12-18",
+    "android": "",
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/9FBPjX51/ace-combat-8-cover.webp",
+    "description": "Ace Combat 8: Wings of Theve là game hành động không chiến của Bandai Namco Entertainment, do Bandai Namco Aces (PROJECT ACES) phát triển, phát hành ngày 2/10/2026 trên PlayStation 5, Xbox Series X|S và PC. Người chơi vào vai phi công tinh nhuệ, bước vào những trận dogfight căng thẳng trên bầu trời Strangereal qua chuỗi nhiệm vụ Campaign nhiều lựa chọn khó, đồng thời đối mặt áp lực chỉ huy và gắn kết với các đồng đội trong phi đội. Bản đầy đủ còn có ACE COMBAT ONLINE, mảng multiplayer được giới thiệu là lớn nhất lịch sử dòng game với sảnh chờ trực tuyến, nhiệm vụ co-op và chơi chéo nền tảng. Từ 17/12/2026, game có demo miễn phí trên cả ba nền tảng, chơi Campaign tới Mission 4 kèm một số đoạn Campaign Training và chuyển được tiến trình sang bản đầy đủ.",
+    "genre": "Hành động, không chiến",
+    "icon": "https://i.postimg.cc/cL4R1q0T/ace-combat-8-icon.webp",
+    "ios": "",
+    "name": "Ace Combat 8: Wings of Theve",
+    "pcDownload": "https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/",
+    "platforms": [
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "publisher": "Bandai Namco Entertainment",
+    "rating": 8.6,
+    "seoDescription": "Ace Combat 8: Wings of Theve là game không chiến của Bandai Namco trên PS5, Xbox Series X|S và PC, có demo miễn phí tới Mission 4 và chuyển tiến trình sang bản đầy đủ.",
+    "seoKeywords": "Ace Combat 8: Wings of Theve, tải game Ace Combat 8: Wings of Theve, Bandai Namco, demo Ace Combat 8, game không chiến, game PS5, game Xbox Series X|S, game PC",
+    "seoTitle": "Tải game Ace Combat 8: Wings of Theve PS5, Xbox Series X|S, PC - Không chiến",
+    "slug": "ace-combat-8-wings-of-theve",
+    "trailer": "https://www.youtube.com/watch?v=5i_W3HDZVLA",
+    "website": "https://acecombat.com/"
+  },
+  {
+    "slug": "kings-raid-reverse",
+    "name": "King's Raid RE:VERSE",
+    "publisher": "Masangsoft",
+    "genre": "RPG sưu tầm anh hùng, chiến thuật thời gian thực",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/0y2Y5gPH/kings-raid-reverse-icon.webp",
+    "cover": "https://i.postimg.cc/nhc4V8pd/kings-raid-reverse-cover.webp",
+    "trailer": "",
+    "website": "https://kr.ludenus.com/?lang=en",
+    "android": "https://play.google.com/store/apps/details?id=com.masang.kingsraid",
+    "ios": "https://apps.apple.com/th/app/kings-raid-re-verse/id6743420318",
+    "pcDownload": "https://store.steampowered.com/app/3689540",
+    "rating": 8.9,
+    "addedAt": "2026-12-18",
+    "description": "King's Raid RE:VERSE là game RPG sưu tầm anh hùng của Masangsoft, bản làm lại của King's Raid với thế giới, dàn nhân vật và cốt truyện quen thuộc được nâng cấp đồ họa, cân bằng và tiện ích. Người chơi chọn trực tiếp anh hùng yêu thích thay vì quay gacha, xếp đội 4 thành viên chiến đấu thời gian thực, tham gia raid co-op và PvP. Game đang soft launch Android, iOS tại 8 nước Đông Nam Á, bản PC Steam mở wishlist; Việt Nam và ngày ra mắt toàn cầu chưa công bố.",
+    "seoTitle": "Tải game King's Raid RE:VERSE Android, iOS, PC - RPG sưu tầm anh hùng",
+    "seoDescription": "King's Raid RE:VERSE của Masangsoft là game RPG chọn anh hùng không gacha, soft launch 8 nước Đông Nam Á trên Android, iOS, PC Steam mở wishlist.",
+    "seoKeywords": "King's Raid RE:VERSE, tải game King's Raid RE:VERSE, Masangsoft, game RPG, game sưu tầm anh hùng, game Android, game iOS, game PC"
   }
 ]
