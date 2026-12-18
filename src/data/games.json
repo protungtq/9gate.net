@@ -50821,5 +50821,57 @@
     "seoTitle": "RO - Miền Đất Hứa - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "RO - Miền Đất Hứa do Solaplay Mobi phát hành, Gravity cấp phép, Closed Beta 17–30/12/2026 trên Android, iOS với mô hình Thẻ Tháng và 14 nghề bậc 2.",
     "seoKeywords": "RO Miền Đất Hứa, ROOC, tải game RO Miền Đất Hứa, Solaplay Mobi, Ragnarok, MMORPG mobile"
+  },
+  {
+    "addedAt": "2026-12-18",
+    "android": "https://play.google.com/store/apps/details?id=com.asia.totopia",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/ZzqLzCkB/totopia-cover.webp",
+    "description": "Totopia là game mô phỏng cuộc sống kết hợp party game nhiều người chơi do JNG Studio phát triển và Nuverse Games phát hành. Người chơi sống trong thành phố Tobi City, tự tạo nhân vật, phối trang phục và nhuộm màu quần áo, thiết kế đại lộ riêng, trang trí nhà cửa và đồng hành cùng các Atomon biết pha cà phê, câu cá. Game còn có party game cùng bạn bè và hơn 100 bản đồ vượt chướng ngại vật, dự kiến phát hành trên Android, iOS, PC, PlayStation 5 và Xbox Series X|S.",
+    "genre": "Mô phỏng cuộc sống, thời trang, xây thành phố, party game",
+    "icon": "https://i.ibb.co/ycQYXkR3/totopia-icon.webp",
+    "ios": "",
+    "name": "Totopia",
+    "pcDownload": "https://www.playtotopia.com/",
+    "platforms": [
+      "Android",
+      "PC",
+      "iOS",
+      "PlayStation 5",
+      "Xbox Series X|S"
+    ],
+    "publisher": "Nuverse Games",
+    "rating": 8.9,
+    "seoDescription": "Totopia của JNG Studio và Nuverse Games là game mô phỏng cuộc sống phối đồ, xây thành phố, nuôi Atomon và chơi party game cùng bạn bè trên Android, PC.",
+    "seoKeywords": "Totopia, tải game Totopia, Nuverse Games, JNG Studio, game mô phỏng cuộc sống, game Android, game PC",
+    "seoTitle": "Totopia - Tải game, cập nhật, review | 9Gate",
+    "slug": "totopia",
+    "trailer": "",
+    "website": "https://www.playtotopia.com/"
+  },
+  {
+    "addedAt": "2026-12-18",
+    "android": "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal",
+    "category": "mobile",
+    "cover": "https://i.ibb.co/Fb7ktbWp/asvald-cover.webp",
+    "description": "ASVALD: THE UNSEEN là game MMORPG của Com2uS Holdings, do UTPlus Interactive phát triển, dự kiến phát hành trên Android, iOS và PC. Người chơi theo chân Rose, con gái anh hùng Kael, cùng đội viễn chinh 5 anh hùng chống lại quái vật Edax ở lục địa Asvald thất thủ. Game nổi bật với trợ lý AI Echo tự săn quái, lên lịch hầm ngục và tiến triển offline tối đa 8 giờ, trong khi các trận boss vẫn cho phép tự né, đỡ đòn và tung Awakening Skill. Nội dung gồm co-op bất đồng bộ với Field Boss, World Boss, Guild Raid, tháp thử thách 100 tầng, Rift, ba loại hầm ngục, chế tạo trang bị và chợ giao dịch giữa người chơi.",
+    "genre": "MMORPG, nhập vai mô phỏng anh hùng",
+    "icon": "https://i.ibb.co/HTmWzX6m/asvald-icon.webp",
+    "ios": "",
+    "name": "ASVALD: THE UNSEEN",
+    "pcDownload": "",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
+    "publisher": "Com2uS Holdings",
+    "rating": 8.1,
+    "seoDescription": "ASVALD: THE UNSEEN của Com2uS Holdings là game MMORPG có trợ lý AI Echo farm hộ 8 giờ offline, đang mở đăng ký trước trên Android và iOS.",
+    "seoKeywords": "ASVALD: THE UNSEEN, tải game ASVALD: THE UNSEEN, Com2uS Holdings, game MMORPG, game Android, game iOS",
+    "seoTitle": "ASVALD: THE UNSEEN - Tải game, cập nhật, review | 9Gate",
+    "slug": "asvald-the-unseen",
+    "trailer": "",
+    "website": "https://asvald.com2us.com/en?r=p1"
   }
 ]
