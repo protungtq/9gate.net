@@ -50758,5 +50758,22 @@
     "seoKeywords": "Marathon, tải game Marathon, cập nhật Marathon, Bungie, Marathon Free Starter Edition, game FPS extraction shooter",
     "rating": 8.4,
     "addedAt": "2026-12-17"
+  },
+  {
+    "slug": "zingspeed-mobile",
+    "name": "ZingSpeed Mobile",
+    "publisher": "VNGGames",
+    "genre": "Đua xe",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/99KtfH42/zingspeed-mobile-icon.webp",
+    "cover": "https://i.ibb.co/RpbW7cRz/zingspeed-mobile-sinh-nhat-8-tuoi-cover.webp",
+    "trailer": "",
+    "description": "ZingSpeed Mobile là game đua xe của VNGGames, ra mắt tại Việt Nam ngày 18/12/2018. Sau 8 năm, game đạt 32 triệu lượt tải, hơn 19 triệu người chơi và sở hữu hệ thống Esports với giải Đường Đua Cực Tốc tổ chức hai lần mỗi năm.",
+    "website": "https://zingspeedm.vnggames.com",
+    "rating": 8.6
   }
 ]
