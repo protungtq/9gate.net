@@ -48,6 +48,8 @@ Hoàn thành khảo sát trong game, người chơi nhận khung avatar, khung b
 
 Người chơi tải game qua [trang chủ RO – Miền Đất Hứa](https://rooc.vn/download/) hoặc [Google Play](https://play.google.com/store/apps/details?id=com.gravity.roocvn.android) cho Android. Cần nhớ dữ liệu nhân vật đợt này sẽ bị xóa sau 30/12/2026.
 
+
+Anh em muốn vào Closed Beta cùng cộng đồng có thể xem [hướng dẫn tải và cách chơi RO – Miền Đất Hứa cùng anh em](https://gamethuviet.com/p/cong-dong-ro-mien-dat-hua-cung-choi-closed-beta/), còn góc nhìn cá nhân về mô hình Thẻ Tháng nằm ở bài [mình thử Thẻ Tháng công bằng của RO – Miền Đất Hứa](https://game8.info/ro-mien-dat-hua-minh-thu-the-thang-cong-bang/).
 ## Hỏi nhanh
 
 **RO – Miền Đất Hứa Closed Beta khi nào, có xóa dữ liệu không?**
