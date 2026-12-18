@@ -50898,5 +50898,28 @@
     "slug": "ragnarok-online-plus",
     "trailer": "",
     "website": "https://rop.gnjoy.com/event/2026/pre-reservation"
+  },
+  {
+    "slug": "dungeon-vending-idle-rpg",
+    "name": "Dungeon Vending: Idle RPG",
+    "publisher": "제트",
+    "genre": "Idle RPG",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/gJPFb0dV/dungeon-vending-icon.webp",
+    "cover": "https://i.postimg.cc/Y9wKBSkg/dungeon-vending-cover.webp",
+    "trailer": "",
+    "website": "",
+    "android": "https://play.google.com/store/apps/details?id=com.jet.dungeonvending",
+    "ios": "",
+    "pcDownload": "",
+    "rating": 8.2,
+    "addedAt": "2026-12-18",
+    "description": "Dungeon Vending: Idle RPG là game nhập vai nhàn rỗi của 제트 trên Android, nơi người chơi đặt máy bán hàng ở cửa 100 hầm ngục và bán thuốc cho các thợ săn qua lại. Game gồm 35 thợ săn có thể cử đi khám phá hoặc làm quản lý tự châm hàng, 85 món trang bị thuộc 17 bộ cường hóa tối đa +20, 10 skin máy và doanh thu tích lũy cả khi offline. Game miễn phí, không cần tài khoản, dữ liệu lưu trên thiết bị.",
+    "seoTitle": "Tải game Dungeon Vending: Idle RPG Android - Idle RPG",
+    "seoDescription": "Dungeon Vending: Idle RPG của 제트 là game idle RPG Android đặt máy bán hàng qua 100 hầm ngục, thuê 35 thợ săn, gom 85 món trang bị và thu tiền offline.",
+    "seoKeywords": "Dungeon Vending: Idle RPG, tải game Dungeon Vending: Idle RPG, 제트, game idle RPG, game Android, game quản lý"
   }
 ]
