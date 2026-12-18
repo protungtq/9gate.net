@@ -1,5 +1,5 @@
 ---
-title: "ZingSpeed Mobile mừng sinh nhật 8 tuổi, Pug vô địch Đường Đua Cực Tốc"
+title: "ZingSpeed Mobile mừng sinh nhật 8 tuổi, Pug vô địch Đường Đua Cực Tốc Mùa Đông 2026"
 description: "ZingSpeed Mobile của VNGGames kỷ niệm 8 năm ra mắt tại Việt Nam với ngày hội hơn 1.000 Racer, giao lưu RW.Walker, RSG.Feng và chung kết Đường Đua Cực Tốc Mùa Đông 2026."
 date: 2026-12-18T11:07:50+07:00
 image: "https://i.ibb.co/RpbW7cRz/zingspeed-mobile-sinh-nhat-8-tuoi-cover.webp"
