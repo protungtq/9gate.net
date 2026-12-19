@@ -50998,5 +50998,51 @@
     "seoTitle": "Tải game FATAL FURY: City of the Wolves PS5, PS4, Xbox Series X|S, Nintendo Switch 2, PC - Đối kháng",
     "seoDescription": "FATAL FURY: City of the Wolves của SNK là game đối kháng REV System trên PS5, PS4, Xbox, Switch 2, PC; Reina từ TEKKEN 8 ra mắt 17/12/2026 khép Season Pass 3.",
     "seoKeywords": "FATAL FURY: City of the Wolves, tải game FATAL FURY: City of the Wolves, SNK, Reina, TEKKEN 8, Season Pass 3, game đối kháng"
+  },
+  {
+    "slug": "merge-mystery-resort",
+    "name": "Merge Mystery: Resort",
+    "publisher": "SUPERBOX Inc",
+    "genre": "Puzzle, ghép đồ, mô phỏng",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/d3vngqQW/merge-mystery-resort-icon.webp",
+    "cover": "https://i.postimg.cc/63CYH7KC/merge-mystery-resort-cover.webp",
+    "trailer": "",
+    "website": "https://superboxgo.com",
+    "android": "https://play.google.com/store/apps/details?id=com.superbox.mergemysteryresort",
+    "ios": "https://apps.apple.com/us/app/merge-mystery-resort/id6808075143",
+    "rating": 8.0,
+    "addedAt": "2026-12-19",
+    "description": "Merge Mystery: Resort là game puzzle ghép đồ của SUPERBOX Inc trên Android và iOS, phát hành tháng 11/2026. Người chơi theo chân Ella thừa kế nhà hàng ven biển ở thị trấn Silent Bay, ghép nguyên liệu phục vụ thực khách theo cơ chế Merge & Serve, cải tạo nhà hàng, lâu đài cổ, công viên giải trí và giải đố tìm manh mối về bí mật gia đình. Game miễn phí kèm mua trong ứng dụng, chưa hỗ trợ tiếng Việt.",
+    "seoTitle": "Tải game Merge Mystery: Resort Android, iOS - Puzzle ghép đồ",
+    "seoDescription": "Merge Mystery: Resort của SUPERBOX Inc là game ghép đồ phục vụ nhà hàng, cải tạo Silent Bay và trinh thám trên Android, iOS, miễn phí kèm mua trong ứng dụng.",
+    "seoKeywords": "Merge Mystery: Resort, tải game Merge Mystery: Resort, SUPERBOX Inc, game ghép đồ, game puzzle, Silent Bay"
+  },
+  {
+    "slug": "su-muoi-nam-yen-nao",
+    "name": "Sư Muội Nằm Yên Nào: Song Tu Chiến Ký",
+    "publisher": "SF Group",
+    "genre": "Idle RPG, nhập vai tu tiên",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/9XtLZq1Y/su-muoi-nam-yen-nao-icon.webp",
+    "cover": "https://i.postimg.cc/4y5wgrmR/su-muoi-nam-yen-nao-cover.webp",
+    "trailer": "",
+    "website": "",
+    "android": "https://play.google.com/store/apps/details?id=com.zsdx2.sfgame",
+    "ios": "",
+    "rating": 8.9,
+    "addedAt": "2026-12-19",
+    "pcDownload": "",
+    "description": "Sư Muội Nằm Yên Nào: Song Tu Chiến Ký là game Idle RPG tu tiên của SF Group trên Android, miễn phí và có tiếng Việt. Người chơi vào vai kiếm tu trẻ tuổi trảm yêu trừ ma, nhân vật tự tích lũy tu vi ngay cả khi ngoại tuyến, đồng thời phối hợp tiên thuật thành combo riêng, sưu tầm và rèn đúc thần binh, kết duyên cùng dàn tiên lữ song tu và thu phục linh sủng trợ chiến trên con đường phi thăng.",
+    "seoTitle": "Tải game Sư Muội Nằm Yên Nào: Song Tu Chiến Ký Android - Idle RPG",
+    "seoDescription": "Sư Muội Nằm Yên Nào: Song Tu Chiến Ký của SF Group là Idle RPG tu tiên trên Android, miễn phí, có tiếng Việt: rèn thần kiếm, phối tiên thuật, song tu tiên lữ, nuôi linh sủng.",
+    "seoKeywords": "Sư Muội Nằm Yên Nào, Song Tu Chiến Ký, tải game Sư Muội Nằm Yên Nào, SF Group, Idle RPG, game tu tiên, game Android"
   }
 ]
