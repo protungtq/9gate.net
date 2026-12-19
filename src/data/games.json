@@ -51044,5 +51044,52 @@
     "seoTitle": "Tải game Sư Muội Nằm Yên Nào: Song Tu Chiến Ký Android - Idle RPG",
     "seoDescription": "Sư Muội Nằm Yên Nào: Song Tu Chiến Ký của SF Group là Idle RPG tu tiên trên Android, miễn phí, có tiếng Việt: rèn thần kiếm, phối tiên thuật, song tu tiên lữ, nuôi linh sủng.",
     "seoKeywords": "Sư Muội Nằm Yên Nào, Song Tu Chiến Ký, tải game Sư Muội Nằm Yên Nào, SF Group, Idle RPG, game tu tiên, game Android"
+  },
+  {
+    "slug": "vampire-party",
+    "name": "Vampire Party",
+    "publisher": "poncle",
+    "genre": "Party hành động",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc-console",
+    "icon": "https://iili.io/oRjxrFe.webp",
+    "cover": "https://iili.io/oRjx8nS.webp",
+    "trailer": "",
+    "website": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+    "android": "",
+    "ios": "",
+    "pcDownload": "https://store.steampowered.com/app/5711280/Vampire_Party/",
+    "addedAt": "2026-12-19",
+    "description": "Vampire Party là game party đấu trường tối đa 4 người chơi của poncle, studio đứng sau Vampire Survivors, ra mắt ngày 18/12/2026 trên PC qua Steam. Lấy cảm hứng từ Poy Poy và Crash Bash, người chơi nhặt đá, tên lửa, vũ khí đặc biệt, thậm chí nhấc đối thủ lên để ném vào nhau. Game hỗ trợ chơi một mình, chơi chung máy, online qua mã phòng và Remote Play Together. Vampire Party miễn phí nhận về thư viện trong 48 giờ đầu, sau đó có giá 1,99 USD.",
+    "seoTitle": "Tải game Vampire Party PC - Party hành động",
+    "seoDescription": "Vampire Party của poncle ra mắt 18/12/2026 trên Steam, miễn phí 48 giờ đầu: game party 4 người lấy cảm hứng Poy Poy, ném đá và vũ khí vào đối thủ.",
+    "seoKeywords": "Vampire Party, tải game Vampire Party, poncle, Vampire Survivors, game party, game PC"
+  },
+  {
+    "slug": "palworld",
+    "name": "Palworld",
+    "publisher": "Pocketpair",
+    "genre": "Sinh tồn",
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series X|S",
+      "Xbox One"
+    ],
+    "category": "pc-console",
+    "icon": "https://iili.io/oRjxLwQ.webp",
+    "cover": "https://iili.io/oRjx4cu.webp",
+    "trailer": "https://www.youtube.com/watch?v=AgfkK5vccRA",
+    "website": "https://www.pocketpair.jp/palworld",
+    "android": "",
+    "ios": "",
+    "pcDownload": "https://store.steampowered.com/app/1623730/Palworld/",
+    "addedAt": "2026-12-19",
+    "description": "Palworld là game sinh tồn, chế tạo và thu thập sinh vật thế giới mở của Pocketpair trên PC, PS5, Xbox Series X|S và Xbox One. Người chơi chiến đấu, làm nông, xây dựng căn cứ và làm việc cùng các sinh vật bí ẩn gọi là Pal. Bản cập nhật lớn v1.1 Side by Side ra mắt 15/12/2026 cho phép chiêu mộ mọi boss tháp làm đồng hành, bổ sung độ khó Extreme cho Panthalus và World Tree Boss, 22 skin Pal mới, nội thất mới, hàng rào chéo cùng tính năng Production Queue và Batch Change Base Pals giúp quản lý căn cứ thuận tiện hơn.",
+    "seoTitle": "Tải game Palworld PC, PS5, Xbox Series X|S, Xbox One - Sinh tồn",
+    "seoDescription": "Palworld của Pocketpair cập nhật v1.1 Side by Side ngày 15/12/2026: chiêu mộ boss tháp, độ khó Extreme, 22 skin Pal mới trên PC, PS5 và Xbox.",
+    "seoKeywords": "Palworld, tải game Palworld, Pocketpair, Palworld Side by Side, cập nhật Palworld, game sinh tồn, game PC, game PS5, game Xbox"
   }
 ]
