@@ -51114,5 +51114,79 @@
     "slug": "wei-qing",
     "trailer": "https://www.youtube.com/watch?v=WV_vteU0S9E",
     "website": "http://www.gratesca.com/"
+  },
+  {
+    "addedAt": "2026-12-19",
+    "android": "https://play.google.com/store/apps/details?id=com.bantamforge.runenight",
+    "category": "mobile",
+    "cover": "https://i.postimg.cc/28ZBXTk4/rune-night-cover.webp",
+    "description": "Rune Night là game sinh tồn roguelite màn hình dọc của Bantam Forge trên Android và iOS. Vũ khí tự động tấn công trong lúc người chơi di chuyển né bầy quái, nhặt kinh nghiệm và vàng; quái thường bị hạ có thể được thanh tẩy thành đồng minh với tỉ lệ tăng dần, tạo thành đội quân mang ánh sáng riêng trong đêm tối. Mỗi lượt chơi kéo dài bảy ngày, kết thúc bằng trận boss, kèm Challenge Mode vô hạn và chế độ Duo. Game miễn phí kèm mua hàng trong ứng dụng, hiện chưa hỗ trợ tiếng Việt.",
+    "genre": "Sinh tồn, roguelite",
+    "icon": "https://i.postimg.cc/zGYRmWvs/rune-night-icon.webp",
+    "ios": "https://apps.apple.com/vn/app/rune-night/id6829454173",
+    "name": "Rune Night",
+    "pcDownload": "",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "publisher": "Bantam Forge",
+    "rating": 8.9,
+    "seoDescription": "Rune Night của Bantam Forge là game sinh tồn roguelite trên Android và iOS, thanh tẩy quái vật thành đồng minh; miễn phí, chưa có tiếng Việt.",
+    "seoKeywords": "Rune Night, tải game Rune Night, Bantam Forge, game Android, game iOS, game sinh tồn, roguelite",
+    "seoTitle": "Tải game Rune Night Android, iOS - Sinh tồn",
+    "slug": "rune-night",
+    "trailer": "",
+    "website": "https://rune-night.web.app/en"
+  },
+  {
+    "addedAt": "2026-12-19",
+    "android": "https://www.taptap.cn/app/737243",
+    "category": "mobile",
+    "cover": "https://i.postimg.cc/qvc6pR6m/fyora-souls-cover.webp",
+    "description": "Fyora's Souls (芙娅之魂) là game hành động nhập vai Soulslike thế giới mở phong cách anime của Guangzhou Obelisk, ra mắt tại Trung Quốc trên Android qua TapTap ngày 17/12/2026, iOS dự kiến 24/12/2026 và PC ra sau. Người chơi vào vai Soul Seeker theo dẫn dắt của nữ thần Fyora khám phá vùng đất suy tàn sau khi sáu vị thần nuốt chửng lẫn nhau, không bị giới hạn thể lực. Game có hơn 200 vũ khí, hơn 300 kỹ năng kết hợp, boss Soulslike khó, co-op roguelike 3 người, miễn phí kèm mua trong ứng dụng và chưa hỗ trợ tiếng Việt.",
+    "genre": "Hành động nhập vai, Soulslike, thế giới mở",
+    "icon": "https://i.postimg.cc/rp80skS0/fyora-souls-icon.webp",
+    "ios": "https://apps.apple.com/cn/app/id6785353852",
+    "name": "Fyora's Souls",
+    "pcDownload": "",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
+    "publisher": "Guangzhou Obelisk Network Technology",
+    "rating": 8.1,
+    "seoDescription": "Fyora's Souls của Guangzhou Obelisk là Soulslike thế giới mở anime ra mắt Android Trung Quốc 17/12/2026, iOS dự kiến 24/12/2026, miễn phí kèm mua trong ứng dụng, chưa có tiếng Việt.",
+    "seoKeywords": "Fyora's Souls, tải game Fyora's Souls, Guangzhou Obelisk, game Android, game Soulslike, game thế giới mở",
+    "seoTitle": "Tải game Fyora's Souls Android, iOS, PC - Hành động nhập vai",
+    "slug": "fyora-souls",
+    "trailer": "",
+    "website": "https://www.taptap.cn/app/737243"
+  },
+  {
+    "addedAt": "2026-12-19",
+    "android": "https://play.google.com/store/apps/details?id=jp.enish.yurucampcampingcook",
+    "category": "mobile",
+    "cover": "https://i.postimg.cc/CxCnw1fV/laid-back-camp-cook-off-cover.webp",
+    "description": "Laid-Back Camp: Cook-off! là game hành động cắm trại co-op 1-4 người của enish Inc., lấy bối cảnh anime Laid-Back Camp△. Người chơi điều khiển Nadeshiko, Rin và hội bạn nấu ăn, dựng lều, chuẩn bị lửa trại trong giới hạn thời gian, với chế độ cốt truyện gồm tập truyện gốc và cảnh đáng nhớ từ anime. Bản PC đã phát hành trên Steam ngày 19/3/2026, bản iOS và Android mở đăng ký trước, dự kiến ra mắt 24/12/2026, chơi miễn phí phần mở đầu, hỗ trợ tiếng Thái, Anh, Nhật nhưng chưa có tiếng Việt.",
+    "genre": "Hành động, casual, co-op",
+    "icon": "https://i.postimg.cc/CKFB5gj4/laid-back-camp-cook-off-icon.webp",
+    "ios": "https://apps.apple.com/vn/app/laid-back-camp-cook-off/id6797799811",
+    "name": "Laid-Back Camp: Cook-off!",
+    "pcDownload": "https://store.steampowered.com/app/3882430/",
+    "platforms": [
+      "iOS",
+      "Android",
+      "PC"
+    ],
+    "publisher": "enish Inc.",
+    "rating": 8.2,
+    "seoDescription": "Laid-Back Camp: Cook-off! của enish mở đăng ký trước iOS, Android, dự kiến 24/12/2026: co-op cắm trại 1-4 người, miễn phí mở đầu, có tiếng Thái, Anh, chưa có tiếng Việt.",
+    "seoKeywords": "Laid-Back Camp: Cook-off!, tải game Laid-Back Camp: Cook-off!, enish, game mobile, game hành động, game co-op, Yuru Camp",
+    "seoTitle": "Tải game Laid-Back Camp: Cook-off! iOS, Android, PC - Hành động",
+    "slug": "laid-back-camp-cook-off",
+    "trailer": "",
+    "website": "https://yurucamp-campingcook.enish.com/"
   }
 ]
