@@ -46,6 +46,8 @@ Bản cập nhật bổ sung 7 Blessing Stone mới, đồng thời cải tiến
 
 Từ 17/12/2026 tới 13/1/2027, game tổ chức chuỗi sự kiện và minigame cuối năm với hoạt động mới mỗi tuần. Riêng tới ngày 1/1/2027, người chơi nhận mỗi ngày 1 lượt Custom Draw và 1 lượt Weapon Custom Draw miễn phí, nên đăng nhập đều để không bỏ lỡ lượt quay.
 
+
+Anh em muốn thử đội hình mới có thể xem [hướng dẫn chơi Solo Leveling: ARISE với Choi Jong-In](https://gamethuviet.com/p/huong-dan-choi-solo-leveling-arise-choi-jong-in/), còn góc nhìn cá nhân nằm ở bài [mình muốn thử Choi Jong-In trong Solo Leveling: ARISE](https://game8.info/solo-leveling-arise-choi-jong-in-minh-muon-thu/).
 ## Hỏi nhanh về bản cập nhật Solo Leveling: ARISE 17/12
 
 ### Choi Jong-In mới thuộc hệ và lớp nào?
