@@ -51213,5 +51213,28 @@
     "seoTitle": "Tải game Jujutsu Kaisen Rumble: Survivaton PC, PS5, Xbox Series, Switch 2 - Roguelike hành động",
     "seoDescription": "Jujutsu Kaisen Rumble: Survivaton của poncle và Shueisha Games ra mắt 2027 trên PC, PS5, Xbox Series, Switch 2: survivors royale 8 người, Panda và Aoi Todo góp mặt.",
     "seoKeywords": "Jujutsu Kaisen Rumble: Survivaton, tải game Jujutsu Kaisen Rumble: Survivaton, Shueisha Games, poncle, Jujutsu Kaisen, game roguelike, game PC, game PS5"
+  },
+  {
+    "addedAt": "2026-12-19",
+    "android": "",
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/Sx2j5Wwf/hunger-cover.webp",
+    "description": "HUNGER là game PvPvE extraction RPG kinh dị góc nhìn thứ nhất của GOOD FUN CORP trên PC Windows qua Steam, mở Early Access từ 3/12/2026 với giá 39,95 USD. Người chơi đơn độc hoặc theo đội 2-3 người khám phá châu Âu thời Napoleon bị dịch bệnh tàn phá, làm nhiệm vụ, thu thập chiến lợi phẩm và rút lui trước quái vật cùng các đội đối thủ. Game có 3 bản đồ, hơn 40 vũ khí, nhân vật lên cấp 1-100 không wipe tiến trình, nghề chế tạo, chợ người chơi và khu xã hội Chateau. Game chỉ hỗ trợ tiếng Anh, chưa có tiếng Việt.",
+    "genre": "Extraction RPG",
+    "icon": "https://i.postimg.cc/HkqjCrmT/hunger-icon.webp",
+    "ios": "",
+    "name": "HUNGER",
+    "pcDownload": "https://store.steampowered.com/app/1752080/",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "GOOD FUN CORP",
+    "rating": 9.2,
+    "seoDescription": "HUNGER của GOOD FUN CORP là game PvPvE extraction RPG kinh dị trên PC Steam, Early Access từ 3/12/2026, giá 39,95 USD, lên cấp 1-100 không wipe, chưa có tiếng Việt.",
+    "seoKeywords": "HUNGER, tải game HUNGER, GOOD FUN CORP, Early Access, game PvPvE, game kinh dị, game PC",
+    "seoTitle": "Tải game HUNGER PC - Extraction RPG",
+    "slug": "hunger",
+    "trailer": "https://www.youtube.com/watch?v=1C73GA-C_2g",
+    "website": "https://playhunger.com/"
   }
 ]
