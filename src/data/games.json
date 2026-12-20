@@ -51258,5 +51258,28 @@
     "slug": "until-dawn-2",
     "trailer": "",
     "website": "https://www.playstation.com/en-ca/games/until-dawn-2"
+  },
+  {
+    "name": "KOF: Legacy",
+    "publisher": "Ice Bird Interactive",
+    "cover": "https://i.postimg.cc/L4wJCrwc/kof-legacy-cover.webp",
+    "icon": "https://i.postimg.cc/c12v9VP0/kof-legacy-icon.webp",
+    "trailer": "",
+    "website": "https://play.google.com/store/apps/details?id=com.kof98hd.gp",
+    "android": "https://play.google.com/store/apps/details?id=com.kof98hd.gp",
+    "ios": "",
+    "rating": 8.7,
+    "addedAt": "2026-12-20",
+    "slug": "kof-legacy",
+    "genre": "Đối kháng RPG",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "description": "KOF: Legacy là game đối kháng RPG đội hình của Ice Bird Interactive, được SNK cấp phép, hiện có trên Android qua Google Play và tải miễn phí. Game tái hiện KOF '98 với hình ảnh, âm thanh hoài cổ, dàn võ sĩ kinh điển như Kyo Kusanagi, Iori Yagami, Mai Shiranui và Haohmaru. Người chơi chiêu mộ võ sĩ SSR, xếp đội theo khắc chế, vị trí và liên kết, tung chiêu thức biểu tượng đậm chất arcade. Bản iOS và tiếng Việt chưa được xác nhận chính thức.",
+    "seoTitle": "Tải game KOF: Legacy Android - Đối kháng RPG",
+    "seoDescription": "KOF: Legacy của Ice Bird Interactive, được SNK cấp phép, là game đối kháng RPG đội hình tái hiện KOF '98 trên Android, tải miễn phí, chiêu mộ võ sĩ SSR.",
+    "seoKeywords": "KOF: Legacy, tải game KOF: Legacy, Ice Bird Interactive, SNK, game đối kháng, game Android",
+    "pcDownload": ""
   }
 ]
