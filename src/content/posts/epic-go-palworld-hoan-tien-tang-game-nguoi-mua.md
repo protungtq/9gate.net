@@ -2,7 +2,7 @@
 title: "Epic gỡ Palworld, hoàn tiền và tặng game cho người mua"
 description: "Epic Games Store gỡ Palworld của Pocketpair sau 3 ngày mở bán, hoàn tiền và tặng game miễn phí cho người đã mua vì không giao được trang phục Depresso trong Fortnite."
 date: 2026-12-21T07:51:21+07:00
-image: "https://i.postimg.cc/L6pJyZsn/palworld-cover.webp"
+image: "https://i.ibb.co/CKPs1fbJ/palworld-cover.webp"
 game: palworld
 type: "Cập nhật"
 tags: ["Palworld", "tải game Palworld", "Pocketpair", "Epic Games Store", "Fortnite", "game sinh tồn", "game PC", "game PS5", "game Xbox"]
@@ -23,7 +23,7 @@ Epic Games Store đã gỡ Palworld, game sinh tồn thế giới mở của Poc
 - **Trang chính thức:** https://www.pocketpair.jp/palworld
 - **Steam:** https://store.steampowered.com/app/1623730/Palworld/
 
-![Palworld của Pocketpair](https://i.postimg.cc/8PmjxPFT/palworld-icon.webp)
+![Palworld của Pocketpair](https://i.ibb.co/mLMR4kJ/palworld-icon.webp)
 
 ## Epic gỡ Palworld vì quà Fortnite không giao được
 
@@ -31,7 +31,7 @@ Palworld ra mắt trên Epic Games Store ngày 15/12/2026, trùng thời điểm
 
 Đến hạn giao quà, Epic thừa nhận đã xảy ra lỗi ở phía mình và không thể giao trang phục Depresso như cam kết. Epic chưa công bố chi tiết lỗi, đồng thời chưa xác nhận trang phục và động tác này có trở lại Fortnite trong tương lai hay không.
 
-![Các Pal trong Palworld](https://i.postimg.cc/MKmvgKc6/palworld-img1.webp)
+![Các Pal trong Palworld](https://i.ibb.co/5x6dSxSL/palworld-img1.webp)
 
 ## Người đã mua Palworld trên Epic được hoàn tiền, vẫn giữ game
 
@@ -39,7 +39,7 @@ Epic cho biết người chơi đã mua Palworld trong thời gian game còn đ�
 
 Epic khẳng định Palworld sẽ sớm trở lại Epic Games Store nhưng chưa đưa ra ngày cụ thể. Người chơi muốn mua mới trên Epic vì vậy cần chờ thông báo tiếp theo, thay vì kỳ vọng một mốc mở bán lại chưa được xác nhận.
 
-![Chiến đấu cùng Pal trong Palworld](https://i.postimg.cc/dtjLgt7Q/palworld-img2.webp)
+![Chiến đấu cùng Pal trong Palworld](https://i.ibb.co/67M41mDT/palworld-img2.webp)
 
 ## Bản Steam, PS5 và Xbox không bị ảnh hưởng
 

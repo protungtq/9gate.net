@@ -2,7 +2,7 @@
 title: "RAGNAROK PROJECT là game tactical RPG chơi đơn"
 description: "RAGNAROK PROJECT của WAYCORDER, do GRAVITY và DAEWON MEDIA phát hành, là tactical RPG chơi đơn trên PC, PS5, Xbox Series X|S và Nintendo Switch 2, dự kiến ra mắt nửa đầu 2027."
 date: 2026-12-21T07:51:21+07:00
-image: "https://i.postimg.cc/sDrMnZ2r/ragnarok-project-cover.webp"
+image: "https://i.ibb.co/dJX2r0bY/ragnarok-project-cover.webp"
 game: ragnarok-project
 type: "Cập nhật"
 tags: ["RAGNAROK PROJECT", "tải game RAGNAROK PROJECT", "GRAVITY", "DAEWON MEDIA", "WAYCORDER", "Developer Q&A", "game tactical RPG", "game PC", "game PS5", "game Nintendo Switch 2", "game Xbox Series X|S"]
@@ -10,7 +10,7 @@ tags: ["RAGNAROK PROJECT", "tải game RAGNAROK PROJECT", "GRAVITY", "DAEWON MED
 
 RAGNAROK PROJECT (tên gọi khác Ragnarok Console Project) là game tactical RPG chơi đơn do WAYCORDER phát triển, GRAVITY và DAEWON MEDIA phát hành trên PC qua Steam, PlayStation 5, Xbox Series X|S và Nintendo Switch 2. Game dự kiến ra mắt trong nửa đầu năm 2027, hiện đã mở wishlist trên Steam và chưa công bố ngày phát hành cụ thể hay giá bán. Trong buổi Developer Q&A mới, đội ngũ phát triển xác nhận game tập trung hoàn toàn vào trải nghiệm một người chơi, không hỗ trợ co-op local hay online ở thời điểm hiện tại.
 
-![RAGNAROK PROJECT](https://i.postimg.cc/sDrMnZ2r/ragnarok-project-cover.webp)
+![RAGNAROK PROJECT](https://i.ibb.co/dJX2r0bY/ragnarok-project-cover.webp)
 
 ## Thông tin nhanh
 
@@ -30,7 +30,7 @@ RAGNAROK PROJECT (tên gọi khác Ragnarok Console Project) là game tactical R
 
 Câu chuyện theo chân một hiệp sĩ đã nghỉ hưu cùng các đồng hành trong thế giới Ragnarok được tái tưởng tượng hoàn toàn, trên bờ vực sụp đổ. Người chơi khám phá các vùng đất mới, gặp gỡ nhân vật mới và tìm ra sự thật ẩn giấu, với nhiều địa danh quen thuộc từ bản gốc xuất hiện dọc hành trình. Lựa chọn trong cốt truyện tạo ra thay đổi nhỏ khi chơi lại, còn boss MVP vẫn đang được cân nhắc, chưa chốt đưa vào game.
 
-![Chiến đấu theo lượt trong RAGNAROK PROJECT](https://i.postimg.cc/zXrydRfJ/ragnarok-project-img1.webp)
+![Chiến đấu theo lượt trong RAGNAROK PROJECT](https://i.ibb.co/6cz90Qs5/ragnarok-project-img1.webp)
 
 ## Chiến đấu theo lượt, thẻ bài đổi dạng kỹ năng
 
@@ -40,7 +40,7 @@ Mỗi nhân vật có bộ kỹ năng cơ bản cố định, nhưng lối chơi
 
 Việc chuyển nghề diễn ra qua sự kiện theo cốt truyện, và đội ngũ đang tìm cách cho phép chuyển nghề ngoài mạch truyện chính. Game tiến triển theo cốt truyện tuyến tính, không phải thế giới mở, nhưng có màn phụ và màn chơi lại để thu thập vật phẩm, nguyên liệu.
 
-![Tổ đội trong RAGNAROK PROJECT](https://i.postimg.cc/pXHm0ndR/ragnarok-project-img2.webp)
+![Tổ đội trong RAGNAROK PROJECT](https://i.ibb.co/5hfzd0Kf/ragnarok-project-img2.webp)
 
 ## Bán đứt, không cửa hàng nạp tiền
 
