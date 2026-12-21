@@ -51281,5 +51281,56 @@
     "seoDescription": "KOF: Legacy của Ice Bird Interactive, được SNK cấp phép, là game đối kháng RPG đội hình tái hiện KOF '98 trên Android, tải miễn phí, chiêu mộ võ sĩ SSR.",
     "seoKeywords": "KOF: Legacy, tải game KOF: Legacy, Ice Bird Interactive, SNK, game đối kháng, game Android",
     "pcDownload": ""
+  },
+  {
+    "slug": "ragnarok-project",
+    "name": "RAGNAROK PROJECT",
+    "publisher": "GRAVITY, DAEWON MEDIA",
+    "genre": "Tactical RPG",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/ZKSWfyqb/ragnarok-project-icon.webp",
+    "cover": "https://i.postimg.cc/sDrMnZ2r/ragnarok-project-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=jwrB_yTkqlE",
+    "website": "",
+    "android": "",
+    "ios": "",
+    "pcDownload": "",
+    "rating": 7.5,
+    "addedAt": "2026-12-21",
+    "description": "RAGNAROK PROJECT là game tactical RPG chơi đơn của WAYCORDER, do GRAVITY và DAEWON MEDIA phát hành trên PC, PlayStation 5, Xbox Series X|S và Nintendo Switch 2, dự kiến ra mắt nửa đầu năm 2027. Người chơi điều khiển tổ đội của một hiệp sĩ đã nghỉ hưu trong thế giới Ragnarok tái tưởng tượng, chiến đấu theo lượt bằng Action Point, gắn thẻ bài để nhận kỹ năng bị động và đổi dạng kỹ năng. Game mua đứt, không cửa hàng nạp tiền, chưa hỗ trợ tiếng Việt.",
+    "seoTitle": "Tải game RAGNAROK PROJECT PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2 - Tactical RPG",
+    "seoDescription": "RAGNAROK PROJECT của WAYCORDER, GRAVITY và DAEWON MEDIA là tactical RPG chơi đơn trên PC, PS5, Xbox Series X|S, Switch 2, ra mắt nửa đầu 2027, mua đứt không nạp tiền.",
+    "seoKeywords": "RAGNAROK PROJECT, tải game RAGNAROK PROJECT, GRAVITY, DAEWON MEDIA, WAYCORDER, game tactical RPG, game PC, game PS5, game Switch 2"
+  },
+  {
+    "name": "Crazy Park",
+    "publisher": "RUSHEIGHT",
+    "cover": "https://i.postimg.cc/rFkDhtpy/crazy-park-cover.webp",
+    "icon": "https://i.postimg.cc/SNhnZzKR/crazy-park-icon.webp",
+    "trailer": "",
+    "website": "https://crazypark.rusheight.com/",
+    "android": "",
+    "ios": "",
+    "rating": 8.5,
+    "addedAt": "2026-12-21",
+    "slug": "crazy-park",
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "pcDownload": "",
+    "genre": "Casual hành động đặt bóng nước",
+    "description": "Crazy Park (크레이지 파크) là game casual hành động đặt bóng nước do RUSHEIGHT phát triển và tự phát hành, sử dụng IP Boomhill Village của Nexon qua chương trình NEXON REPLAY Lab Track. Game đưa trận bóng nước của Crazy Arcade trở lại với Dao, Bazzi, bổ sung quảng trường giao lưu, chế độ tàu 24 người và trang phục tùy biến, hướng tới chơi chéo PC Steam, Android và iOS. Closed Beta dự kiến diễn ra nửa đầu năm 2027, ngày phát hành chính thức chưa công bố.",
+    "seoTitle": "Tải game Crazy Park PC, Android, iOS - Casual hành động",
+    "seoDescription": "Crazy Park của RUSHEIGHT hồi sinh Crazy Arcade trên PC Steam, Android, iOS với quảng trường, tàu 24 người, CBT dự kiến nửa đầu 2027.",
+    "seoKeywords": "Crazy Park, tải game Crazy Park, RUSHEIGHT, Nexon, Crazy Arcade, 크레이지 파크, game đặt bóng nước, game PC, game Android, game iOS"
   }
 ]
