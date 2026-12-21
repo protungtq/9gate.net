@@ -51332,5 +51332,51 @@
     "seoTitle": "Tải game Crazy Park PC, Android, iOS - Casual hành động",
     "seoDescription": "Crazy Park của RUSHEIGHT hồi sinh Crazy Arcade trên PC Steam, Android, iOS với quảng trường, tàu 24 người, CBT dự kiến nửa đầu 2027.",
     "seoKeywords": "Crazy Park, tải game Crazy Park, RUSHEIGHT, Nexon, Crazy Arcade, 크레이지 파크, game đặt bóng nước, game PC, game Android, game iOS"
+  },
+  {
+    "slug": "konosuba-machisuba",
+    "name": "KonoSuba: Prosperity to This Beloved Town!",
+    "publisher": "KADOKAWA",
+    "website": "https://konosuba-machisuba.com/",
+    "rating": 8.9,
+    "addedAt": "2026-12-21",
+    "genre": "RPG xây dựng thị trấn",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/LhN5FHz8/konosuba-machisuba-icon.webp",
+    "cover": "https://i.ibb.co/HpkPxksm/konosuba-machisuba-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=gJJAgj2K2r8",
+    "description": "KonoSuba: Prosperity to This Beloved Town! (Machisuba) là RPG xây dựng thị trấn do KADOKAWA phát hành tại Nhật Bản ngày 18/2/2027 trên iOS, Android và PC qua DMM GAMES. Kazuma, Aqua, Megumin và Darkness khôi phục thị trấn Axel đổ nát, thu thập Eris cùng vật liệu ngay cả khi ngoại tuyến và nâng cấp hạng thị trấn trong cốt truyện mới do Natsume Akatsuki giám sát.",
+    "android": "",
+    "ios": "",
+    "pcDownload": "",
+    "seoTitle": "Tải game KonoSuba Machisuba Android, iOS, PC - RPG xây dựng thị trấn",
+    "seoDescription": "KonoSuba Machisuba của KADOKAWA là RPG xây dựng thị trấn Axel, mở đăng ký trước tại Nhật và ra mắt 18/2/2027 trên iOS, Android, PC.",
+    "seoKeywords": "KonoSuba Machisuba, tải game KonoSuba Machisuba, KADOKAWA, RPG xây dựng thị trấn, đăng ký trước"
+  },
+  {
+    "slug": "chainsaw-man-devil-crush",
+    "name": "Chainsaw Man Devil Crush",
+    "publisher": "GOODROID, Inc.",
+    "website": "https://devilcrush.com/",
+    "rating": 8.9,
+    "addedAt": "2026-12-21",
+    "genre": "Match-3 puzzle",
+    "platforms": [
+      "iOS",
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.ibb.co/HDkJ7q6X/chainsaw-man-devil-crush-icon.webp",
+    "cover": "https://i.ibb.co/RkLyRBR0/chainsaw-man-devil-crush-cover.webp",
+    "trailer": "",
+    "description": "Chainsaw Man Devil Crush là game match-3 puzzle đầu tiên của anime Chainsaw Man trên di động, do GOODROID (CyberAgent) phát triển và vận hành trên iOS và Android. Người chơi lập đội cùng Denji, Makima, Power và Aki Hayakawa, xếp ba mảnh cùng màu tạo combo để hạ gục các con quỷ, với dàn diễn viên lồng tiếng gốc của anime. Game miễn phí kèm mua vật phẩm trong game và đã mở đăng ký trước toàn cầu từ 18/12/2026.",
+    "seoTitle": "Tải game Chainsaw Man Devil Crush iOS, Android - Match-3 puzzle",
+    "seoDescription": "Chainsaw Man Devil Crush của GOODROID là game match-3 puzzle săn quỷ trên iOS và Android, đã mở đăng ký trước toàn cầu từ 18/12/2026.",
+    "seoKeywords": "Chainsaw Man Devil Crush, tải game Chainsaw Man Devil Crush, GOODROID, CyberAgent, game match-3, game anime"
   }
 ]
