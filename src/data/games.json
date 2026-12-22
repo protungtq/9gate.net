@@ -51587,5 +51587,29 @@
     "seoKeywords": "RF ONLINE NEXT, tải game RF ONLINE NEXT, Netmarble, RF Online, game MMORPG, game PC, game Android, game iOS",
     "rating": 9.0,
     "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "guns-of-eschaton",
+    "name": "Guns of Eschaton",
+    "publisher": "4Divinity",
+    "genre": "FPS Soulslike",
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series X|S"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.ibb.co/LD8d6Qjf/ac824a509af2.webp",
+    "cover": "https://i.ibb.co/ynRjcwyQ/15eaa199aae3.webp",
+    "trailer": "https://www.youtube.com/watch?v=fEH-v8KoX_g",
+    "description": "Guns of Eschaton là game bắn súng góc nhìn thứ nhất pha Soulslike do Eschatology Entertainment phát triển và 4Divinity phát hành, ra mắt ngày 8/12/2026 trên PC, PS5 và Xbox Series X|S. Bối cảnh miền viễn Tây tận thế huyền bí với định hướng mỹ thuật của Viktor Antonov, nơi mỗi viên đạn đều phải tính toán, quái vật có điểm yếu riêng và người chơi có thể đi một mình, co-op 2 người hoặc bước vào PvP.",
+    "website": "https://www.4divinity.com/gunsofeschaton",
+    "android": "",
+    "ios": "",
+    "pcDownload": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+    "seoTitle": "Tải game Guns of Eschaton PC, PS5, Xbox Series X|S - FPS Soulslike",
+    "seoDescription": "Guns of Eschaton của Eschatology Entertainment và 4Divinity ra mắt 8/12/2026 trên PC, PS5, Xbox Series X|S: FPS Soulslike miền viễn Tây tận thế, co-op 2 người.",
+    "seoKeywords": "Guns of Eschaton, tải game Guns of Eschaton, 4Divinity, Eschatology Entertainment, game FPS, game Soulslike, game PC, game PS5, game Xbox",
+    "addedAt": "2026-12-22"
   }
 ]
