@@ -36,6 +36,8 @@ Hãng chưa công bố tên chính thức của phần tiếp theo. Vì vậy, m
 
 Trong lúc chờ hậu bản, phần đầu vẫn tiếp tục mở rộng nền tảng: bản Amazon Luna ra mắt 14/12/2026 và bản Nintendo Switch 2 chốt ngày 18/3/2027. Người chơi PC có thể mua trên Steam, giá gốc 69,99 USD cho bản Standard.
 
+Anh em muốn đọc thêm góc nhìn cá nhân về phần tiếp theo có thể xem [bài cảm nhận 007 First Light trên Game8](https://game8.info/007-first-light-phan-tiep-theo-minh-mong-gi/), còn hướng dẫn tải và cách chơi phần đầu được chia sẻ trong [bài cộng đồng 007 First Light trên Game Thủ Việt](https://gamethuviet.com/p/cong-dong-007-first-light-phan-tiep-theo/).
+
 ## Hỏi nhanh
 
 **007 First Light có phần tiếp theo không?**
