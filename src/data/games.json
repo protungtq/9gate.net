@@ -51515,5 +51515,77 @@
     "seoTitle": "Tải game Nam Đế: Khởi Binh Mobile - Chiến thuật SLG",
     "seoDescription": "Nam Đế: Khởi Binh của Công ty TNHH Phần mềm Nam Đế là game SLG thời gian thực dã sử Việt trên mobile, mở đăng ký Open Beta ngày 24/12/2026.",
     "seoKeywords": "Nam Đế: Khởi Binh, tải game Nam Đế: Khởi Binh, Công ty TNHH Phần mềm Nam Đế, game SLG, game dã sử Việt, game chiến thuật"
+  },
+  {
+    "addedAt": "2026-12-22",
+    "android": "",
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/HkDzpJgR/pragmata-cover.webp",
+    "description": "PRAGMATA là game hành động phiêu lưu khoa học viễn tưởng của Capcom, phát hành ngày 17/4/2026 trên PC, PlayStation 5, Xbox Series X|S và Nintendo Switch 2 (bản Switch 2 tại Nhật và một số khu vực châu Á ra ngày 24/4/2026). Người chơi điều khiển phi hành gia Hugh Williams phối hợp cùng cô bé android Diana trong trạm nghiên cứu trên Mặt Trăng: Diana hack kẻ địch và hệ thống, Hugh trực tiếp bắn súng và di chuyển để tìm đường trở về Trái Đất. Capcom cho biết game đã bán hơn 3 triệu bản toàn cầu tính đến tháng 12/2026, và tiếp tục nhận các gói trang phục miễn phí như Mega Man Pack và CUPNOODLES Pack hợp tác Nissin.",
+    "genre": "Hành động phiêu lưu khoa học viễn tưởng",
+    "icon": "https://i.postimg.cc/bwcgzGh7/pragmata-icon.webp",
+    "ios": "",
+    "name": "PRAGMATA",
+    "pcDownload": "https://store.steampowered.com/app/3357650/PRAGMATA/",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "Nintendo Switch 2"
+    ],
+    "publisher": "Capcom",
+    "rating": 8.4,
+    "seoDescription": "PRAGMATA là game hành động phiêu lưu khoa học viễn tưởng của Capcom trên PC, PS5, Xbox Series X|S và Nintendo Switch 2, theo chân Hugh và Diana thoát khỏi trạm Mặt Trăng.",
+    "seoKeywords": "PRAGMATA, tải game PRAGMATA, Capcom, Hugh, Diana, game hành động phiêu lưu, game PC, game PS5, game Xbox Series X|S, game Nintendo Switch 2",
+    "seoTitle": "Tải game PRAGMATA PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2 - Hành động phiêu lưu",
+    "slug": "pragmata",
+    "trailer": "",
+    "website": "https://capcom-games.com/pragmata"
+  },
+  {
+    "slug": "marvel-future-fight",
+    "name": "MARVEL Future Fight",
+    "publisher": "Netmarble",
+    "website": "http://marvelfuturefight.netmarble.com",
+    "rating": 7.3,
+    "addedAt": "2026-12-22",
+    "genre": "RPG hành động",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/y8mPWV1f/marvel-future-fight-icon.webp",
+    "cover": "https://i.postimg.cc/K8PN4ZG0/marvel-future-fight-cover.webp",
+    "trailer": "",
+    "description": "MARVEL Future Fight là game RPG hành động di động của Netmarble, nơi người chơi tập hợp đội hình siêu anh hùng và phản diện Marvel để chiến đấu qua các nhiệm vụ cốt truyện và chế độ đối kháng. Game có hơn 170 triệu người chơi toàn cầu trên Android và iOS, liên tục cập nhật nhân vật, uniform và sự kiện theo các phim Marvel Studios, mới nhất là đợt hợp tác Avengers: Doomsday ra mắt Part 1 ngày 22/12/2026.",
+    "seoTitle": "Tải game MARVEL Future Fight Android, iOS - RPG hành động",
+    "seoDescription": "MARVEL Future Fight của Netmarble là game RPG hành động di động trên Android và iOS với hơn 170 triệu người chơi, cập nhật Avengers: Doomsday Part 1 ngày 22/12/2026.",
+    "seoKeywords": "MARVEL Future Fight, tải game MARVEL Future Fight, Netmarble, Avengers Doomsday, game RPG hành động, game Marvel"
+  },
+  {
+    "slug": "rf-online-next",
+    "name": "RF ONLINE NEXT",
+    "publisher": "Netmarble",
+    "genre": "MMORPG khoa học viễn tưởng",
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/TPQJqCWB/rf-online-next-icon.webp",
+    "cover": "https://i.postimg.cc/s2K49wZH/rf-online-next-cover.webp",
+    "trailer": "",
+    "description": "RF ONLINE NEXT là MMORPG khoa học viễn tưởng của Netmarble, phần tiếp nối chính thức của RF Online, phát hành bản global trên PC, Android và iOS từ tháng 6/2026 tại Bắc Mỹ, châu Âu, Đông Nam Á và nhiều khu vực khác. Người chơi bước vào vũ trụ Novus nơi máy móc thay thế máu thịt, tham gia chiến tranh quy mô lớn với hệ thống Biosuit chuyển lớp linh hoạt, khí tài MAU, Launcher và triệu hồi Animus. Game liên tục bổ sung sự kiện, hầm ngục, boss thế giới và nội dung bang hội; cập nhật Holiday Festival mở ngày 22/12/2026 hướng tới mốc 200 ngày bản global vào 2/1/2027.",
+    "website": "https://rfonlinenextgb.netmarble.com",
+    "android": "https://play.google.com/store/apps/details?id=com.netmarble.rfnext",
+    "ios": "https://apps.apple.com/us/app/rf-online-next/id6740848451",
+    "pcDownload": "https://rfonlinenextgb.netmarble.com",
+    "seoTitle": "Tải game RF ONLINE NEXT PC, Android, iOS - MMORPG",
+    "seoDescription": "RF ONLINE NEXT của Netmarble là MMORPG khoa học viễn tưởng trên PC, Android, iOS, hậu duệ RF Online với Biosuit, MAU, Animus và chiến tranh quy mô lớn.",
+    "seoKeywords": "RF ONLINE NEXT, tải game RF ONLINE NEXT, Netmarble, RF Online, game MMORPG, game PC, game Android, game iOS",
+    "rating": 9.0,
+    "addedAt": "2026-12-22"
   }
 ]
