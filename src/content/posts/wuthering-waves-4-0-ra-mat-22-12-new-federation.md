@@ -2,11 +2,14 @@
 title: "Wuthering Waves 4.0 ra mắt 22/12, mở vùng New Federation"
 description: "Wuthering Waves bản 4.0 Embers of the Everbright ra mắt 22/12/2026, mở chương thường niên đầu tiên tại New Federation với Sierra Buffalo, Anna, Lucielle và Strider Mechsuit miễn phí."
 date: 2026-12-12T10:38:12+07:00
+updated: 2026-12-22T09:53:10+07:00
 image: "https://files.catbox.moe/39393b.webp"
 game: wuthering-waves
 type: "Cập nhật"
 tags: [Wuthering Waves, "tải game Wuthering Waves", Kuro Games, "cập nhật Wuthering Waves 4.0", "Wuthering Waves: Embers of the Everbright", Nhập vai hành động, game mobile]
 ---
+
+Wuthering Waves 4.0 dự kiến mở server lúc **10:00 ngày 22/12/2026 theo giờ Việt Nam**, sau bảo trì từ 03:00. Người chơi đủ điều kiện nhận **300 Astrite và 2 Crystal Solvent** qua Mail. Bản cập nhật đưa Rover tới New Federation, mở Sierra Buffalo cùng Anna, Lucielle và Strider Mechsuit.
 
 **Wuthering Waves** bản 4.0 "Embers of the Everbright" ra mắt ngày 22/12/2026 (UTC+8) trên PC, PS5, Xbox Series X/S, iOS và Android. Đây là "Chapter of the Year" đầu tiên của game nhập vai hành động thế giới mở miễn phí do Kuro Games phát triển, mở ra hành trình kéo dài suốt năm 2027 tại vùng đất mới New Federation.
 
