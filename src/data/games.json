@@ -51470,5 +51470,50 @@
     "trailer": "",
     "website": "https://ioi.dk/007firstlightgame",
     "pcDownload": "https://store.steampowered.com/app/3768760/007_First_Light/"
+  },
+  {
+    "slug": "soulcalibur",
+    "name": "Soulcalibur",
+    "publisher": "Bandai Namco Entertainment",
+    "genre": "Đối kháng 3D dùng vũ khí",
+    "platforms": [
+      "PC",
+      "PlayStation 4",
+      "Xbox One"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/05tJHYLr/soulcalibur-icon.webp",
+    "cover": "https://i.postimg.cc/Pf68FWBH/soulcalibur-cover.webp",
+    "trailer": "",
+    "description": "Soulcalibur là series game đối kháng 3D dùng vũ khí của Bandai Namco, khởi đầu với Soul Edge ở máy thùng năm 1995 và bản PlayStation tại Nhật ngày 20/12/1996 (Soul Blade ở thị trường quốc tế). Series đổi tên thành Soulcalibur từ phần năm 1998, nổi tiếng với di chuyển 8-Way Run, Guard Impact, đẩy đối thủ rơi khỏi sàn và dàn nhân vật như Mitsurugi, Sophitia, Nightmare. Phần mới nhất Soulcalibur VI phát hành tháng 10/2018 trên PC, PlayStation 4 và Xbox One. Ngày 20/12/2026, Bandai Namco khởi động kỷ niệm 30 năm của series bằng logo và video tri ân, game mới chưa được công bố.",
+    "website": "https://www.bandainamcoent.com/games/soulcalibur-vi",
+    "android": "",
+    "ios": "",
+    "pcDownload": "https://store.steampowered.com/app/544750/SOULCALIBUR_VI",
+    "seoTitle": "Tải game Soulcalibur PC, PlayStation 4, Xbox One - Đối kháng",
+    "seoDescription": "Soulcalibur là series đối kháng 3D dùng vũ khí của Bandai Namco từ Soul Edge 1996, phần mới nhất Soulcalibur VI trên PC, PS4, Xbox One, kỷ niệm 30 năm năm 2026.",
+    "seoKeywords": "Soulcalibur, tải game Soulcalibur, Bandai Namco, Soulcalibur VI, Soul Edge, game đối kháng, game PC, game PS4, game Xbox One",
+    "rating": 8.7,
+    "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "nam-de-khoi-binh",
+    "name": "Nam Đế: Khởi Binh",
+    "publisher": "Công ty TNHH Phần mềm Nam Đế",
+    "website": "https://namde.vn/",
+    "rating": 8.6,
+    "addedAt": "2026-12-22",
+    "genre": "Chiến thuật SLG",
+    "platforms": [
+      "Mobile"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/PxXPSJyM/nam-de-khoi-binh-icon.webp",
+    "cover": "https://i.postimg.cc/MT6v9H5R/nam-de-khoi-binh-cover.webp",
+    "trailer": "",
+    "description": "Nam Đế: Khởi Binh là game chiến thuật SLG thời gian thực bối cảnh dã sử Việt do Công ty TNHH Phần mềm Nam Đế phát triển cho mobile. Người chơi vào vai thủ lĩnh dựng thành từ hai bàn tay trắng, quản lý tài nguyên và công trình, chiêu mộ tướng, nghiên cứu công nghệ rồi điều quân giao tranh ngay trên bản đồ thời gian thực. Game mở đăng ký Open Beta vào ngày 24/12/2026.",
+    "seoTitle": "Tải game Nam Đế: Khởi Binh Mobile - Chiến thuật SLG",
+    "seoDescription": "Nam Đế: Khởi Binh của Công ty TNHH Phần mềm Nam Đế là game SLG thời gian thực dã sử Việt trên mobile, mở đăng ký Open Beta ngày 24/12/2026.",
+    "seoKeywords": "Nam Đế: Khởi Binh, tải game Nam Đế: Khởi Binh, Công ty TNHH Phần mềm Nam Đế, game SLG, game dã sử Việt, game chiến thuật"
   }
 ]
