@@ -51611,5 +51611,47 @@
     "seoDescription": "Guns of Eschaton của Eschatology Entertainment và 4Divinity ra mắt 8/12/2026 trên PC, PS5, Xbox Series X|S: FPS Soulslike miền viễn Tây tận thế, co-op 2 người.",
     "seoKeywords": "Guns of Eschaton, tải game Guns of Eschaton, 4Divinity, Eschatology Entertainment, game FPS, game Soulslike, game PC, game PS5, game Xbox",
     "addedAt": "2026-12-22"
+  },
+  {
+    "slug": "alundra",
+    "name": "Alundra",
+    "publisher": "Kaeru Interactive",
+    "genre": "Nhập vai hành động",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/tgFSSjFQ/alundra-icon.webp",
+    "cover": "https://i.postimg.cc/43pLLgVj/alundra-cover.webp",
+    "trailer": "",
+    "description": "Alundra là game nhập vai hành động kinh điển trên PlayStation năm 1997, kể về chàng trai có khả năng bước vào giấc mơ của người khác để giải mã bí ẩn và chiến đấu với quái vật. Bản Steam dự kiến ra mắt 30/12/2026 đang gây tranh cãi về bản quyền.",
+    "website": "https://store.steampowered.com/app/5678890/Alundra/",
+    "pcDownload": "https://store.steampowered.com/app/5678890/Alundra/",
+    "seoTitle": "Tải game Alundra PC - Nhập vai hành động",
+    "seoDescription": "Alundra là game nhập vai hành động kinh điển trên PlayStation năm 1997, kể về chàng trai có khả năng bước vào giấc mơ của người khác để giải mã bí ẩn và chiến đấu với quái vật. Bản Steam dự kiến ra mắt 30/12/2026 đang gây tranh cãi về bản quyền.",
+    "seoKeywords": "Alundra, Alundra Nhập vai hành động, Alundra PC, Alundra Kaeru Interactive, trailer Alundra",
+    "rating": 8.5,
+    "addedAt": "2026-12-23"
+  },
+  {
+    "slug": "team-buddies",
+    "name": "Team Buddies",
+    "publisher": "Kaeru Interactive",
+    "genre": "Chiến thuật hành động",
+    "platforms": [
+      "PC"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/wBDffpD6/team-buddies-icon.webp",
+    "cover": "https://i.postimg.cc/25nccDnN/team-buddies-cover.webp",
+    "trailer": "",
+    "description": "Team Buddies là game hành động chiến thuật của Psygnosis ra mắt năm 2000, nơi người chơi thu thập thùng hàng, ghép tạo vũ khí và đơn vị để phá hủy căn cứ đối thủ. Bản Steam mở bán 6/12/2026 với chơi mạng và chia màn hình 4 người.",
+    "website": "https://store.steampowered.com/app/3521810/Team_Buddies/",
+    "pcDownload": "https://store.steampowered.com/app/3521810/Team_Buddies/",
+    "seoTitle": "Tải game Team Buddies PC - Chiến thuật hành động",
+    "seoDescription": "Team Buddies là game hành động chiến thuật của Psygnosis ra mắt năm 2000, nơi người chơi thu thập thùng hàng, ghép tạo vũ khí và đơn vị để phá hủy căn cứ đối thủ. Bản Steam mở bán 6/12/2026 với chơi mạng và chia màn hình 4 người.",
+    "seoKeywords": "Team Buddies, Team Buddies Chiến thuật hành động, Team Buddies PC, Team Buddies Kaeru Interactive, trailer Team Buddies",
+    "rating": 7.8,
+    "addedAt": "2026-12-23"
   }
 ]
