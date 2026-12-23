@@ -347,11 +347,13 @@
     "cover": "https://cdn.so1.asia/game/e936b827536dc73be1f4e65710838d0032d20d8847afcbbae271bc808a1316b3.webp",
     "trailer": "https://www.youtube.com/watch?v=Al8yo6Pzvcg",
     "description": "Yến Vân Thập Lục Thanh là game ARPG võ hiệp do Funtap phát hành, chính là phiên bản Việt của tựa game Where Winds Meet nổi tiếng. Game đưa bạn vào giang hồ rộng lớn thời loạn thế, tự do phiêu bạt, học võ công và viết nên câu chuyện của riêng mình. Hệ thống chiến đấu hành động đẹp mắt với khinh công, kiếm pháp và nhiều trường phái võ học để người chơi lựa chọn. Thế giới mở đậm chất điện ảnh cùng cốt truyện nhiều hướng đi mang lại trải nghiệm nhập vai sâu sắc. Hãy tải Yến Vân Thập Lục Thanh trên mobile và bắt đầu hành trình hiệp khách của bạn!",
-    "website": "https://www.facebook.com/yenvanthaplucthanh.funtapgames",
+    "website": "http://wwm.funtap.games/",
     "rating": 8.4,
     "seoTitle": "Yến Vân Thập Lục Thanh | 9Gate",
     "seoDescription": "Tải Yến Vân Thập Lục Thanh – ARPG võ hiệp của Funtap, bản Việt của Where Winds Meet: thế giới mở giang hồ, khinh công và võ học đa dạng trên mobile.",
-    "seoKeywords": "Yến Vân Thập Lục Thanh, tải Yến Vân Thập Lục Thanh, Yến Vân Thập Lục Thanh Funtap, Where Winds Meet Việt Nam, game ARPG võ hiệp, game võ hiệp mobile, game kiếm hiệp thế giới mở"
+    "seoKeywords": "Yến Vân Thập Lục Thanh, tải Yến Vân Thập Lục Thanh, Yến Vân Thập Lục Thanh Funtap, Where Winds Meet Việt Nam, game ARPG võ hiệp, game võ hiệp mobile, game kiếm hiệp thế giới mở",
+    "android": "https://play.google.com/store/apps/details?id=com.netease.yyvn",
+    "ios": "https://apps.apple.com/vn/app/y%E1%BA%BFn-v%C3%A2n-th%E1%BA%ADp-l%E1%BB%A5c-thanh/id6762607072"
   },
   {
     "slug": "silkroad-origin-mobile",
@@ -673,13 +675,14 @@
     "cover": "https://cdn.so1.asia/game/969c737c89c48c884f17808c9c71dc58eb16717d0c6104fc35d187b1a0d97dfd.webp",
     "trailer": "https://www.youtube.com/watch?v=6XGeJwsUP9c",
     "description": "Hollow Knight: Silksong là game Metroidvania do Team Cherry phát triển, phần tiếp theo Hollow Knight với nhân vật chính là nàng Hornet. Lạc vào vương quốc Pharloom, Hornet phải leo lên đỉnh cao của vùng đất bị ám bởi lụa và khúc hát để tìm tự do. Hành động nhanh, nhào lộn linh hoạt cùng những trận đấu boss thử thách là thương hiệu của dòng game. Thế giới vẽ tay rộng lớn chứa nhiều khu vực, kẻ địch và bí mật chờ bạn khám phá từng ngóc ngách. Game có trên PC, PlayStation, Xbox và Nintendo Switch, hãy tải Hollow Knight: Silksong để bắt đầu hành trình.",
-    "website": "https://store.steampowered.com/app/1030300/",
+    "website": "https://hollowknightsilksong.com/",
     "rating": 7.2,
     "seoTitle": "Hollow Knight: Silksong | 9Gate",
     "seoDescription": "Tải Hollow Knight: Silksong – game Metroidvania của Team Cherry: đồng hành cùng Hornet khám phá vương quốc Pharloom trên PC, PlayStation, Xbox, Switch.",
     "seoKeywords": "Hollow Knight: Silksong, tải Hollow Knight: Silksong, Hollow Knight: Silksong Team Cherry, game Metroidvania, game phiêu lưu 2D, game Switch, tải game Silksong",
     "featured": true,
-    "featuredAt": "2026-10-31"
+    "featuredAt": "2026-10-31",
+    "pcDownload": "https://store.steampowered.com/app/1030300/"
   },
   {
     "slug": "hades-ii",
@@ -869,11 +872,12 @@
     "cover": "https://cdn.so1.asia/game/3075b0fd5c7304dcfa3e3c2bd9e73e5da909f68bd432498d6669fb56fc238bc3.webp",
     "trailer": "https://www.youtube.com/@AuditionVietNam",
     "description": "Audition là game âm nhạc vũ đạo trực tuyến huyền thoại được T3 Entertainment phát triển và VTC Game phát hành tại Việt Nam, nơi đã gắn liền với tuổi thơ của cả một thế hệ game thủ 8x, 9x. Người chơi tạo nhân vật, chọn trang phục thời trang và thi đấu những màn nhảy theo nhạc, bấm phím theo mũi tên đúng nhịp để ghi điểm cao hơn đối thủ. Ngoài sàn nhảy, Audition còn có phòng chờ giao lưu, kết bạn, hẹn hò và cả chế độ cưới trong game đầy kỷ niệm. Tải Audition trên PC để sống lại không khí sàn nhảy huyền thoại cùng cộng đồng vũ công đông đảo.",
-    "website": "https://www.facebook.com/AuditionVTC",
+    "website": "https://au.vtc.vn/",
     "rating": 8.3,
     "seoTitle": "Audition | 9Gate",
     "seoDescription": "Audition - game nhảy Audition huyền thoại của VTC Game trên PC. Thi vũ đạo theo nhạc, thời trang sành điệu và cộng đồng vũ công gắn bó nhiều thế hệ",
-    "seoKeywords": "audition, tải audition, audition pc, game nhảy audition, game audition vtc, game vũ đạo, game âm nhạc online, au pc"
+    "seoKeywords": "audition, tải audition, audition pc, game nhảy audition, game audition vtc, game vũ đạo, game âm nhạc online, au pc",
+    "pcDownload": "https://au.vtc.vn/taigame"
   },
   {
     "slug": "dot-kich-cross-fire",
@@ -926,7 +930,7 @@
     "cover": "https://cdn.so1.asia/game/2acb4f207c6c1a5d9e9ad04ee309d4e1d58dcf36ad024c5638acccdaad68dcd1.webp",
     "trailer": "",
     "description": "Truy Kích PC là phiên bản máy tính của dòng game bắn súng Truy Kích do VTC Game phát hành, mang những trận đấu súng nhịp độ nhanh quen thuộc lên màn hình lớn. Người chơi tham gia các chế độ đấu đội, sinh tồn và săn zombie với kho vũ khí hiện đại, bản đồ đa dạng và hệ thống xếp hạng tranh tài theo mùa giải. Phiên bản PC cho trải nghiệm ngắm bắn bằng chuột và bàn phím chính xác hơn hẳn, phù hợp với game thủ FPS truyền thống nhưng vẫn giữ chất dễ chơi, dễ cuốn của bản di động. Tải Truy Kích PC để vào trận và leo hạng cùng đồng đội ngay hôm nay.",
-    "website": "",
+    "website": "https://truykichpc.vn",
     "rating": 8,
     "seoTitle": "Truy Kích PC | 9Gate",
     "seoDescription": "Truy Kích PC - game bắn súng FPS của VTC Mobile trên máy tính. Đấu đội, săn zombie, xếp hạng theo mùa với kho vũ khí hiện đại và nhịp độ trận đấu nhanh",
@@ -1029,7 +1033,9 @@
       ],
       "releaseDate": "21/11/2016",
       "status": "Đang hoạt động"
-    }
+    },
+    "android": "https://play.google.com/store/apps/details?id=com.garena.game.kgvn",
+    "ios": "https://apps.apple.com/vn/app/garena-li%C3%AAn-qu%C3%A2n-mobile/id1150288115"
   },
   {
     "slug": "tay-du-vng-dai-nao-tam-gioi",
@@ -1239,7 +1245,7 @@
     "cover": "https://cdn.so1.asia/game/36bdc76a37a90b0706ca31a40a1aab89975bd8ff1a9f16f7d342d32a439bf5a7.webp",
     "trailer": "",
     "description": "Vinh Dự Vương Giả là một game mobile 3D thuộc thể loại MOBA có đề tài ma ảo được phát triển và vận hành bởi công ty Tencent Games.",
-    "website": "",
+    "website": "http://pvp.qq.com",
     "legacy": {
       "id": "554",
       "sourcePath": "/game/cn/vuong-gia-vinh-dieu-554.html",
@@ -1255,7 +1261,9 @@
         "https://i.postimg.cc/ht5NxH96/9gate-7134830d7fa1db25bac45d.jpg"
       ]
     },
-    "provisionalRating": 8.3
+    "provisionalRating": 8.3,
+    "android": "https://sj.qq.com/appdetail/com.tencent.tmgp.sgame",
+    "ios": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id989673964"
   },
   {
     "slug": "legends-of-glory",
@@ -1334,7 +1342,7 @@
     "cover": "https://cdn.so1.asia/game/e9f2c1bbcc6622f0a5e2f1fffd71f7b2b6f027e9f9c919e1ee1dd191f107c143.webp",
     "trailer": "",
     "description": "Đột Kích (CrossFire, thường được gọi là CF) - là Game thuộc thể loại FPS không dựa trên cốt truyện sẵn có. Đột Kích Là một trò chơi trực tuyến mang tính chiến thuật đồng đội rất cao.",
-    "website": "",
+    "website": "https://cf.goplay.vn",
     "legacy": {
       "id": "1807",
       "sourcePath": "/game/pc/dot-kich-vtc-online-1807.html",
@@ -1347,7 +1355,8 @@
         "https://i.postimg.cc/fW8CJYjh/9gate-212514ec841be9d2ff27f5.jpg"
       ]
     },
-    "provisionalRating": 8
+    "provisionalRating": 8,
+    "pcDownload": "https://dotkich.goplay.vn/trang-chu/download/4281"
   },
   {
     "slug": "nu-than-tam-quoc",
@@ -1423,7 +1432,7 @@
     "cover": "https://cdn.so1.asia/game/bc75b877ee537b98948871b9c5091f4a408409b809689ebd476ac025c978626b.webp",
     "trailer": "https://www.youtube.com/watch?v=ySibbRS3BKU",
     "description": "NPH Cyberstep vừa chính thức ra mắt phiên bản quốc tế của tựa game nổi tiếng GetAmped Mobile (Tiểu Bá Vương mobile) trên cả 2 hệ điều hành Android và iOS.",
-    "website": "",
+    "website": "http://corp.cyberstep.com/getamped_mobile",
     "legacy": {
       "id": "1242",
       "sourcePath": "/game/jp/tieu-ba-vuong-mobile-1242.html",
@@ -1435,7 +1444,9 @@
         "https://i.postimg.cc/Z5p6FN3b/9gate-e379f989a8e82feda2ff81.jpg"
       ]
     },
-    "provisionalRating": 8.9
+    "provisionalRating": 8.9,
+    "android": "https://play.google.com/store/apps/details?id=com.cyberstep.getampedx",
+    "ios": "https://itunes.apple.com/us/app/getamped-mobile/id1121909182?mt=8"
   },
   {
     "slug": "thien-than-truyen",
@@ -1480,7 +1491,7 @@
     "cover": "https://cdn.so1.asia/game/f56342a5aa9fac9ece500fbd1f3a1b84f38a2b02f7441c6958d77c7b6f035e72.webp",
     "trailer": "",
     "description": "Thời Loạn Mobile là game chiến thuật với hệ thống các tính năng xây dựng và chiến đấu đặc sắc,",
-    "website": "",
+    "website": "http://thoiloanmobile.vn",
     "legacy": {
       "id": "196",
       "sourcePath": "/game/vn/thoi-loan-mobile-196.html",
@@ -1493,7 +1504,8 @@
         "https://i.postimg.cc/QMD16MkJ/9gate-d467c1cf530f1abe73bea7.jpg"
       ]
     },
-    "provisionalRating": 8.1
+    "provisionalRating": 8.1,
+    "android": "https://play.google.com/store/apps/details?id=com.vng.thoiloan"
   },
   {
     "slug": "lien-minh-bao-boi",
@@ -1714,7 +1726,7 @@
     "cover": "https://cdn.so1.asia/game/d6fe5498622e966025d6552cf2869c3b1394ad1f4943e6e3a5e53524824f81fe.webp",
     "trailer": "",
     "description": "Ngự Kiếm Phi Thiên – Game PK không chiến đầu tiên (duy nhất) trên mobile. Đặc sắc - Game mobile đầu tiên (duy nhất) có tính năng khinh công, PK không chiến đầy ấn tượng và đặc sắc- Sở hữu hệ thống tương tác giữa người chơi sâu sắc, mật thiết - Tập trung 2 class nhân vật Nam/Nữ với các hướng phát triển kỹ năng riêng biệt- Nhịp độ trận đấu nhanh, các tuyệt chiêu đẹp mắt, hoành tráng- Đồ họa 2.5D, thiết kế Chibi bắt mắt, địa hình, nhân vật hay chiêu thức đều được chăm chút kỹ lưỡng- Hệ thống Boss đa dạng với phần thưởng giá trị Update Detail",
-    "website": "",
+    "website": "https://ngukiemphithien.vn",
     "legacy": {
       "id": "970",
       "sourcePath": "/game/vn/ngu-kiem-phi-thien-970.html",
@@ -1743,7 +1755,7 @@
     "cover": "https://cdn.so1.asia/game/f56342a5aa9fac9ece500fbd1f3a1b84f38a2b02f7441c6958d77c7b6f035e72.webp",
     "trailer": "",
     "description": "Bá Khí Giang Hồ - tựa game thẻ bài kiếm hiệp đỉnh cao năm 2014.",
-    "website": "",
+    "website": "http://bakhi.5stars.vn/",
     "legacy": {
       "id": "120",
       "sourcePath": "/game/vn/ba-khi-giang-ho-120.html",
@@ -1772,7 +1784,7 @@
     "cover": "https://cdn.so1.asia/game/cd52af86b313069d83a9871a98f81b38dbfe37311a99adaf710abae7ed6f3805.webp",
     "trailer": "",
     "description": "Poke Đại Chiến chắc hẳn sẽ làm gợi nhớ ký ức tuổi thơ của mỗi người. Với hơn 700 Pet, mỗi kỹ năng được thiết kế riêng biệt và hiệu ứng độc nhất vô nhị của mỗi Pet, game đã tái hiện một thế giới Poke sống động và chân thật.",
-    "website": "",
+    "website": "http://pokedaichien.pocketgamesol.com/",
     "legacy": {
       "id": "829",
       "sourcePath": "/game/vn/poke-dai-chien-829.html",
@@ -1785,7 +1797,9 @@
         "https://i.postimg.cc/k4FjjZbK/9gate-d7ddad6057fd51eb0b97a7.jpg"
       ]
     },
-    "provisionalRating": 8.3
+    "provisionalRating": 8.3,
+    "android": "https://play.google.com/store/apps/details?id=com.pocket.pokechien",
+    "ios": "https://itunes.apple.com/vn/app/id1172720971"
   },
   {
     "slug": "giang-ho-chi-mong",
@@ -1801,7 +1815,7 @@
     "cover": "https://cdn.so1.asia/game/020c911facb1c8da41e4c8f8a664a21aa1575a11a19c229c89fd5b31fd02fe0a.webp",
     "trailer": "",
     "description": "Giang Hồ Chi Mộng - Big update của Tuyệt Thế Võ Lâm, game kiếm hiệp đỉnh cao, hội tụ tinh hoa kiếm hiệp. Đồ họa 2.5D tuyệt đỉnh, đẹp không góc chết giúp người chơi cảm nhận trọn vẹn nhất thế giới giang ho với đầy đủ tính năng thú cưỡi, phi phong, săn boss, linh nhi,… Đặc biệt, hệ thống hình ảnh NPC lấy nguyên mẫu từ các hình tượng trong truyện kiếm hiệp trên phim tạo nên sự gần gũi, thân quen cho người chơi.",
-    "website": "",
+    "website": "https://gianghochimong.playfun.vn/",
     "legacy": {
       "id": "1340",
       "sourcePath": "/game/vn/giang-ho-chi-mong-1340.html",
@@ -1814,7 +1828,9 @@
         "https://i.postimg.cc/3RSGJFM6/9gate-ab38af7d4b7643938393a9.jpg"
       ]
     },
-    "provisionalRating": 7.5
+    "provisionalRating": 7.5,
+    "android": "https://play.google.com/store/apps/details?id=vn.funtap.tuyetthevolam",
+    "ios": "https://apps.apple.com/vn/app/giang-h%E1%BB%93-chi-m%E1%BB%99ng-ki%E1%BA%BFm-v%C6%B0%C6%A1ng/id1491703061"
   },
   {
     "slug": "vo-lam-3",
@@ -1916,7 +1932,7 @@
     "cover": "https://cdn.so1.asia/game/7ffef6219449263a000df9e0802080fc993d6d9fbbd09fb6925083ed5efe09a5.webp",
     "trailer": "",
     "description": "Hàng Rong Mobile - Tựa game của tuổi thơ sẽ trở lại vô cùng mạnh mẽ vào thời gian này. Hãy cùng đón chờ bom tấn sắp nổ ra vào cuối năm 2020.",
-    "website": "",
+    "website": "http://hangrong.com.vn/",
     "legacy": {
       "id": "1562",
       "sourcePath": "/game/vn/hang-rong-mobile-1562.html",
@@ -1967,7 +1983,7 @@
     "cover": "https://cdn.so1.asia/game/3a9999e0b2899bac9a1d4368ca08f60c2cec8250f46234d0b90d12563cb60178.webp",
     "trailer": "",
     "description": "Thiên Long Bát Bộ 3D là tựa game đang làm mưa làm gió trên các bảng xếp hạng trong làng game di động Trung quốc dù phiên bản thử nghiệm mới chỉ được mở vài ngày Đặc sắc Update Detail",
-    "website": "",
+    "website": "http://tl3d.360game.vn/",
     "legacy": {
       "id": "97",
       "sourcePath": "/game/cn/thien-long-bat-bo-3d-97.html",
@@ -2118,7 +2134,7 @@
     "cover": "https://cdn.so1.asia/game/9a225d454df6b53ea8f4e7947de16e5f603aa92f68a004f8fa68017d31d9bebf.webp",
     "trailer": "",
     "description": "Minh Châu Tam Quốc là một trong những tựa game di động đa nền, từ Java, Android, Symbian, Android đến iOS đầu tiên tại thị trường game Việt",
-    "website": "",
+    "website": "https://www.facebook.com/minhchaugame",
     "legacy": {
       "id": "186",
       "sourcePath": "/game/vn/minh-chau-tam-quoc-186.html",
@@ -2205,7 +2221,7 @@
     "cover": "https://cdn.so1.asia/game/f69baa07ce491ca03dda75614843ed872d748420818a1782a74168fcf7f38386.webp",
     "trailer": "",
     "description": "Thú Vương Đại Chiến - Siêu phẩm game chiến thuật cute nhất 2017, hứa hẹn mang đến một thế giới Thú Vương đầy sắc màu trên mobile. Đặc sắc - Quà đăng nhập hấp dẫn, nhận ngay kim cương, Thú Vương để bắt đầu chuyến phiêu lưu.- Combo skill cực đã tay (1000+ kĩ năng).- Tiến hóa những chú thú cưng đáng yêu trở thành những Thú Vương đầy sức mạnh.- Thu thập 500+ siêu thú. Giải cứu thế giới.- Hệ thống PvP hấp dẫn - Auto ngồi ngắm cũng phê.- Tiêu diệt BOSS chiếm kho báu.- 37+ mini game. Nhận đồ thả ga.- So tài cùng 30.000 HLV mỗi ngày- Và vô vàn chế độ chơi mới lạ và tính năng độc nhất. Update Detail",
-    "website": "",
+    "website": "https://thuvuongdaichien.vn/",
     "legacy": {
       "id": "984",
       "sourcePath": "/game/vn/thu-vuong-dai-chien-984.html",
@@ -2413,7 +2429,7 @@
     "cover": "https://cdn.so1.asia/game/21bbe33431b269d800f70eea46c141e632abce8245acf7bdcc11d1ed44c56943.webp",
     "trailer": "https://www.youtube.com/watch?v=4w11taQIbdM",
     "description": "Thành Cát Tư Hãn Mobile - Game mobile Quốc Chiến đáng chơi nhất vào cuối tháng 3 tại thị trường Trung Quốc",
-    "website": "",
+    "website": "https://h.70yx.com/",
     "legacy": {
       "id": "886",
       "sourcePath": "/game/cn/thanh-cat-tu-han-mobile-886.html",
@@ -2426,7 +2442,8 @@
         "https://i.postimg.cc/zD7tKsNc/9gate-af28bf741833ab8d6db060.jpg"
       ]
     },
-    "provisionalRating": 8.7
+    "provisionalRating": 8.7,
+    "ios": "https://apps.apple.com/cn/app/%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E6%89%8B%E6%9C%BA%E7%89%88/id1169868638?platform=ipad"
   },
   {
     "slug": "thuan-thien-kiem",
@@ -2442,7 +2459,7 @@
     "cover": "https://cdn.so1.asia/game/1a6375b65e0defd60ee7629b0ffaf7114ba227b3e1eff1aae1603d774a2c3b9d.webp",
     "trailer": "",
     "description": "Năm 1428, sau khi đánh thắng quân xâm lược, Lê Lợi đã trả lại Thuận Thiên Kiếm cho Thần Kim Quy. Trải qua nhiều năm thanh bình và thịnh vượng, một ngày kia yêu quái bất ngờ trỗi dậy. Chúng đánh cắp và phá huỷ bảo kiếm, khiến những mảnh vỡ phân tán đi khắp thế gian.",
-    "website": "",
+    "website": "https://ttk.mobi/",
     "legacy": {
       "id": "1394",
       "sourcePath": "/game/vn/thuan-thien-kiem-1394.html",
@@ -2471,7 +2488,7 @@
     "cover": "https://cdn.so1.asia/game/e21545962cc735be01e74ae54aee577472e59015a6a0ffb206c0683f4f8a7334.webp",
     "trailer": "",
     "description": "Game Mobile thể loại MOBA cực đỉnh, chính thức ra mắt với cộng đồng người chơi! Đặc sắc Tham chiến cùng Loạn Đấu Tây Du 2, người chơi có cơ hội trải nghiệm những pha công kích mạnh mẽ, bày mưu tính kế và đề ra các chiến lược thú vị. Dễ dàng thao tác game, đa dạng các kỹ năng anh hùng, di chuyển nhanh chóng cùng Combo liên trảm cực mạnh, thoát khỏi lối chiến đấu theo hiệp tẻ nhạt. Ngoài ra, khi tham gia loại hình “chiến thực, 3V3, chiến wifi\" mới lạ trên di động, người chơi được thỏa sức tung hoành trong gameplay. Các tay đấu cừ khôi, 2016 sẽ là năm chứa đầy dấu ấn khi bạn thử sức với Game Loạn Đấu Tây Du 2! Trải nghiệm “MOBA đối chiến” cực đỉnh. Phối hợp chiến đấu với gamer khác, đấu 3V3, đấu chiến cùng wifi, người chơi sẽ cảm nhận sự vui sướng tột độ khi hủy Tháp Siêu Thần! Hình ảnh sắc nét, đồ họa tuyệt vời, sẽ mang đến phong cách mới lạ xưa nay chưa từng có dành cho tín đồ Game Mobile. Game có đủ các chiêu thức như bổ đao, du tẩu, khi xuất chiêu hay khiêu khích quân địch sẽ mở ra bức tranh đầy kịch tính và sống động. Người chơi thao tác cực nhanh, lướt game cực mượt! Gần 100 anh hùng Tiên, Yêu, Ma, Phật mở ra kho tàng “kỹ năng chiến đấu\" vô cùng phong phú và đa dạng. Người chơi được tự do xây dựng trận hình với “bộ sưu tập bồi dưỡng anh hùng Tây Du”. Ai sẽ là người cầm cương trên con đường thỉnh kinh muôn vàn gian khổ, bạn sẽ là người quyết định sau cùng! Các huynh đệ trong bang hội cùng vào sinh ra tử, kề vai sát cánh để tranh đấu trong “Bang Chiến”, sức nóng ngày càng lan tỏa trên khắp các mặt trận, toàn thể người chơi cùng xông pha kịch liệt, mở rộng lãnh địa bang phái. Ngoài ra, người chơi sẽ có cơ hội trao đổi thông tin trên kênh Chat Voice. Cùng nhau đánh chiếm thành trì, mở rộng bờ cõi, đồng tâm hiệp lực với các huynh đệ nhanh chân hủy diệt Thiên Địa! MOBA, RPG, thẻ bài, nuôi dưỡng là sự kết tinh hoàn hảo nhất của tất cả các loại hình hiện nay. Hãy cùng nhau cảm nhận Gameplay có thẻ bài cực tốt, RPG siêu hay, MOBA cực đỉnh nào! Facebook：https://www.facebook.com/ldtdvn Email: [email protected] Update Detail",
-    "website": "",
+    "website": "http://ldxy.163.com/",
     "legacy": {
       "id": "750",
       "sourcePath": "/game/vn/loan-dau-tay-du-2-750.html",
@@ -2484,7 +2501,8 @@
         "https://i.postimg.cc/XYmDX9Ww/9gate-42e16668d374c17ba79a4d.jpg"
       ]
     },
-    "provisionalRating": 9
+    "provisionalRating": 9,
+    "ios": "https://apps.apple.com/cn/app/%E4%B9%B1%E6%96%97%E8%A5%BF%E6%B8%B82/id895745892"
   },
   {
     "slug": "huyen-thoai-dota",
@@ -2522,7 +2540,7 @@
     "cover": "https://cdn.so1.asia/game/9187a006d89bd5d4fdcf90ad6862ad63760480c24809e69d73c53b8a2afb3314.webp",
     "trailer": "",
     "description": "Học Viện Thú Cưng - tựa game thẻ bài chiến thuật đề tài monster Poke vô cùng sáng tạo đang làm mưa gió tại Châu Á. Đặc sắc - 200++ thú cưng chuẩn guyên tác- Thần thú siêu đẳng, đầy đủ phiên bản tiên hóa & mega - Thỏa sức săn lùng siêu thú huyền thoại- Đại chiến khốc liệt cùng hàng trăm huấn luyện viên khác ! - Khắc chế thuộc tính, tùy chỉnh trận hình, săn Pet ngay hôm nay! - Đấu trường- PvP liên server- Guild chiến- Thi đấu bắt Pet độc đáo- Liên minh poke - kết nối huấn luyện viên toàn thế giới- Nhận free Kim Cương mỗi ngày Update Detail",
-    "website": "",
+    "website": "https://www.facebook.com/hocvienthucung.vn/",
     "legacy": {
       "id": "525",
       "sourcePath": "/game/vn/hoc-vien-thu-cung-525.html",
@@ -2580,7 +2598,7 @@
     "cover": "https://cdn.so1.asia/game/4501797cb49f26b8b6f32d717208cf808793d2fa086a7d21dd76dcbb6922821b.webp",
     "trailer": "",
     "description": "Quyền Vương 98 là tựa game gMO Turnbase dựa trên siêu phẩm đấu võ The King of Fighters 98 - Bản quyền chính thức thuộc SNK Playmore (Nhật Bản)",
-    "website": "",
+    "website": "https://qv98.garena.vn/",
     "legacy": {
       "id": "721",
       "sourcePath": "/game/vn/quyen-vuong-98-721.html",
@@ -2809,7 +2827,7 @@
     "cover": "https://cdn.so1.asia/game/0db1ed3f88c39952273c4f2cbe78d74823ea9c0fae3440f26aa8598a24d22d7b.webp",
     "trailer": "",
     "description": "Tam Quốc Phán Xử - tựa game chiến thuật 3Q thẻ bài cực sáng tạo bạn không thể bỏ qua. Tái hiện thế giới Tam Quốc đầy hấp dẫn với những chiêu thức mới lạ, đồ họa đẹp mắt, hệ thống tính năng cân não ganh đua cực độc đáo sẽ khiến bạn hòa mình vào thế giới Tam Quốc Chí đầy thú vị hơn bất kỳ sản phẩm nào khác. Đặc sắc - Chiến đấu liên server : pk, săn boss, bang chiến... ngày đêm không giới hạn- Hạ sinh thái tử tạo tướng mới độc lạ chưa từng có- Liên kích ngũ hành cực khốc liệt, ma hóa biến thân nâng cấp thần tướng - Nắm quyền trong tay, bổng lộc hang ngày, thoải mái phán xử - Tự lập gia tộc, bang phái, quốc gia, đại chiến không ngừng để khẳng định vị thế, xưng hùng xưng bá Update Detail",
-    "website": "",
+    "website": "http://tamquocphanxu.vn/",
     "legacy": {
       "id": "961",
       "sourcePath": "/game/vn/tam-quoc-phan-xu-961.html",
@@ -2866,7 +2884,7 @@
     "cover": "https://cdn.so1.asia/game/ef9cf0c59155a243a4bba9747badc3ec9611b3217618c07c1e121eb951b8b0b8.webp",
     "trailer": "",
     "description": "Mỹ Nhân Đại Chiến là thể loại game hủy thẻ bài. Dưới sự kết hợp hoàn hảo giữa những lá bài mang hình ảnh Mỹ Nhân gợi cảm và bàn cờ Tam Tiêu, \" Mỹ Nhân Đại Chiến\" hứa hẹn sẽ mang đến cho người chơi những trải nghiệm vô cùng thú vị",
-    "website": "",
+    "website": "http://mynhan.playcomet.com/home",
     "legacy": {
       "id": "733",
       "sourcePath": "/game/vn/my-nhan-dai-chien-733.html",
@@ -2939,7 +2957,7 @@
     "cover": "https://cdn.so1.asia/game/3aa8b16c0ed27469e9253de8fae853a14c7e5994d11f8529e3d27b5dc5667caa.webp",
     "trailer": "",
     "description": "Nhẫn Giả Haki (Ninja Tân Thế Giới) là game Manga thẻ tướng, được nhào nặn nên từ bàn tay của các Dev Việt với nội tại game hấp dẫn.",
-    "website": "",
+    "website": "https://nhangiahaki.vn/",
     "legacy": {
       "id": "1350",
       "sourcePath": "/game/vn/nhan-gia-haki-1350.html",
@@ -2990,7 +3008,7 @@
     "cover": "https://cdn.so1.asia/game/0ddaab3af4e92c3014378d31414a781e7a8227cd2b907b2a4d8eef0e99d3404c.webp",
     "trailer": "",
     "description": "Thời Không Triệu Hoán là một game mobile 3D thuộc thể loại MOBA có đề tài khoa học viễn tưởng được phát triển bởi công ty và vận hành bởi công ty Yinhan Games",
-    "website": "",
+    "website": "https://moba.yh.cn/",
     "legacy": {
       "id": "758",
       "sourcePath": "/game/cn/thoi-khong-trieu-hoan-758.html",
@@ -3004,7 +3022,8 @@
         "https://i.postimg.cc/C1Hvvtq8/9gate-fbe73c031ebd5e07a7f549.jpg"
       ]
     },
-    "provisionalRating": 8.4
+    "provisionalRating": 8.4,
+    "ios": "https://apps.apple.com/cn/app/id1022610807"
   },
   {
     "slug": "pk-dai-chien",
@@ -3020,7 +3039,7 @@
     "cover": "https://cdn.so1.asia/game/3fe7e012f7c222d07990c7ef079dcbf060d8fecd1ee91f77a36bc7e73a06727c.webp",
     "trailer": "",
     "description": "PK Đại Chiến là game mobile về các bảo bối được nhân hóa thành tinh linh PVP với nhau. Đồ họa cực đẹp cùng phối âm dễ thương làm các tinh linh trở nên sống động hơn bao giờ hết",
-    "website": "",
+    "website": "http://petdaichien.com",
     "legacy": {
       "id": "545",
       "sourcePath": "/game/vn/pk-dai-chien-545.html",
@@ -3049,7 +3068,7 @@
     "cover": "https://cdn.so1.asia/game/0bd4a264527b385f0022cb23a9a2fced726346dda32ff4838c05797d834e432a.webp",
     "trailer": "",
     "description": "Sau khi ra mắt thành công Võ Lâm Truyền Kỳ, KingSoft đã dồn tâm huyết để xây dựng nên sản phẩm Búa Tạ - Cuộc chiến giữa Tương Lai và Quá Khứ, thuộc thể loại dàn trận chiến thuật hấp dẫn Đặc sắc Búa Tạ - Các tính năng CỰC KHỦNG mà game mobile khác KHÔNG có - Tướng phân loại Hero theo: Tank – Support – AD – AP - Tính năng biến hình tướng khi nâng cấp. - Hệ thống Trang bị cánh dễ thương nhất vũ trụ. - Thả lính để ứng biến, xoay chuyển thế trận như. Các tính năng HOT khác -Bang hội chiến. - Boss Thế Giới. - Đấu trường PK liên server – Tranh tài trí tuệ. - Đốt lửa trại cùng bạn bè. - Cây ước nguyện, cầu nguyện toàn server. Sau khi ra mắt thành công thể loại Võ Lâm, KingSoft đã dồn tâm huyết để xây dựng nên sản phẩm Búa Tạ - Cuộc chiến giữa Tương Lai và Quá Khứ, thuộc thể loại dàn trận chiến thuật hấp dẫn. Người chơi sẽ nhập vai Thủ Lĩnh đi thu thập thẻ bài các Hero mạnh trải dài từ quá khứ đến hiện đại, từ thế giới hoạt hình đến các nhân vật Tam Quốc nổi tiếng để xây dựng nên đế chế của mình. Những màn PK liên server giữa các thủ lĩnh với nhau được thực hiện “real time”, và quyết định thắng thua không chỉ còn là độ mạnh chiến lực, mà còn là sự phối Skill hợp lý (khống chế, khiêu khích, làm choáng, đẩy lùi, hoảng sợ…) của các Hero như trong thể loại Moba nổi tiếng. Một điểm đặc biệt của Búa Tạ, để chinh phục được tất cả các thử thách trong game, ngoài sở hữu những tướng lý tưởng, dàn trận chiến thuật độc đáo, người Thủ Lĩnh còn phải biết “thả” đúng lính, phối hợp sử dụng đúng đặc tính của hơn 20 loại lính tương khắc khác nhau của BÚA TẠ để có thể “sống sót” qua ải, tính năng độc đáo và vô cùng thú vị. Một số tính năng HẤP DẪN khác - Lối chơi dàn trận chiến thuật khuynh đảo. - Nét đặc trưng thả lính tinh tế. - Đồ họa hiện đại, công nghệ PK real-time, hệ thống skill phong phú, tương quan – tương khắc lẫn nhau theo từng class (AD, AP, SP, Tank) như MOBA. - Những tính năng tinh túy một thời làm dậy sóng con tim và bàn phím các game thủ Việt. Tất cả những tinh hoa tạo nên một bom tấn của các bom tấn: BÚA TẠ - SIÊU ANH HÙNG Chắc chắn không làm bạn thất vọng, dù là những game thủ khó tính nhất Update Detail",
-    "website": "",
+    "website": "http://buata.kul.vn/trang-chu.html",
     "legacy": {
       "id": "660",
       "sourcePath": "/game/vn/bua-ta-660.html",
@@ -3127,7 +3146,7 @@
     "cover": "https://cdn.so1.asia/game/e9de3cedc7df90efe2d18dab2e8ff364849831f658aa36b2a8c26599deb73fdd.webp",
     "trailer": "",
     "description": "Huyền thoại MU Online đã được tái sinh với phiên bản mobile MU Miracle, trở thành một trong những tựa game mobile 3D MMORPG được chào đón nhất hiện nay",
-    "website": "",
+    "website": "https://qj.9game.cn/",
     "legacy": {
       "id": "161",
       "sourcePath": "/game/cn/mu-miracle-161.html",
@@ -3248,7 +3267,7 @@
     "cover": "https://cdn.so1.asia/game/39bcb701b7f444eab46a533789a86dc986ce214e5b82d71c9df006c178b7a04e.webp",
     "trailer": "",
     "description": "Đấu Trường Manga - Game Anh Hùng hội tụ Số 1 Nhật bản và Hàn Quốc, Singapore, Malaysia đã tới Việt Nam. Tựa game hội tụ hàng trăm nhân vật đến từ thế giới các bộ truyện Manga nổi tiếng",
-    "website": "",
+    "website": "http://mangago.vn",
     "legacy": {
       "id": "474",
       "sourcePath": "/game/vn/manga-go-474.html",
@@ -3431,7 +3450,7 @@
     "cover": "https://cdn.so1.asia/game/6aad24cf218e2ec186eaf9629fede1e5811ec97df1b06a1aba230934e5fb5068.webp",
     "trailer": "",
     "description": "Trở thành huấn luyện viên tài ba trong Poke Origin và trải nghiệm thế giới Pokemon nhiệm màu nhé các bạn!",
-    "website": "",
+    "website": "https://poke.com.vn",
     "legacy": {
       "id": "1346",
       "sourcePath": "/game/vn/poke-origin-1346.html",
@@ -3453,7 +3472,7 @@
     "cover": "https://cdn.so1.asia/game/fb651a5f808d18fa9f27bd2425aa83573d010b06d454e926b1cecebe0ee5f786.webp",
     "trailer": "https://www.youtube.com/watch?v=rJlP5w_mExI",
     "description": "Cửu Vĩ Đại Chiến là một tựa game chất lượng mà có thể bạn đang tìm kiếm bấy lâu nay, với bối cảnh quen thuộc, bạn sẽ vào vai một nhẫn giả miệt mài khổ luyện để trở thành người lãnh đạo và bảo vệ làng từng bước làm chủ sức mạnh, thông thạo các bí thuật.",
-    "website": "",
+    "website": "https://www.facebook.com/cuuvidaichien.vn/",
     "legacy": {
       "id": "1927",
       "sourcePath": "/game/vn/cuu-vi-dai-chien-1927.html",
@@ -4097,7 +4116,7 @@
     "cover": "https://cdn.so1.asia/game/f64dc9115749dad1e313b7fca13d8ff327d950b0eacafd2d5a3c18dd40f7d0cf.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Mảng game mobile ở Việt Nam nóng lên từng ngày. Bắn Cà Chua, 1 game di động xác định “yếu tố giải trí giáo dục”.",
-    "website": "",
+    "website": "http://bcc.mobo.vn",
     "legacy": {
       "id": "26",
       "sourcePath": "/game/vn/ban-ca-chua-26.html",
@@ -4175,7 +4194,7 @@
     "cover": "https://cdn.so1.asia/game/47f66d42e7d35d075ab53d7d508ba9d7b895e888348b74086163d3cd2deac142.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "iGà - Game bắn súng canh tọa độ hay nhất trên smartphone Cộng đồng người chơi đông đảo bậc nhất, đấu trường chiến đấu căng như dây đàn",
-    "website": "",
+    "website": "http://iga.soha.vn",
     "legacy": {
       "id": "29",
       "sourcePath": "/game/vn/iga-29.html",
@@ -4189,7 +4208,9 @@
       "releaseDate": "03/12/2013",
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 9.2
+    "provisionalRating": 9.2,
+    "android": "https://play.google.com/store/apps/details?id=sohagame.igasoha.tsixi",
+    "ios": "https://itunes.apple.com/vn/app/iga/id612536901?mt=8"
   },
   {
     "slug": "chien-tien",
@@ -5433,7 +5454,7 @@
     "cover": "https://cdn.so1.asia/game/7e9e2e5df7f2747e4c017a57c3c22c6079384c7fbb1c1ec280b119e25a95c190.webp",
     "trailer": "",
     "description": "Mộng Võ Lâm như một cuốn tiểu thuyết kiếm hiệp vô cùng độc đáo được sáng tác dành riêng cho người Việt, trong đó người chơi sẽ là một trong những nhân vật tạo nên sự thay đổi lịch sử và cốt truyện\n\nPhiên Bản 2 NĂM – TÌNH NGHĨA GIANG HỒNội dung cập nhật phiên bản mới :Tuyệt Vô Thần – Giang Hồ LoạnLãnh Địa Bang – PK Liên ServerĐệ Nhị Mộng – Mỹ Nhân Khuynh ThànhCấm Cung Bí Bảo – Nhận Ngàn Vật PhẩmVõ Công Mới, Thử Thách Hành Tẩu Mới, …\n\nLà Game 3D trên smartphone đầu tiên của người Việt, Mộng Võ Lâm sở hữu nền tảng đồ họa tân tiến, cho phép hiển thị những hình ảnh nhân vật kiếm hiệp 3D vô cùng sắc nét và bắt mắt. Đồng thời hiệu ứng chiến đấu vô cùng phong phú và choáng ngợp, dễ dàng cuốn hút người chơi sau thời gian ngắn trải nghiệm.\n\nNhững cuộc chiến trong thế giới Mộng Võ Lâm không chỉ đơn thuần là sự đối đầu giữa các chỉ số, mà là một nghệ thuật trong việc build đội hình, bộ pháp để khắc chế đối phương. Khi bạn nắm được tác dụng của từng bí kíp, vai trò của từng tướng đối với đội hình, ắt sẽ trăm trận trăm thắng.\n\nTham gia vào giang hồ Mộng Võ Lâm, người chơi sẽ được chọn một trong 5 môn phái. Mỗi môn phái đều có những đặc trưng riêng đem lại những chỉ số, trang bị và cách build hoàn toàn mới lạ, tăng thêm tính chiến thuật trong chiến đấu. Đồng thời đây sẽ là tiền đề tạo nên những trận chiến ngàn người như Tống Kim, Công Thành Chiến, Lãnh Địa Bang, …\n\nCao thủ trong thiên hạ nhiều vô kể, nhưng chỉ có một Võ Lâm Minh Chủ duy nhất. Người chơi tham gia Đại Hội Võ Lâm để đọ tài cao thấp cùng các cao thủ khác. Người dành chiến thắng sẽ trở thành Võ Lâm Minh Chủ, được tạc tượng lưu danh, người người biết đến.\n\nĐại Hội Võ Lâm - Tỷ Võ Đoạt Minh ChủNgũ Đại Môn Phái - Huyết Chiến Quang Minh ĐỉnhChiến trường Đoạn Thiên – PK Rực LửaCông Thành Chiến – Ngàn Người Giao ChiếnLãnh Địa Bang – Chiến Liên ServerGiải Cứu Nhạn Môn QuanKhám phá U Linh Sơn Trang\n\nThông tin tham khảo thêm tại:Trang chủ: http://sohagame.vn/Fanpage: http://www.facebook.com/mongvolam.sohagameHỗ trợ: +84-1900-6639Email: hotro@sohagame.vn",
-    "website": "",
+    "website": "http://mongvolam.sohagame.vn",
     "legacy": {
       "id": "89",
       "sourcePath": "/game/vn/mong-vo-lam-89.html",
@@ -7583,7 +7604,7 @@
     "cover": "https://cdn.so1.asia/game/8d359883b8147a083667edd1e0ad58c01b7e9a4961727d3ca1937354a1288b73.webp",
     "trailer": "",
     "description": "Thống Lĩnh Thiên Hạ là một gMO nhập vai chiến đấu với nhiều tính năng đặc sắc",
-    "website": "",
+    "website": "http://thonglinh.com",
     "legacy": {
       "id": "195",
       "sourcePath": "/game/vn/thong-linh-thien-ha-195.html",
@@ -7933,7 +7954,7 @@
     "cover": "https://cdn.so1.asia/game/50bf45be3cd2e41e4c9ae6cfda13d2a181de0aa77ca90124cfb6f94fb85b33b5.webp",
     "trailer": "",
     "description": "Bẫy Rồng game nhập vai cốt truyện châu Âu.",
-    "website": "",
+    "website": "http://bayrong.vn/",
     "legacy": {
       "id": "209",
       "sourcePath": "/game/vn/bay-rong-209.html",
@@ -8197,7 +8218,7 @@
     "cover": "https://cdn.so1.asia/game/8a4fe387be49dd897c38f5243d3b61452e9177a1909321727c2e2902da6ef3e4.webp",
     "trailer": "",
     "description": "Hắc Ám Tây Du - Thế giới Tây Du Ký trên Mobile.",
-    "website": "",
+    "website": "http://hacam.vn/swap.html",
     "legacy": {
       "id": "222",
       "sourcePath": "/game/vn/hac-am-tay-du-222.html",
@@ -8626,7 +8647,7 @@
     "cover": "https://cdn.so1.asia/game/b0fc47911231c9360f23097dbd13ddb41b041c04dccea8ea412ea63569627e17.webp",
     "trailer": "",
     "description": "Teen Du Ký - Game nhập vai bắn súng tọa độ cho điện thoại Android.",
-    "website": "",
+    "website": "http://teen.mobiz.vn/",
     "legacy": {
       "id": "238",
       "sourcePath": "/game/vn/teen-du-ky-238.html",
@@ -8640,7 +8661,8 @@
       ],
       "releaseDate": "25/09/2014"
     },
-    "provisionalRating": 7.3
+    "provisionalRating": 7.3,
+    "android": "https://play.google.com/store/apps/details?id=vn.mobiz.teen"
   },
   {
     "slug": "love-naruto",
@@ -8679,7 +8701,7 @@
     "cover": "https://cdn.so1.asia/game/834edbd5c36e8ee96349e2366cb9d41a064e58ae60eac9f318c6f441ed54547a.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Đả Tam Quốc - Game Thẻ Tướng Thuần Việt phong cách hoàn toàn mới.",
-    "website": "",
+    "website": "https://datamquoc.vn",
     "legacy": {
       "id": "240",
       "sourcePath": "/game/vn/da-tam-quoc-240.html",
@@ -8731,7 +8753,7 @@
     "cover": "https://cdn.so1.asia/game/f7c91a43dc3819b8a45fa30f4f52999828cc50fb46778e6e7b78526859fb4822.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Mỹ Nhân Kế - tựa game chiến thuật tái hiện lại 1 Tam Quốc phiên bản nữ vô cùng nóng bỏng.",
-    "website": "",
+    "website": "https://hotgirl3q.mobi/",
     "legacy": {
       "id": "243",
       "sourcePath": "/game/vn/hot-girl-tam-quoc-243.html",
@@ -8785,7 +8807,7 @@
     "cover": "https://cdn.so1.asia/game/7c82e7df40ff7e8325f2330f804b5b7306decd9724925e2c1a3a617136278124.webp",
     "trailer": "",
     "description": "Siêu Nhân Đại Chiến là gMO thẻ bài mang phong cách mới lạ, độc đáo pha trộn các thể loại siêu anh hùng.",
-    "website": "",
+    "website": "http://sieunhandaichien.mobi/",
     "legacy": {
       "id": "246",
       "sourcePath": "/game/vn/sieu-nhan-dai-chien-246.html",
@@ -8809,7 +8831,7 @@
     "cover": "https://cdn.so1.asia/game/6e10e2b9096c9d16c16000d9eb971f7f158685051846027b5a8820f633805bf3.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Siêu Anh Hùng là một gMO turn base cuốn hút nội dung lấy cảm hứng từ những anh hùng trong manga và Marvel.\n\nLà game mobile sưu tầm các thẻ bài anh hung cực nổi tiếng. Không chỉ dừng lại ở việc thu thập thẻ bài, còn phải huấn luyện. Góp phần hỗ trợ cho thẻ bài ra trận tốt nhất còn phải kể đến bồi dưỡng thú nuôi, cường hóa trang bị. Sắp xếp những đội hình bất khả chiến bại: tham gia vào các cuộc chiến cá nhân giành vị trí cao nhất trong và liên server, giao tranh giữa các liên minh, và cùng hợp sức tổ đội đánh BOSS\n\n- Fanpage: http://www.facebook.com/sieuanhhungvn\n\n- Diễn đàn: http://www.facebook.com/groups/sieuanhhung\n\n- Trang chủ: http://sieuanhhung.pocketgamesol.com",
-    "website": "",
+    "website": "http://sieuanhhung.pocketgamesol.com",
     "legacy": {
       "id": "247",
       "sourcePath": "/game/vn/sieu-anh-hung-247.html",
@@ -8823,7 +8845,9 @@
       "releaseDate": "16/12/2014",
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 8.1
+    "provisionalRating": 8.1,
+    "android": "https://play.google.com/store/apps/details?id=com.pocketgames.superheroesvn",
+    "ios": "https://itunes.apple.com/app/id941098482"
   },
   {
     "slug": "nghich-tam-quoc",
@@ -9758,7 +9782,7 @@
     "cover": "https://cdn.so1.asia/game/e6aaad0a0c7841fec9f3425a4c9d3f3592f822847b3e9786849f31fac325b673.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Trở thành một chiến binh dũng mãnh, dấn thân vào những trận chiến PvP đầy cam go, và đọ sức với những đội quân hùng mạnh khác.",
-    "website": "",
+    "website": "https://www.facebook.com/PlayDarknessReborn",
     "legacy": {
       "id": "293",
       "sourcePath": "/game/cn/darkness-reborn-293.html",
@@ -9771,7 +9795,9 @@
       ],
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 8.6
+    "provisionalRating": 8.6,
+    "android": "https://play.google.com/store/apps/details?id=com.gamevil.darknessreborn2.android.google.global.normal",
+    "ios": "https://itunes.apple.com/app/id914058799?mt=8&ign-mpt=uo%3D4"
   },
   {
     "slug": "hiep-chi-dao",
@@ -10059,7 +10085,7 @@
     "cover": "https://cdn.so1.asia/game/e1262bb5f149c110bb97804c7e72865543b8ff7958f27bf9db99edabd8b5e466.webp",
     "trailer": "",
     "description": "Huyền Thoại Ninja thuộc thể loại RPG đánh theo lượt có đồ họa 3D Q-style, mô phỏng gần như nguyên bản các tình tiết và nhân vật trong bộ truyện tranh Naruto",
-    "website": "",
+    "website": "http://huyenthoaininja.com",
     "legacy": {
       "id": "308",
       "sourcePath": "/game/vn/huyen-thoai-ninja-308.html",
@@ -15195,7 +15221,7 @@
     "cover": "https://cdn.so1.asia/game/e1d1a8960c1f872e3cf9efa6b42f9509d626063d354dac2dd9fb92bcc3bce136.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Đao Phong Vô Song là game mobile 3D thuộc thể loại nhập vai ARPG cốt truyện Tam Quốc",
-    "website": "",
+    "website": "https://daophong.vn",
     "legacy": {
       "id": "523",
       "sourcePath": "/game/cn/dao-phong-vo-song-523.html",
@@ -15445,7 +15471,7 @@
     "cover": "https://cdn.so1.asia/game/c8117558f369d9ea0d98986e6e5c0698acc120a1e1b919175a107d796cecc31a.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Game mobile đầu tiên tại Việt Nam có cốt truyện dựa theo bộ truyện Áo Giáp Vàng huyền thoại. Áo Giáp Vàng là một game thẻ bài chiến thuật đinh cao theo phong cách manga của Nhật bản với hơi hướng của thần thoại Châu Âu",
-    "website": "",
+    "website": "http://giapvangmobi.com",
     "legacy": {
       "id": "536",
       "sourcePath": "/game/vn/ao-giap-vang-536.html",
@@ -15459,7 +15485,8 @@
       "releaseDate": "16/10/2015",
       "status": "Ngừng hoạt động"
     },
-    "provisionalRating": 7.9
+    "provisionalRating": 7.9,
+    "android": "https://play.google.com/store/apps/details?id=com.emage.agvvn"
   },
   {
     "slug": "clash-of-dices",
@@ -16017,7 +16044,7 @@
     "cover": "https://cdn.so1.asia/game/346e470d8bcfcdd88b2c3d15cc53dd3c5d42ce2db886323b9e006e81a870f1c3.webp",
     "trailer": "",
     "description": "Contra Online: game 3D hành động, bắn súng (TPS) nhập vai số một Việt Nam được phát hành bởi VNG. Shooter trong Contra Online phải chiến đấu chống lại những đợt tấn công của Zombie, xe tăng, thiết giáp",
-    "website": "",
+    "website": "http://contra.360game.vn/",
     "legacy": {
       "id": "566",
       "sourcePath": "/game/vn/contra-online-566.html",
@@ -16031,7 +16058,8 @@
       ],
       "releaseDate": "15/10/2015"
     },
-    "provisionalRating": 8.9
+    "provisionalRating": 8.9,
+    "android": "https://play.google.com/store/apps/details?id=com.vng.contraonline"
   },
   {
     "slug": "loan-the-cuong-dao",
@@ -18369,7 +18397,7 @@
     "cover": "https://cdn.so1.asia/game/d848bea0b84c4156e3e426c7d0f2b59b6d606b2fa9c59da3b8d6e7230c3c17f2.webp",
     "trailer": "",
     "description": "Tham gia khám phá Làng Lá Mobile là bạn đã gia nhập vào thế giới nhẫn giả đầy mầu sắc, trong đó game giữ nguyên 100% skill của nhân vật, tái hiện nguyên bản thế giới nhẫn giả huyền thoại đã trở nên quá quen thuộc với cộng đồng anime/manga",
-    "website": "",
+    "website": "http://naruto.choi.vn",
     "legacy": {
       "id": "672",
       "sourcePath": "/game/trong-nuoc/lang-la-mobile-672.html",
@@ -18449,7 +18477,7 @@
     "cover": "https://cdn.so1.asia/game/e46ad7be4722cea0629438addd756a1c8ef8d05f9c27f6e8270f3abb697f1e2a.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Huyền Thoại Na Game nhập vai hành động (A-RPG) thế hệ mới trên nền tảng di động với tựa game manga đình đám nhất thế giới: Na\n\n- A-RPG đỉnh cao cùng nhiều nhân vật nổi tiếng trong truyện Na.\n\n- Tái hiện các cảnh chiến đấu ngoại mục nhất của bộ truyện Na\n\n- PVP thời gian thực trải nghiệm ngay hệ thống .\n\n- Hơn 100 phụ bản gắn liền với cốt truyện.\n\n- Hệ thống kỹ năng 3D hoành tráng như phim .\n\nĐặc biệt, khi tham gia Huyền Thoại Na, người chơi sẽ được chủ động điều khiển, nhập vai vào các nhân vật nổi tiếng như: Na, Sasuke, Sakura chứ không chỉ đơn thuần là nhìn nhân vật ra skill như một số tựa game có cùng nội dung trên thị trường game Việt Nam.\n\nKhông chỉ có vậy, bạn cũng có thể tái hiện những đội hình huyền thoại từ loạt truyện Na như Đội 7, Làng Lá, nhóm Akatsuki… thông qua hệ thống Đồng hành vô cùng đặc sắc của game.\n\nVới cốt truyện bám sát nguyên tác nhất trong tất cả các game lấy bối cảnh Na hiện nay. Qua mỗi bản đồ, mỗi ải giao tranh, bạn như được đọc lại loạt truyện một lần nữa. Vừa chơi vừa trải nghiệm lại loạt truyện huyền thoại quả là tuyệt vời.\n\nHệ thống đấu trường đầy thủ thách, mang tính chiến thuật cao; cơ hội chiến thắng và thể hiện trình độ nằm ngay trong tầm tay của bạn.\n\nVới hệ thống vĩ thú, cường hóa nhân vật, bạn như được tiếp cận gần gũi hơn với các vĩ thú đã xuất hiện trong loạt truyện. Giải ấn vĩ thú, nâng cấp nhân vật và thống trị cuộc chiến ninja sẽ là một mục tiêu đầy khó khăn nhưng cũng vô cùng hấp dẫn.\n\nGame có dung lượng nhẹ, hình ảnh đẹp nhưng cấu hình không cao, đáp ứng tốt trên hệ điều hành iOS, ai cũng sẽ chơi được. Cộng đồng nhiều tương tác, chiến đấu liên tục, hoạt động liền tay, ai mà không thích?",
-    "website": "",
+    "website": "https://huyenthoainaruto.vn",
     "legacy": {
       "id": "675",
       "sourcePath": "/game/vn/huyen-thoai-naruto-675.html",
@@ -22319,7 +22347,7 @@
     "cover": "https://cdn.so1.asia/game/517fb9b42ae6099781d3974a09542f02542a6d7d2f75d06b4f5e5e80f607c092.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Haki Bá Vương - OnePiece đẹp nhất 2017",
-    "website": "",
+    "website": "https://hakibavuong.com",
     "legacy": {
       "id": "837",
       "sourcePath": "/game/vn/haki-ba-vuong-837.html",
@@ -23619,7 +23647,7 @@
     "cover": "https://cdn.so1.asia/game/e4fd8888589656675a51cec5ed78216c4629a8fc026c50da33ede12ae8994aaf.webp",
     "trailer": "https://www.youtube.com/embed/EtdckFiZ634?rel=0&hd=1&showinfo=0",
     "description": "Bùm Chíu - Game NHẬP VAI duy nhất PK, Săn boss, Bang chiến, Công thành bằng cách BẮN SÚNG TOẠ ĐỘ. Lối chơi độc đáo giúp người chơi cân bằng giữa Sức mạnh – Chiến thuật – Kỹ năng\n\n1. Đồ hoạ Chibi, lồng tiếng Sống Động2. 4 class nhân vật thiên phú khắc chế lẫn nhau3. Trọn bộ 100+ siêu anh hùng Marvel, DC, Anime…4. Skill, thời trang thiết kế riêng cho từng siêu anh hùng5. Sự kết hợp độc đáo giữa nhập vai và bắn toạ độ6. Gameplay cân bằng bởi yếu tố Chiến Thuật vs Kỹ Năng7. Hệ thống đấu Rank đầy thách thức8. Hệ thống thi đấu Liên Quốc Gia với gamer toàn thế giới9. Lực, Góc, Gió chỉ là chuyện nhỏ, Bùm Chíu còn có Bão, Động Đất, Cổng Thời Gian10. Dung lượng 100mb, chơi mượt mọi máy!\n\nCác siêu anh hùng từ các vũ trụ, thế giới song song khác nhau đã cùng tập hợp lại vì lời kêu gọi của lãnh tụ tối cao Arch Angel Micheal. Lý do! Lũ quái vật từ siêu không gian Greater Blank Hole đã đột phá phòng tuyến cuối cùng và tấn công vào Pearl Land - thủ đô tinh thần của nhân loại. Hãy lựa chon 1 trong 4 chiến binh của Pearl Land và đứng chung chiến tuyến với các siêu anh hùng! Để một lần nữa lập lại hòa bình trên vùng đất thiêng của nhân loại!\n\nĐến với Bùm Chíu các bạn sẽ được bước chân vào một cuộc chiến khốc liệt giữa các siêu anh hùng bằng cả \"tay chân\" và \"trí não\".\n\nTrang chủ: http://bumchiu.vnFanpage: http://facebook.com/bumchiu.vnPhát hành bởi VTC Mobile",
-    "website": "",
+    "website": "https://bumchiu.vn",
     "legacy": {
       "id": "889",
       "sourcePath": "/game/vn/bum-chiu-889.html",
@@ -24536,7 +24564,7 @@
     "cover": "https://cdn.so1.asia/game/c3466a94126c47a415820e71328611d5060379b379c559c299ecec319ea4e05b.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Phong Thần Triệu Hoán Sư là một game mobile 3D thuộc thể loại thẻ bài RPG có đề tài huyền ảo được phát triển và phát hành bởi công ty Zilong Game",
-    "website": "",
+    "website": "http://fs.zilongame.com/",
     "legacy": {
       "id": "924",
       "sourcePath": "/game/cn/phong-than-trieu-hoan-su-924.html",
@@ -31534,7 +31562,7 @@
     "cover": "https://cdn.so1.asia/game/9c2eb1c83caced44ed36bb8f22e36da7f677b0c36fa67d0e7f7c01f3070dd280.webp",
     "trailer": "",
     "description": "Nắm trong tay trăm vạn hùng binh, xây hậu cung bạt ngàn mỹ nữ. Thiên hạ xưa nay anh hùng như quần long, nhưng bậc đế vương chỉ có một. Con đường của bạn từ tay trắng xây dựng cơ đồ, chiêu binh mãi mã, dự trữ lương thảo, thu nạp nhân tài. Công thành chiếm đất, dẹp yên chư hầu, lên ngôi cửu ngũ chí tôn. Bạn đã sẵn sàng để bước trên con đường đế vương chưa?",
-    "website": "",
+    "website": "https://congthanh.vgplay.vn",
     "legacy": {
       "id": "1241",
       "sourcePath": "/game/vn/cong-thanh-xung-de-mobile-1241.html",
@@ -31547,7 +31575,9 @@
       ],
       "releaseDate": "10/01/2019"
     },
-    "provisionalRating": 8.8
+    "provisionalRating": 8.8,
+    "android": "https://play.google.com/store/apps/details?id=congthanh.xungde.mobi.dev",
+    "ios": "https://itunes.apple.com/vn/app/id1415642383"
   },
   {
     "slug": "than-long-3q",
@@ -31814,7 +31844,7 @@
     "cover": "https://cdn.so1.asia/game/548b0f3ed9686ee4c4154d50722e7afa471059e01cac309ea667b797d4deccb2.webp",
     "trailer": "",
     "description": "Đại Chưởng Môn 2 là game thẻ tướng hội tụ đầy đủ các anh hùng xuất chúng trong tiểu thuyết Kim Dung, Cổ Long và nhiều bộ truyện nổi tiếng khác đến từ Hồng Kông.",
-    "website": "",
+    "website": "https://tcm.360game.vn",
     "legacy": {
       "id": "1254",
       "sourcePath": "/game/cn/dai-chuong-mon-2-1254.html",
@@ -32086,7 +32116,7 @@
     "cover": "https://cdn.so1.asia/game/b5c6e316e3b5e07f932331a790f09807996735e36258d9be38205f912f5eaf17.webp",
     "trailer": "",
     "description": "Thần Khúc Mobile - Là một game MMORPG nhập vai tu tiên đình đám với cốt truyên mới lạ, hấp dẫn. Sở hữu đồ họa 2.5D sắc sảo, gameplay độc đáo, cùng hàng loạt tính năng PK, giao dịch, cộng đồng.",
-    "website": "",
+    "website": "https://thankhuc.gamota.com/",
     "legacy": {
       "id": "1265",
       "sourcePath": "/game/vn/than-khuc-mobile-1265.html",
@@ -32231,7 +32261,7 @@
     "cover": "https://cdn.so1.asia/game/0a1946b46505ad9bd74dac268bf8a35e03bb2bc7202da11cae5ad0b0c7a8fc63.webp",
     "trailer": "https://www.youtube.com/embed/KWGK1LE9eLk",
     "description": "Là game bida online miễn phí, được bình chọn là game Bida Online hay nhất. Với cách chơi đơn giản bạn có thể chơi Bida (bida) mọi lúc, mọi nơi với chiếc điện thoại kết nối Internet.",
-    "website": "",
+    "website": "https://www.facebook.com/bidazp/",
     "legacy": {
       "id": "1272",
       "sourcePath": "/game/vn/bida-zingplay-1272.html",
@@ -32241,7 +32271,9 @@
         "https://cdn.so1.asia/game/screenshots/a72bb3ac905fef67c076501ee2acf047300783441b5a60dcc619cf40e0848c28.webp"
       ]
     },
-    "provisionalRating": 8.1
+    "provisionalRating": 8.1,
+    "android": "https://play.google.com/store/apps/details?id=game.bida.vng",
+    "ios": "https://apps.apple.com/vn/app/bida-zingplay/id1570746506"
   },
   {
     "slug": "jade-dynasty-mobile",
@@ -33728,7 +33760,7 @@
     "cover": "https://cdn.so1.asia/game/d5a7afd8aebeb60914e4c28418f8283d8c662b38f3b7c7438081d78303fda76c.webp",
     "trailer": "",
     "description": "OMG Ninja - Game đấu tướng chiến thuật cực hay!",
-    "website": "",
+    "website": "https://omgninja.vn/",
     "legacy": {
       "id": "1351",
       "sourcePath": "/game/vn/omg-ninja-1351.html",
@@ -34053,7 +34085,7 @@
     "cover": "https://cdn.so1.asia/game/1aea92d7005d84fa95b7a1d09df08155c603cf52dc0828cf7e126793e509ec48.webp",
     "trailer": "",
     "description": "Cung Đấu Mobile là thể loại game cung đấu sở hữu cách chơi mới lạ, độc đáo, lần đầu tiên xuất hiện tại Việt Nam. Bạn có thể không những vừa chơi game vừa đọc truyện, mà còn có thể tự xây dựng cốt truyện dựa trên việc quyết định việc chọn A hay B ở các tình huống xuất hiện trong game.",
-    "website": "",
+    "website": "https://cungdaumobile.vn",
     "legacy": {
       "id": "1369",
       "sourcePath": "/game/vn/cung-dau-mobile-1369.html",
@@ -35755,7 +35787,7 @@
     "cover": "https://cdn.so1.asia/game/662e8ccafab9389d83316419368adc34e6b28e7547d183c77c9b1f73d6cb6541.webp",
     "trailer": "https://www.youtube.com/embed/eSlqKHkf8ik",
     "description": "Trò chơi tái hiện những trận đại chiến khốc liệt của thế giới nhẫn giả cực sinh động thông qua các nhân vật quen thuộc. Với phong cách đồ họa 2D lôi cuốn từ nhân vật đến kĩ năng mang đậm dấu ấn của bộ truyện tranh nổi tiếng.",
-    "website": "",
+    "website": "https://daichiennhangia.vn/teaser",
     "legacy": {
       "id": "1468",
       "sourcePath": "/game/vn/dai-chien-nhan-gia-1468.html",
@@ -37904,7 +37936,7 @@
     "cover": "https://cdn.so1.asia/game/f062ace37088ad30f49122add816f0f37711c7468fdacd315fd1943299f9b588.webp",
     "trailer": "https://www.youtube.com/embed/7J5OB05qmb8",
     "description": "Fairy Tail: Power Awakens là tựa game chiến thuật theo lượt mới nhất lấy đề tài Fairy Tail được phát triển bởi 2 cái tên khủng là Babel Time và Tencent.",
-    "website": "",
+    "website": "https://ywlljx.qq.com/",
     "legacy": {
       "id": "1581",
       "sourcePath": "/game/cn/fairy-tail-power-awakens-1581.html",
@@ -38222,7 +38254,7 @@
     "cover": "https://cdn.so1.asia/game/f5b4bae7fab26f3e9c7be83488bc016962817b7a03c97c6a4fc0304602bcecf2.webp",
     "trailer": "https://www.youtube.com/embed/54DRUAa4P9c",
     "description": "Đảo Kho Báu – Bá Vương Thức Tỉnh là tựa game mobile đấu thẻ tướng 5vs5 kết hợp yếu tố chiến thuật được đội ngũ dev Việt phát triển dựa trên nguyên tác bộ anime/manga ăn khách One Piece của tác giả Oda Eiichiro, đưa người chơi về mới một thế giới đầy màu sắc, nơi những nhân vật trong truyện tranh được xây dựng một cách sống động.",
-    "website": "",
+    "website": "https://daokhobau.vn/",
     "legacy": {
       "id": "1596",
       "sourcePath": "/game/vn/dao-kho-bau-1596.html",
@@ -39963,7 +39995,7 @@
     "cover": "https://cdn.so1.asia/game/0ffe000b8134c00b368138f168eb247bf4d78445d2b93c7874644c84bb8ce8ed.webp",
     "trailer": "https://www.youtube.com/embed/ZjpdMr9Moq4",
     "description": "Game tái hiện những cuộc chiến kinh điển trong bộ phim cùng tên. Khi hòa mình vào game, các nhẫn giả phải lựa chọn 1 thể thuật. Song song vào đó, người chơi phải đi kết giao bằng hữu cùng xây dựng cho mình một làng lá mới. Và làng lá đó mang tên của chính mình.",
-    "website": "",
+    "website": "https://hoachianhhung.vn/home",
     "legacy": {
       "id": "1673",
       "sourcePath": "/game/h5/hoa-chi-anh-hung-mobile-1673.html",
@@ -40353,7 +40385,7 @@
     "cover": "https://cdn.so1.asia/game/175dfa7070fa62a41030698a0a07c53541eecb70ee8a0543d09dbe4f551f19cf.webp",
     "trailer": "https://www.youtube.com/embed/MQKG5UqYL_s",
     "description": "Bộ Lạc H5 có tên gọi gốc Phong Cuồng Tù Trưởng, đây là tựa game nhập vai đấu pet lấy chủ đề thời tiền sử hỗ trợ chơi đa nền tảng vốn rất thành công ở thị trường Trung Quốc giai đoạn năm 2019 – 2020.",
-    "website": "",
+    "website": "https://bolach5.com/landing/",
     "legacy": {
       "id": "1689",
       "sourcePath": "/game/h5/bo-lac-h5-1689.html",
@@ -40824,7 +40856,7 @@
     "cover": "https://cdn.so1.asia/game/e7cf0ec2fc4d812b683277037d6405c7b3e1a209b9a14524da0265acd9b6f936.webp",
     "trailer": "https://www.youtube.com/embed/JQRqOcUzky0",
     "description": "Đấu Trường Tam Quốc là tựa Game đầu tiên và duy nhất tại Việt Nam kết hợp giữa cờ nhân phẩm và Tam Quốc. Game cờ nhân phẩm đang là \"mốt\" chơi mới của game thủ hiện nay. Đã thế Game còn xây dựng dựa trên cốt truyện Tam Quốc với hàng trăm danh tướng huyền thoại như Lữ Bố, Quan Vũ, Điêu Thuyền, Triệu Vân, Tào Tháo, Lưu Bị,...",
-    "website": "",
+    "website": "http://dautruong3q.vn/",
     "legacy": {
       "id": "1710",
       "sourcePath": "/game/h5/dau-truong-tam-quoc-1710.html",
@@ -40837,7 +40869,8 @@
       ],
       "releaseDate": "16/09/2021"
     },
-    "provisionalRating": 8.3
+    "provisionalRating": 8.3,
+    "android": "https://play.google.com/store/apps/details?id=com.vtcmobile.qslm"
   },
   {
     "slug": "tang-kiem-mobile",
@@ -43508,7 +43541,7 @@
     "cover": "https://cdn.so1.asia/game/98b1978dc15539f4eb55b42e1621847d1ebe702f144d0381edb07a4b2b57eaa1.webp",
     "trailer": "https://www.youtube.com/embed/yxM1Pf2GDUo",
     "description": "Thiếu Niên Anh Hùng là 1 trong số ít các tựa game sở hữu đồ họa anime manga, đem phong cách tạo hình độc, lạ của dàn nhân vật nổi tiếng trong truyện Kim Dung bước ra đời thật. Từ Kiều Phong, Quách Tĩnh, Dương Quá, Lệnh Hồ Xung… tất cả đang cùng tụ hội trong giang hồ, viết ra những truyền kỳ mới.",
-    "website": "",
+    "website": "https://tnah.gamota.com/",
     "legacy": {
       "id": "1826",
       "sourcePath": "/game/vn/thieu-nien-anh-hung-1826.html",
@@ -43967,7 +44000,7 @@
     "cover": "https://cdn.so1.asia/game/be4e29141b60a5153e2db53782b294bb6f02e2014865d93c6004f40e95c241cf.webp",
     "trailer": "https://www.youtube.com/embed/S7KdlrT9eRU",
     "description": "Liên Minh Anh Hùng là tựa game AFK nhập vai lấy bối cảnh thần thoại Châu Âu với lối chơi sáng tạo cùng vô số thử thách độc đáo và phần thưởng hấp dẫn. Chiêu mộ anh hùng ngay để cùng khám phá thế giới sử thi đầy huyền bí, đoạt lấy danh vọng trong thuở hồng hoang, thần ma hỗn chiến.",
-    "website": "",
+    "website": "https://lienminhanhhung.ggames.vn/homepage",
     "legacy": {
       "id": "1845",
       "sourcePath": "/game/h5/lien-minh-anh-hung-1845.html",
@@ -45727,7 +45760,7 @@
     "cover": "https://cdn.so1.asia/game/aad62fb6da9bc1e035b888832e55b66ff1290ba70020f5506989085ce1936e2e.webp",
     "trailer": "https://www.youtube.com/embed/_rfSBhAPApE",
     "description": "Thức Tỉnh Thần Thú – Chiến trường thi đấu 8vs8 vô cùng mới lạ, được đầu tư và sở hữu đồ họa 3D siêu khủng với những hiệu ứng kỹ năng vô cùng mãn nhãn.",
-    "website": "",
+    "website": "https://thuctinhthanthu.vn",
     "legacy": {
       "id": "1921",
       "sourcePath": "/game/vn/thuc-tinh-than-thu-1921.html",
@@ -46732,7 +46765,7 @@
     "cover": "https://cdn.so1.asia/game/4581f778a0753ddc2af4e1c80bc31871b706be469a90f86548382061b24b99fb.webp",
     "trailer": "https://www.youtube.com/embed/z6-1gq59aQc",
     "description": "Thần Thú GO là một trò chơi giải đố và đối kháng dựa trên bộ sưu tập thần thú với hơn 1000 loài khác nhau. Người chơi sẽ tập hợp và kết hợp các loại thần thú để tạo thành đội hình tối ưu nhất, dựa trên tính chất của từng loại thần thú và khả năng khắc chế của các hệ thần thú. Trong trò chơi, còn xuất hiện bộ thần thú Nguyên Thủy, được coi là những thần thú mạnh nhất mọi thời đại với hiệu ứng kỹ năng đặc sắc. Chỉ có những người chơi tinh thông chiến thuật mới có thể chiến thắng trong Thần Thú GO.",
-    "website": "",
+    "website": "https://thanthugo.vn/",
     "legacy": {
       "id": "1969",
       "sourcePath": "/game/h5/than-thu-go-1969.html",
@@ -47824,7 +47857,9 @@
     "website": "https://www.newslg.vn/",
     "provisionalRating": 8.3,
     "featured": true,
-    "featuredAt": "2026-11-25T14:38:04+07:00"
+    "featuredAt": "2026-11-25T14:38:04+07:00",
+    "android": "https://play.google.com/store/apps/details?id=com.loulan.newslgvn",
+    "ios": "https://apps.apple.com/vn/app/tam-qu%E1%BB%91c-m%C6%B0u-%C4%91%E1%BB%8Bnh-thi%C3%AAn-h%E1%BA%A1/id6774105769"
   },
   {
     "slug": "warhammer-40000-dawn-of-war-iv",
@@ -47855,8 +47890,10 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj3IUOUjE8pCdgb6oGODAmSqdismi2cvnr3I7TOs5FyYpgLlFi2SZvmjYZU0xAwHcp9GqPw71vpF_NdAkUHlYZU0XZI80IumEA-V5Qla7WwT78t6KyH-LXQKZ8VHkOVFMw5NyYZM9k1DVDEVwnkD4MsHaWZAIKV48wxHifn4Dq1vAqVENQesysCGpk-iq0/s1600/cover-750.webp",
     "trailer": "",
     "description": "Game nhập vai mô phỏng quyền lực kết hợp thời trang cổ phong và xây dựng gia tộc, do MYE phát hành độc quyền tại Việt Nam. Mở Open Beta ngày 26/11/2026.",
-    "website": "https://migame.vn/",
-    "provisionalRating": 8.1
+    "website": "https://www.facebook.com/hknd.mye.vn",
+    "provisionalRating": 8.1,
+    "android": "https://play.google.com/store/apps/details?id=vn.migamejsc.tlph",
+    "ios": "https://apps.apple.com/vn/app/h%C3%A0o-kh%C3%AD-n%E1%BB%AF-%C4%91%E1%BA%BF/id6799810000"
   },
   {
     "slug": "hiep-khach-bao-khi-tro-lai",
@@ -47891,8 +47928,6 @@
     "description": "Chủ Công Cứu Thành VTC - Game thủ thành Tam Quốc kết hợp Roguelike, mỗi ván chỉ 5 phút định thắng thua, bản lĩnh và may mắn sẽ định đoạt kết quả, tựa game do VTC Game phát hành tại Việt Nam.",
     "website": "https://www.facebook.com/chucongcuuthanhvtc",
     "rating": 9.4,
-    "android": "https://www.facebook.com/chucongcuuthanhvtc",
-    "ios": "https://www.facebook.com/chucongcuuthanhvtc",
     "featured": true,
     "featuredAt": "2026-11-27T03:14:33.637Z",
     "featuredHours": 240,
@@ -48115,7 +48150,10 @@
     "seoTitle": "Petit Planet (Tinh Bố Cốc Địa) | 9Gate",
     "slug": "petit-planet",
     "trailer": "https://www.youtube.com/watch?v=DJWF4TCITrs",
-    "website": "https://planet.hoyoverse.com"
+    "website": "https://planet.hoyoverse.com",
+    "android": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet",
+    "ios": "https://apps.apple.com/us/app/petit-planet/id6776621908",
+    "pcDownload": "https://store.epicgames.com/p/petit-planet-5f821d"
   },
   {
     "category": "mobile",
@@ -48905,13 +48943,14 @@
     "cover": "https://i.postimg.cc/3wXQcLfc/muu-dinh-cover.webp",
     "trailer": "",
     "description": "Mưu Định Võ Lâm là game đấu tướng rảnh tay đề tài kiếm hiệp do VTC Mobile phát hành, quy tụ hơn 100 hiệp khách từ tiểu thuyết Kim Dung và Cổ Long, mở tải 14/12 và ra mắt chính thức 9h sáng 17/12/2026.",
-    "website": "https://www.facebook.com/muudinh.splay.vn",
+    "website": "https://muudinh.splay.vn/",
     "rating": 8.3,
     "android": "https://play.google.com/store/apps/details?id=com.vtcmobile.mn25",
     "addedAt": "2026-12-03T03:51:51.000Z",
     "seoTitle": "Mưu Định Võ Lâm - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Mưu Định Võ Lâm là game đấu tướng rảnh tay đề tài kiếm hiệp do VTC Mobile phát hành, quy tụ hơn 100 hiệp khách từ tiểu thuyết Kim Dung và Cổ Long, mở ",
-    "seoKeywords": "Mưu Định Võ Lâm, tải Mưu Định Võ Lâm, VTC Mobile, Thẻ tướng, Kiếm hiệp"
+    "seoKeywords": "Mưu Định Võ Lâm, tải Mưu Định Võ Lâm, VTC Mobile, Thẻ tướng, Kiếm hiệp",
+    "ios": "https://apps.apple.com/vn/app/m%C6%B0u-%C4%91%E1%BB%8Bnh-v%C3%B5-l%C3%A2m/id6803024451"
   },
   {
     "slug": "vo-lam-truyen-ky-evo",
@@ -48932,7 +48971,8 @@
     "addedAt": "2026-12-03T03:51:51.000Z",
     "seoTitle": "Võ Lâm Truyền Kỳ EVO - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Võ Lâm Truyền Kỳ EVO là MMORPG kiếm hiệp 3D thế hệ mới của VNGGames với 6 môn phái, đồ họa engine mới, giao dịch tự do và linh thú trợ chiến, mở Beta ",
-    "seoKeywords": "Võ Lâm Truyền Kỳ EVO, tải Võ Lâm Truyền Kỳ EVO, VNGGames, MMORPG, Kiếm hiệp"
+    "seoKeywords": "Võ Lâm Truyền Kỳ EVO, tải Võ Lâm Truyền Kỳ EVO, VNGGames, MMORPG, Kiếm hiệp",
+    "android": "https://vltkevo.onelink.me/VuZB/z6m9cyse"
   },
   {
     "slug": "dai-chien-hai-quan",
@@ -49051,7 +49091,8 @@
     "slug": "idle-berserker",
     "trailer": "",
     "website": "https://facebook.com/IdleBerserkerFuntapVN",
-    "rating": 8.2
+    "rating": 8.2,
+    "ios": "https://apps.apple.com/vn/app/idle-berserker-funtap-vn/id6827027777"
   },
   {
     "addedAt": "2026-12-04T17:08:00+07:00",
@@ -49094,7 +49135,8 @@
     "seoTitle": "Mỹ Nhân Quyết - Tải game, cập nhật, review | 9Gate",
     "slug": "my-nhan-quyet",
     "website": "https://www.facebook.com/profile.php?id=61584072298474",
-    "rating": 8.6
+    "rating": 8.6,
+    "android": "https://play.google.com/store/apps/details?id=com.jhrm.vn.gp"
   },
   {
     "addedAt": "2026-12-07T09:30:00+07:00",
@@ -49112,7 +49154,7 @@
     "seoKeywords": "Fire Emblem: Fortune's Weave, tải Fire Emblem Fortune's Weave, Nintendo, Chiến thuật, Nhập vai",
     "seoTitle": "Fire Emblem: Fortune's Weave - Tải game, cập nhật, review | 9Gate",
     "slug": "fire-emblem-fortunes-weave",
-    "website": "https://nintendo.com/us/store/products/fire-emblem-fortunes-weave-bundle-game-plus-expansion-pass-switch-2",
+    "website": "https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/",
     "rating": 8.3
   },
   {
@@ -49241,7 +49283,8 @@
     "seoTitle": "ANANTA - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "ANANTA là game RPG thế giới mở đô thị miễn phí do Naked Rain Studio phát triển, NetEase Games phát hành toàn cầu và VNGGames phát hành độc quyền tại V",
     "seoKeywords": "ANANTA, tải ANANTA, VNGGames, NetEase Games, Nhập vai, Thế giới mở, Hành động",
-    "addedAt": "2026-12-08"
+    "addedAt": "2026-12-08",
+    "pcDownload": "https://store.steampowered.com/app/4814120/ANANTA/"
   },
   {
     "slug": "task-bar-and-dragons",
@@ -51295,7 +51338,6 @@
     "cover": "https://i.postimg.cc/L4wJCrwc/kof-legacy-cover.webp",
     "icon": "https://i.postimg.cc/c12v9VP0/kof-legacy-icon.webp",
     "trailer": "",
-    "website": "https://play.google.com/store/apps/details?id=com.kof98hd.gp",
     "android": "https://play.google.com/store/apps/details?id=com.kof98hd.gp",
     "ios": "",
     "rating": 8.7,
