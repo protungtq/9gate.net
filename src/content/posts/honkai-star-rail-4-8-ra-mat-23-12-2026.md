@@ -1,12 +1,15 @@
 ---
 title: "Honkai: Star Rail 4.8 ra mắt 23/12, tặng Astra Yao 5 sao"
 description: "Honkai: Star Rail bản 4.8 Traveler from the Film Reel ra mắt 23/12/2026, collab Zenless Zone Zero với Ellen, Astra Yao miễn phí và rerun Robin, Aventurine."
+updated: 2026-12-23T10:31:51+07:00
 date: 2026-12-12T10:38:12+07:00
 image: "https://i.postimg.cc/PqGCpnvH/honkai-star-rail-cover.webp"
 game: honkai-star-rail
 type: "Cập nhật"
 tags: ["Honkai: Star Rail", "tải game Honkai: Star Rail", "cập nhật Honkai: Star Rail 4.8", HoYoverse, Zenless Zone Zero, game nhập vai]
 ---
+
+Honkai: Star Rail 4.8 dự kiến mở server khoảng **10:00 ngày 23/12/2026 theo giờ Việt Nam**, sau bảo trì từ 05:00. Tài khoản Trailblaze Level 4 trở lên trước bảo trì nhận **300 Stellar Jade** qua thư trong game. Đăng nhập sau cập nhật, người chơi nhận miễn phí **Astra Yao 5 sao giới hạn** kèm nguyên liệu nâng tới cấp 60, thời hạn nhận kéo dài tới hết bản 5.0.
 
 **Honkai: Star Rail** bản 4.8 "Traveler from the Film Reel" chính thức ra mắt ngày 23/12/2026 trên PC, PS5, iOS và Android. Điểm nhấn lớn nhất là màn collab với Zenless Zone Zero: Ellen và Astra Yao rời New Eridu tới Planarcadia, còn người chơi đăng nhập trong bản 4.8 sẽ nhận miễn phí Astra Yao 5 sao giới hạn kèm nguyên liệu nâng cấp.
 
