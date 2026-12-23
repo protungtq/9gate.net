@@ -51653,5 +51653,22 @@
     "seoKeywords": "Team Buddies, Team Buddies Chiến thuật hành động, Team Buddies PC, Team Buddies Kaeru Interactive, trailer Team Buddies",
     "rating": 7.8,
     "addedAt": "2026-12-23"
+  },
+  {
+    "category": "pc",
+    "cover": "https://i.postimg.cc/KjxgmWGp/crossfire-cover.webp",
+    "description": "CROSSFIRE (Đột Kích) là game bắn súng góc nhìn thứ nhất lâu đời của Smilegate trên PC, nổi tiếng với các chế độ đấu đội, đặt bom và zombie, đồng thời là bộ môn esports lớn tại Việt Nam qua giải CFVL và quốc tế tại Esports World Cup.",
+    "genre": "Bắn súng FPS",
+    "icon": "https://i.postimg.cc/4yshX0fD/crossfire-icon.webp",
+    "name": "CROSSFIRE",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "Smilegate",
+    "rating": 8.6,
+    "seoTitle": "Tải game CROSSFIRE PC - Bắn súng FPS",
+    "slug": "crossfire",
+    "trailer": "",
+    "website": "https://esportsworldcup.com/en/competitions/2027/crossfire"
   }
 ]
