@@ -59,3 +59,5 @@ Hiện game chỉ công bố cho PC Windows qua Steam, chơi đơn.
 
 **Có tiếng Việt không?**
 Chưa. Game hỗ trợ 11 ngôn ngữ gồm tiếng Anh, tiếng Nhật, tiếng Pháp, tiếng Ý, tiếng Đức, tiếng Tây Ban Nha, tiếng Bồ Đào Nha (Brazil), tiếng Nga, tiếng Hàn và tiếng Trung phồn thể/giản thể.
+
+Anh em muốn xem thêm góc nhìn khác có thể đọc [bài cảm nhận TASK BAR & DRAGONS trên Game8](https://game8.info/task-bar-and-dragons-game-idle-tren-taskbar/) và [hướng dẫn chơi TASK BAR & DRAGONS trên Game Thủ Việt](https://gamethuviet.com/p/task-bar-and-dragons-early-access-steam-mien-phi/).

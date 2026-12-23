@@ -34310,22 +34310,34 @@
   {
     "slug": "dau-truong-chan-ly-mobile",
     "name": "Đấu Trường Chân Lý Mobile",
-    "publisher": "VNG",
-    "genre": "Chiến thuật",
-    "platforms": [],
+    "publisher": "Riot Games, VNG",
+    "genre": "Chiến thuật tự động",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
     "category": "mobile",
-    "icon": "https://cdn.so1.asia/game/c10d991dc3af02eb08eaca80399d5db91499e06ee28e3b849c8ee8c931c8f369.webp",
-    "cover": "https://cdn.so1.asia/game/02ca71ae0f0f2d41c2d9d7d2f08b7aa7a3803900a000579b0f6c28bde6e549fe.webp",
+    "icon": "https://i.postimg.cc/DzJ3jyT0/dtcl-icon.webp",
+    "cover": "https://i.postimg.cc/8znVmfq7/dtcl-cover.webp",
     "trailer": "",
-    "description": "Đấu Trường Chân Lý (ĐTCL) là một trò chơi chiến thuật theo vòng đấu, nơi bạn sẽ đối đầu với 7 người chơi khác, xây dựng một đội hình mạnh mẽ nhất để chiến đấu với nhau.",
-    "website": "",
+    "description": "Đấu Trường Chân Lý (Teamfight Tactics) là game chiến thuật tự động của Riot Games, bản di động Việt Nam do VNG phát hành. Tám người chơi cùng xây dựng đội hình từ bể tướng chung, ghép hệ tộc và trang bị rồi để các tướng tự giao tranh theo vòng. Mùa 19 Prismatic Tour mang chủ đề lễ hội âm nhạc với 94 tướng, cơ chế mở khóa tướng và các ban nhạc như K/DA, Pentakill, Heartsteel, True Damage, Ionic Spark.",
+    "website": "https://teamfighttactics.leagueoflegends.com/en-au/news/game-updates/teamfight-tactics-patch-19-2/",
     "legacy": {
       "id": "1383",
       "sourcePath": "/game/vn/dau-truong-chan-ly-mobile-1383.html",
       "screenshots": [],
       "releaseDate": "19/03/2020"
     },
-    "provisionalRating": 9.2
+    "provisionalRating": 9.2,
+    "addedAt": "2026-12-23",
+    "android": "https://play.google.com/store/apps/details?id=com.riotgames.league.teamfighttacticsvn",
+    "ios": "",
+    "pcDownload": "",
+    "rating": 9.2,
+    "seoDescription": "Đấu Trường Chân Lý Mobile: game chiến thuật tự động của Riot Games, VNG phát hành tại Việt Nam, mùa 19 Prismatic Tour trên Android, iOS và PC.",
+    "seoKeywords": "Đấu Trường Chân Lý, tải game Đấu Trường Chân Lý, ĐTCL 19.2b, Jinx ĐTCL, Teamfight Tactics, game chiến thuật tự động",
+    "seoTitle": "Tải game Đấu Trường Chân Lý Mobile Android, iOS, PC - Chiến thuật tự động"
   },
   {
     "slug": "audition-x",
@@ -48093,10 +48105,10 @@
   },
   {
     "category": "mobile",
-    "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhH2C24Tjw9hI5YfFUOlsLmkvtquoH0ygAG1-frCIlTJPyHue9WYYIUiLq1gNw8vyo2ilboZNO-VlU9pyI5CzuNcS5kGAYin6YPGTAB5gnmXn0IYUy_ZA3WX7BREET2J8notB5_WgQ6zgehqMAYP4hrfhfyXKSLJF-kJUA9e8jiZUUcG2MmmhHAeBaDRSE/s1600/silver-palace-cover.webp",
-    "description": "Silver Palace (tên Trung Quốc: Bạch Ngân Chi Thành) là game nhập vai hành động thế giới mở kết hợp trinh thám do Silver Studio phát triển và Elementa phát hành, ra mắt toàn cầu ngày 14/12/2026 trên PC, PlayStation 5, iOS và Android. Người chơi vào vai một thám tử trở về thành phố Silvernia thời Victoria sau 3 năm để điều tra cái chết của em mình, với các cơ chế phá án như khám nghiệm hiện trường, thẩm vấn và tái hiện chứng cứ, cùng chiến đấu hành động thời gian thực và đổi nhân vật. Game miễn phí, chạy trên Unreal Engine 5, đã có hơn 15 triệu lượt đăng ký trước toàn cầu.",
+    "cover": "https://i.postimg.cc/P5FkQv03/silver-palace-cover.webp",
+    "description": "Silver Palace (tên Trung Quốc: Bạch Ngân Chi Thành) là game nhập vai hành động thế giới mở kết hợp trinh thám do Silver Studio phát triển và Elementa phát hành, ra mắt toàn cầu ngày 14/12/2026 trên PC, PlayStation 5, iOS và Android. Người chơi vào vai một thám tử trở về thành phố Silvernia thời Victoria sau 3 năm để điều tra cái chết của em mình, với các cơ chế phá án như khám nghiệm hiện trường, thẩm vấn và tái hiện chứng cứ, cùng chiến đấu hành động thời gian thực và đổi nhân vật. Game miễn phí, chạy trên Unreal Engine 5, đã có hơn 35 triệu lượt đăng ký trước toàn cầu.",
     "genre": "Nhập vai, Hành động",
-    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb2PSScYmhNetNtIZOZFwjZC_t0g1ALvnmGfn6rRZun5D1gq-virv_RwxAAN5b0MyFb6vjfGSxHBeFY0LOa5zKVIOj461_2J-E2qdlukQqOXCs-PCHRwUISbN8nDF9HjL8306msZV6YAi8WFgnq2pqZL9MxArptXbhQ1OZSJK3Z4G-asNUGWVUUCxUpCk/s1600/silver-palace-icon.webp",
+    "icon": "https://i.postimg.cc/wjbdQRnP/silver-palace-icon.webp",
     "name": "Silver Palace",
     "platforms": [
       "PC",
@@ -48108,7 +48120,7 @@
     "rating": 8.7,
     "seoDescription": "Silver Palace (Bạch Ngân Chi Thành) — game nhập vai hành động thế giới mở kết hợp trinh thám, ra mắt toàn cầu 14/12/2026 trên PC, PS5, iOS và Android.",
     "seoKeywords": "Silver Palace, Bạch Ngân Chi Thành, tải Silver Palace, tải game Silver Palace, game nhập vai, Elementa",
-    "seoTitle": "Silver Palace (Bạch Ngân Chi Thành) | 9Gate",
+    "seoTitle": "Tải game Silver Palace PC, PS5, iOS, Android - Nhập vai hành động",
     "slug": "silver-palace",
     "trailer": "https://www.youtube.com/watch?v=HdbINn5ciIs",
     "website": "https://silverpalace.elementagames.com"
@@ -49638,14 +49650,14 @@
       "Xbox Series X|S"
     ],
     "category": "pc",
-    "icon": "https://i.ibb.co/JRByNbYf/the-witcher-iv-icon-v3.webp",
-    "cover": "https://i.ibb.co/KcXHNzbt/the-witcher-iv-cover-v3.webp",
+    "icon": "https://i.postimg.cc/52kMSQZj/witcher-iv-icon.webp",
+    "cover": "https://i.postimg.cc/cL5NBtVs/witcher-iv-cover.webp",
     "trailer": "https://www.youtube.com/watch?v=9m71sMCwWFU",
-    "description": "The Witcher IV là RPG thế giới mở chơi đơn của CD PROJEKT RED, mở đầu saga mới với Ciri làm nhân vật chính trên con đường witcher chuyên nghiệp. Khi Conjunction of the Spheres quay trở lại, người chơi khám phá Kovir và Cintra, đối mặt Aurelia Vanderhoff do Lady Gaga thủ vai. Game dự kiến ra mắt năm 2028 trên PlayStation 5, Xbox Series X|S và PC.",
-    "website": "https://www.thewitcher.com/en/witcher4",
-    "seoTitle": "The Witcher IV - Tải game, cập nhật, review | 9Gate",
-    "seoDescription": "The Witcher IV: RPG thế giới mở của CD PROJEKT RED, Ciri làm nhân vật chính, Lady Gaga đóng Aurelia, ra mắt 2028 trên PS5, Xbox Series X|S và PC.",
-    "seoKeywords": "The Witcher IV, tải game The Witcher IV, The Witcher IV CD PROJEKT RED, Lady Gaga The Witcher IV, RPG thế giới mở, The Witcher 4",
+    "description": "The Witcher IV là RPG thế giới mở chơi đơn của CD PROJEKT RED, mở đầu saga mới với Ciri làm nhân vật chính trên con đường witcher chuyên nghiệp. Khi Conjunction of the Spheres quay trở lại, người chơi khám phá Kovir lạnh giá và Cintra quê hương của Ciri theo cấu trúc phi tuyến, hai mạch truyện đan xen và bổ trợ nhau thay vì theo thứ tự cố định. Game dự kiến ra mắt năm 2028 trên PlayStation 5, Xbox Series X|S và PC.",
+    "website": "https://www.thewitcher.com/us/en/witcher4",
+    "seoTitle": "Tải game The Witcher IV PC, PlayStation 5, Xbox Series X|S - RPG thế giới mở",
+    "seoDescription": "The Witcher IV: RPG thế giới mở của CD PROJEKT RED, Ciri làm nhân vật chính, mạch truyện Cintra và Kovir phi tuyến, ra mắt 2028 trên PS5, Xbox Series X|S và PC.",
+    "seoKeywords": "The Witcher IV, tải game The Witcher IV, The Witcher IV CD PROJEKT RED, Cintra Kovir, RPG thế giới mở, The Witcher 4",
     "rating": 8.4,
     "addedAt": "2026-12-11"
   },
@@ -51670,5 +51682,42 @@
     "slug": "crossfire",
     "trailer": "",
     "website": "https://esportsworldcup.com/en/competitions/2027/crossfire"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://i.postimg.cc/jSjbf43y/overgeared-hero-vng-cover.webp",
+    "description": "Overgeared Hero VNG: Merge RPG là game roguelike RPG đồ họa pixel do 5minlab hợp tác cùng VNG phát triển cho thị trường Việt Nam, VNGGames phát hành trên Android và iOS. Người chơi thu thập và ghép trang bị, xếp đồ vào balo để kích hoạt cộng hưởng rồi để anh hùng tự động chiến đấu, kèm PvP Đấu Trường, boss bang hội và Tháp Thử Thách. Game mở đăng ký trước và dự kiến ra mắt 15/1/2027.",
+    "genre": "Roguelike RPG",
+    "icon": "https://i.postimg.cc/bwvhn9Vg/overgeared-hero-vng-icon.webp",
+    "name": "Overgeared Hero VNG",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "publisher": "VNGGames",
+    "rating": 8.2,
+    "seoTitle": "Tải game Overgeared Hero VNG Android, iOS - Roguelike RPG",
+    "slug": "overgeared-hero-vng",
+    "trailer": "",
+    "website": "https://apps.apple.com/vn/app/overgeared-hero-vng-merge-rpg/id6819177802"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://i.postimg.cc/htGBm1Zy/ragnarok-m-eternal-love-2-cover.webp",
+    "description": "Ragnarok M: Eternal Love 2 là MMORPG thế giới mở do XD Network (B-Cat Studio) phát triển cùng Gravity, phần tiếp theo của Ragnarok M: Eternal Love. Game đưa người chơi trở lại Midgard liền mạch với Prontera, Morroc, Payon, hệ nghề kinh điển cùng Monk, raid tổ đội, đấu 6v6 và GvG trên Android, iOS và PC. Đợt CBT2 giới hạn tại Trung Quốc diễn ra 23/12/2026-13/1/2027, lịch phát hành chính thức chưa công bố.",
+    "genre": "MMORPG",
+    "icon": "https://i.postimg.cc/XYD0kBts/ragnarok-m-eternal-love-2-icon.webp",
+    "name": "Ragnarok M: Eternal Love 2",
+    "platforms": [
+      "Android",
+      "iOS",
+      "PC"
+    ],
+    "publisher": "XD Network",
+    "rating": 8.9,
+    "seoTitle": "Tải game Ragnarok M: Eternal Love 2 Android, iOS, PC - MMORPG",
+    "slug": "ragnarok-m-eternal-love-2",
+    "trailer": "",
+    "website": "https://www.taptap.cn/app/737471"
   }
 ]
