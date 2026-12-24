@@ -51921,5 +51921,61 @@
     "slug": "arknights-endfield",
     "trailer": "",
     "website": "https://endfield.gryphline.com"
+  },
+  {
+    "slug": "gunbow",
+    "name": "GunBow",
+    "publisher": "Gigantic Online",
+    "genre": "Bắn súng tọa độ",
+    "platforms": [
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/brXFJ23F/gunbow-icon.webp",
+    "cover": "https://i.postimg.cc/7hvQ6TmX/gunbow-cover.webp",
+    "trailer": "",
+    "description": "GunBow của Gigantic Online đã có trên App Store Việt Nam từ 15/12/2026, miễn phí với lối bắn tọa độ parabol, đấu PvP và săn boss.",
+    "website": "",
+    "rating": 8.1,
+    "seoTitle": "Tải game GunBow iOS - Bắn súng tọa độ",
+    "addedAt": "2026-12-24",
+    "ios": "https://apps.apple.com/vn/app/gunbow/id6753980463"
+  },
+  {
+    "slug": "minecraft-dungeons",
+    "name": "Minecraft Dungeons",
+    "publisher": "Mojang",
+    "genre": "Nhập vai hành động",
+    "platforms": [
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/rsSZtFPf/minecraft-dungeons-icon.webp",
+    "cover": "https://i.postimg.cc/2ypX6B2K/minecraft-dungeons-cover.webp",
+    "trailer": "",
+    "description": "Minecraft Dungeons của Mojang đã lên App Store ngày 16/12/2026 giá 6,99 USD, gồm game gốc và toàn bộ 6 DLC, yêu cầu iOS 18.",
+    "website": "",
+    "rating": 8.8,
+    "seoTitle": "Tải game Minecraft Dungeons iOS - Nhập vai hành động",
+    "addedAt": "2026-12-24",
+    "ios": "https://apps.apple.com/us/app/minecraft-dungeons/id6841177668"
+  },
+  {
+    "slug": "tu-tien-giay",
+    "name": "Tu Tiên Giấy",
+    "publisher": "",
+    "genre": "MMORPG tiên hiệp",
+    "platforms": [
+      "PC, Mobile"
+    ],
+    "category": "pc",
+    "icon": "https://i.postimg.cc/FzjCJsBC/tu-tien-giay-icon.webp",
+    "cover": "https://i.postimg.cc/NF1CrfzN/tu-tien-giay-cover.webp",
+    "trailer": "",
+    "description": "Tu Tiên Giấy là MMORPG tiên hiệp đồ họa cắt giấy chơi trên trình duyệt PC và mobile, đang hoàn thiện để chuẩn bị thử nghiệm mở rộng.",
+    "website": "https://tutiengiay.com/",
+    "rating": 7.9,
+    "seoTitle": "Tải game Tu Tiên Giấy PC, Mobile - MMORPG tiên hiệp",
+    "addedAt": "2026-12-24"
   }
 ]
