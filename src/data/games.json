@@ -51877,5 +51877,49 @@
     "rating": 8.7,
     "description": "The Legend of Zelda: Ocarina of Time là bản remake từ đầu của kinh điển Nintendo 64 năm 1998, do Nintendo phát hành độc quyền trên Switch 2 ngày 5/11/2026. Người chơi vào vai Link du hành thời gian, giải đố hầm ngục và dùng sáo ocarina để cứu Hyrule.",
     "seoTitle": "Tải game The Legend of Zelda: Ocarina of Time Nintendo Switch 2 - Phiêu lưu hành động"
+  },
+  {
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/prBZ0tTV/persona-4-revival-cover.webp",
+    "description": "Persona 4 Revival là bản làm lại toàn diện của Persona 4 Golden do Atlus P-Studio phát triển và SEGA phát hành. Người chơi trở lại thị trấn Inaba, điều tra kênh truyền hình lúc nửa đêm Midnight Channel, kết bạn, dung hợp Persona và chiến đấu với Shadow bằng hệ thống đồ họa, giao diện cùng chiến đấu được nâng cấp. Game ra mắt 18/2/2027 trên PS5, Xbox Series X|S, PC và Game Pass, bản Nintendo Switch 2 ngày 20/5/2027.",
+    "genre": "JRPG",
+    "icon": "https://i.postimg.cc/Wz7n9P34/persona-4-revival-icon.webp",
+    "name": "Persona 4 Revival",
+    "pcDownload": "https://store.steampowered.com/app/2963950/Persona_4_Revival/",
+    "platforms": [
+      "PlayStation 5",
+      "Xbox Series X|S",
+      "PC",
+      "Nintendo Switch 2"
+    ],
+    "publisher": "SEGA",
+    "rating": 9.1,
+    "seoTitle": "Tải game Persona 4 Revival PlayStation 5, Xbox Series X|S, PC, Nintendo Switch 2 - JRPG",
+    "slug": "persona-4-revival",
+    "trailer": "https://www.youtube.com/watch?v=ixPT-6WDw6c",
+    "website": "https://asia.sega.com/p4r/en/"
+  },
+  {
+    "android": "https://play.google.com/store/apps/details?id=com.gryphline.endfield.gp",
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/7hNVBy6h/arknights-endfield-cover.webp",
+    "description": "Arknights: Endfield là game RPG chiến thuật thời gian thực 3D của Hypergryph, do GRYPHLINE phát hành trên PC, PlayStation 5, Android và iOS. Người chơi vào vai Endministrator trên hành tinh Talos-II, dẫn dắt đội operator chiến đấu, khám phá vùng đất mới và xây dựng nhà máy AIC tự động. Phiên bản 2.0 dự kiến ra mắt đầu năm 2027 với vùng Gypsosia, Rhodes Island trở lại và nhiều chế độ chơi mới.",
+    "genre": "RPG chiến thuật",
+    "icon": "https://i.postimg.cc/J0QqTWnD/arknights-endfield-icon.webp",
+    "ios": "https://apps.apple.com/us/app/arknights-endfield/id6752642477",
+    "name": "Arknights: Endfield",
+    "pcDownload": "https://store.steampowered.com/app/4732690/Arknights_Endfield/",
+    "platforms": [
+      "PC",
+      "PlayStation 5",
+      "Android",
+      "iOS"
+    ],
+    "publisher": "GRYPHLINE",
+    "rating": 8.7,
+    "seoTitle": "Tải game Arknights: Endfield PC, PlayStation 5, Android, iOS - RPG chiến thuật",
+    "slug": "arknights-endfield",
+    "trailer": "",
+    "website": "https://endfield.gryphline.com"
   }
 ]
