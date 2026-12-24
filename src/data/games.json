@@ -51977,5 +51977,61 @@
     "rating": 7.9,
     "seoTitle": "Tải game Tu Tiên Giấy PC, Mobile - MMORPG tiên hiệp",
     "addedAt": "2026-12-24"
+  },
+  {
+    "addedAt": "2026-12-25",
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/GhYyq9wz/desert-series-mmo-cover.webp",
+    "description": "Desert Series MMO là dự án MMO mới thuộc dòng Desert của Pearl Abyss, được CEO Heo Jin-young xác nhận ngày 22/12/2026 là đã bắt đầu lên kế hoạch toàn diện. Tên gọi hiện tại chỉ là tên nội bộ, game dùng BlackSpace Engine và chưa công bố tên chính thức, nền tảng, trailer hay ngày ra mắt. Đây là dự án riêng, không phải DokeV hay Plan 8, và chưa được xác nhận là phần tiếp theo của Crimson Desert hoặc Black Desert.",
+    "genre": "MMO",
+    "icon": "https://i.postimg.cc/L6f1NhKC/desert-series-mmo-icon.webp",
+    "name": "Desert Series MMO",
+    "platforms": [
+      "Chưa công bố"
+    ],
+    "publisher": "Pearl Abyss",
+    "rating": 7.4,
+    "seoTitle": "Tải game Desert Series MMO (nền tảng chưa công bố) - MMO",
+    "slug": "desert-series-mmo",
+    "trailer": "",
+    "website": "https://www.pearlabyss.com"
+  },
+  {
+    "addedAt": "2026-12-25",
+    "android": "https://play.google.com/store/apps/details?id=com.roblox.drifters",
+    "category": "mobile",
+    "cover": "https://i.postimg.cc/65RvYTJb/drifters-nightmare-survival-cover.webp",
+    "description": "Drifters: Nightmare Survival là game bắn súng extraction kinh dị co-op PvPvE của Roblox Corporation trên Android. Người chơi vào Paleview săn ác mộng, nhặt loot, chế tạo trang bị và phải rút lui sống sót, vì chết sẽ mất loot cùng loadout.",
+    "genre": "Bắn súng extraction kinh dị",
+    "icon": "https://i.postimg.cc/RVfHXq58/drifters-nightmare-survival-icon.webp",
+    "name": "Drifters: Nightmare Survival",
+    "platforms": [
+      "Android"
+    ],
+    "publisher": "Roblox Corporation",
+    "rating": 8.4,
+    "seoTitle": "Tải game Drifters: Nightmare Survival Android - Bắn súng extraction kinh dị",
+    "slug": "drifters-nightmare-survival",
+    "trailer": "",
+    "website": ""
+  },
+  {
+    "addedAt": "2026-12-25",
+    "category": "pc-console",
+    "cover": "https://i.postimg.cc/wTJm038C/sea-of-stars-cover.webp",
+    "description": "Sea of Stars là game nhập vai theo lượt của Sabotage Studio, lấy cảm hứng từ JRPG kinh điển thập niên 90. Hai Chiến binh Hạ chí kết hợp sức mạnh mặt trời và mặt trăng tạo Eclipse Magic chống lại tạo vật của pháp sư Fleshmancer. Game giành giải Best Independent Game tại The Game Awards 2023, hỗ trợ co-op tại chỗ tối đa 3 người, bản Sunset Edition kèm DLC Throes of the Watchmaker.",
+    "genre": "Nhập vai theo lượt",
+    "icon": "https://i.postimg.cc/YqgWbjBH/sea-of-stars-icon.webp",
+    "name": "Sea of Stars",
+    "pcDownload": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "Sabotage Studio",
+    "rating": 8.9,
+    "seoTitle": "Tải game Sea of Stars PC - Nhập vai theo lượt",
+    "slug": "sea-of-stars",
+    "trailer": "",
+    "website": "https://seaofstarsgame.co"
   }
 ]
