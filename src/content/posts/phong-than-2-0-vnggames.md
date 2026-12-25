@@ -10,6 +10,10 @@ tags: ["Phong Thần 2.0", "tải game Phong Thần 2.0", "VNGGames", "Kingsoft"
 
 Phong Thần 2.0 đã chính thức lộ diện tại Việt Nam. Đây là game PC mới của Kingsoft, do VNGGames phát hành độc quyền, mở chương tiếp theo cho vũ trụ Tam Giới gắn với nhiều thế hệ game thủ suốt hơn 20 năm.
 
+
+- **Tải trước:** 04/01/2027
+- **Alpha Test:** 06–12/01/2027, kèm Đua TOP Công Lực và nạp hoàn trả đến 200% Xu Khóa
+
 ## Thông tin nhanh
 
 - **Tên game:** Phong Thần 2.0
