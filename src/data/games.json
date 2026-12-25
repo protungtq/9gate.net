@@ -675,7 +675,8 @@
     "rating": 8.4,
     "seoTitle": "Clair Obscur: Expedition 33 | 9Gate",
     "seoDescription": "Tải Clair Obscur: Expedition 33 – RPG theo lượt của Kepler Interactive: hành trình phá vỡ vòng lặp của Paintress trên PC, PS5 và Xbox đầy ám ảnh.",
-    "seoKeywords": "Clair Obscur: Expedition 33, tải Clair Obscur: Expedition 33, Clair Obscur: Expedition 33 Kepler Interactive, game RPG theo lượt, game nhập vai PC, game PS5, tải game Expedition 33"
+    "seoKeywords": "Clair Obscur: Expedition 33, tải Clair Obscur: Expedition 33, Clair Obscur: Expedition 33 Kepler Interactive, game RPG theo lượt, game nhập vai PC, game PS5, tải game Expedition 33",
+    "pcDownload": "https://store.steampowered.com/app/1903340/"
   },
   {
     "slug": "hollow-knight-silksong",
@@ -698,7 +699,9 @@
     "seoDescription": "Tải Hollow Knight: Silksong – game Metroidvania của Team Cherry: đồng hành cùng Hornet khám phá vương quốc Pharloom trên PC, PlayStation, Xbox, Switch.",
     "seoKeywords": "Hollow Knight: Silksong, tải Hollow Knight: Silksong, Hollow Knight: Silksong Team Cherry, game Metroidvania, game phiêu lưu 2D, game Switch, tải game Silksong",
     "featured": true,
-    "featuredAt": "2026-10-31"
+    "featuredAt": "2026-10-31",
+    "pcDownload": "https://store.steampowered.com/app/1030300/",
+    "website": "https://hollowknightsilksong.com/"
   },
   {
     "slug": "hades-ii",
@@ -719,7 +722,8 @@
     "rating": 8,
     "seoTitle": "Hades II | 9Gate",
     "seoDescription": "Hades II - game hành động roguelike thần thoại Hy Lạp của Supergiant Games trên PC. Vào vai Melinoë, dùng phép thuật và ân huệ thần linh để đối đầu Chronos",
-    "seoKeywords": "hades ii, tải hades ii, hades ii pc, hades 2, game roguelike, game hành động, game thần thoại hy lạp, supergiant games"
+    "seoKeywords": "hades ii, tải hades ii, hades ii pc, hades 2, game roguelike, game hành động, game thần thoại hy lạp, supergiant games",
+    "pcDownload": "https://store.steampowered.com/app/1145350/"
   },
   {
     "slug": "split-fiction",
@@ -739,7 +743,8 @@
     "rating": 8.6,
     "seoTitle": "Split Fiction | 9Gate",
     "seoDescription": "Split Fiction - game phiêu lưu co-op 2 người chơi của Hazelight Studios trên PC, PS5, Xbox. Nhảy qua lại giữa thế giới sci-fi và giả tưởng đầy sáng tạo",
-    "seoKeywords": "split fiction, tải split fiction, split fiction pc, game co-op 2 người, game chơi 2 người, hazelight, game phiêu lưu hành động"
+    "seoKeywords": "split fiction, tải split fiction, split fiction pc, game co-op 2 người, game chơi 2 người, hazelight, game phiêu lưu hành động",
+    "pcDownload": "https://store.steampowered.com/app/2001120/"
   },
   {
     "slug": "monster-hunter-wilds",
@@ -761,7 +766,9 @@
     "seoDescription": "Monster Hunter Wilds - game săn quái vật của Capcom trên PC, PS5, Xbox. Khám phá Forbidden Lands, săn quái khổng lồ, rèn vũ khí và co-op tới 4 người",
     "seoKeywords": "monster hunter wilds, tải monster hunter wilds, monster hunter wilds pc, game săn quái vật, game săn quái, capcom, game co-op, mh wilds",
     "featured": true,
-    "featuredAt": "2026-11-02"
+    "featuredAt": "2026-11-02",
+    "pcDownload": "https://store.steampowered.com/app/2246340/",
+    "website": "https://www.monsterhunter.com/wilds/"
   },
   {
     "slug": "kingdom-come-deliverance-ii",
@@ -781,7 +788,8 @@
     "rating": 7.6,
     "seoTitle": "Kingdom Come: Deliverance II | 9Gate",
     "seoDescription": "Kingdom Come: Deliverance II - game nhập vai thế giới mở trung cổ chân thực của Warhorse Studios trên PC, PS5, Xbox. Tiếp tục hành trình của Henry tại Bohemia",
-    "seoKeywords": "kingdom come deliverance ii, tải kingdom come deliverance 2, kcd2 pc, game nhập vai trung cổ, game thế giới mở, warhorse studios, game rpg"
+    "seoKeywords": "kingdom come deliverance ii, tải kingdom come deliverance 2, kcd2 pc, game nhập vai trung cổ, game thế giới mở, warhorse studios, game rpg",
+    "pcDownload": "https://store.steampowered.com/app/1771300/"
   },
   {
     "slug": "elden-ring-nightreign",
@@ -803,7 +811,8 @@
     "seoDescription": "Elden Ring Nightreign - game hành động co-op 3 người của FromSoftware trên PC, PS5, Xbox. Sinh tồn 3 ngày đêm ở Limveld và đối đầu Chúa Tể Bóng Đêm",
     "seoKeywords": "elden ring nightreign, tải elden ring nightreign, nightreign pc, elden ring co-op, game co-op 3 người, fromsoftware, game souls like",
     "featured": true,
-    "featuredAt": "2026-11-01"
+    "featuredAt": "2026-11-01",
+    "pcDownload": "https://store.steampowered.com/app/2622380/"
   },
   {
     "slug": "battlefield-6",
@@ -823,7 +832,8 @@
     "rating": 7,
     "seoTitle": "Battlefield 6 | 9Gate",
     "seoDescription": "Battlefield 6 - game bắn súng FPS chiến trường hiện đại quy mô lớn của DICE và EA trên PC, PS5, Xbox. Phá hủy môi trường, xe cộ và những trận đánh hoành tráng",
-    "seoKeywords": "battlefield 6, tải battlefield 6, battlefield 6 pc, bf6, game bắn súng fps, game chiến tranh hiện đại, dice, ea"
+    "seoKeywords": "battlefield 6, tải battlefield 6, battlefield 6 pc, bf6, game bắn súng fps, game chiến tranh hiện đại, dice, ea",
+    "pcDownload": "https://store.steampowered.com/app/2807960/"
   },
   {
     "slug": "doom-the-dark-ages",
@@ -843,7 +853,8 @@
     "rating": 7.1,
     "seoTitle": "DOOM: The Dark Ages | 9Gate",
     "seoDescription": "DOOM: The Dark Ages - game bắn súng FPS tiền truyện của id Software trên PC, PS5, Xbox. Doom Slayer thời trung cổ, khiên cưa, cưỡi rồng và đồ sát địa ngục",
-    "seoKeywords": "doom the dark ages, tải doom the dark ages, doom dark ages pc, game bắn súng fps, doom slayer, id software, game doom"
+    "seoKeywords": "doom the dark ages, tải doom the dark ages, doom dark ages pc, game bắn súng fps, doom slayer, id software, game doom",
+    "pcDownload": "https://store.steampowered.com/app/3017860/"
   },
   {
     "slug": "crimson-desert",
@@ -865,7 +876,9 @@
     "seoDescription": "Crimson Desert - game hành động thế giới mở của Pearl Abyss trên PC, PS5, Xbox. Theo chân lính đánh thuê Kliff khám phá lục địa Pywel với đồ họa ấn tượng",
     "seoKeywords": "crimson desert, tải crimson desert, crimson desert pc, game thế giới mở, game hành động phiêu lưu, pearl abyss, game nhập vai",
     "featured": true,
-    "featuredAt": "2026-11-03"
+    "featuredAt": "2026-11-03",
+    "pcDownload": "https://store.steampowered.com/app/3321460/",
+    "website": "https://crimsondesert.pearlabyss.com"
   },
   {
     "slug": "audition",
@@ -1014,7 +1027,8 @@
     "cover": "https://cdn.so1.asia/game/8ae938387f797b4dc816b64cc272466df861e38fd3ccd00e3262178832625e82.webp",
     "trailer": "https://www.youtube.com/watch?v=HdzIwQhYABQ",
     "description": "Death Stranding 2: On the Beach là game hành động phiêu lưu thế giới mở của Kojima Productions, nơi Sam Porter Bridges nối mạng Chiral Network qua nước Úc, đối mặt Timefall, động đất, bão cát và những sinh vật siêu nhiên.",
-    "provisionalRating": 8.2
+    "provisionalRating": 8.2,
+    "website": "https://www.playstation.com/en-us/games/death-stranding-2/"
   },
   {
     "slug": "lien-quan-mobile",
@@ -1111,7 +1125,8 @@
     "cover": "https://cdn.so1.asia/game/a37a43bc0a3fb14c8e669ef22a9dc353622307e6d90177a47ac0ccc67d2edfa7.webp",
     "trailer": "https://www.youtube.com/watch?v=tgOEnEpARP4",
     "description": "Transformers: Eternal War là game chiến thuật idle RPG trên di động do Wanda Cinemas Games phát triển cùng Hasbro, nơi Autobot và Decepticon gác lại thù xưa để cùng chống lại Chaos Legion.",
-    "provisionalRating": 8.4
+    "provisionalRating": 8.4,
+    "website": "https://transformerseternalwar.com/"
   },
   {
     "slug": "mong-canh-tam-quoc",
@@ -1143,7 +1158,8 @@
     "cover": "https://cdn.so1.asia/game/8235ae98d0b7b49ed8388bd7ba5051b972aebfec0a847e51b7cc0bd7c0f34219.webp",
     "trailer": "https://www.youtube.com/watch?v=ECn6DsMSvvo",
     "description": "Game bắn súng RPG khoa học viễn tưởng của SHIFT UP, do Level Infinite phát hành toàn cầu: chỉ huy các chiến binh Nikke chiến đấu chống lại Rapture để giành lại mặt đất cho nhân loại; chơi trên PC, iOS và Android, hơn 45 triệu lượt tải.",
-    "provisionalRating": 9.2
+    "provisionalRating": 9.2,
+    "website": "https://nikke-en.com"
   },
   {
     "slug": "gunny-mobi",
@@ -1188,7 +1204,8 @@
     "cover": "https://cdn.so1.asia/game/8c30402a6c8f8140b561e1bb5f0f203d2a46eb4ac77f211ec962114fa6d20263.webp",
     "trailer": "",
     "description": "Nền tảng vũ trụ ảo lớn nhất cho phép người chơi sáng tạo và chơi hàng triệu trò chơi.",
-    "provisionalRating": 7.5
+    "provisionalRating": 7.5,
+    "website": "https://www.roblox.com"
   },
   {
     "slug": "tam-quoc-tu-thoi-ca",
@@ -1270,7 +1287,10 @@
         "https://i.postimg.cc/ht5NxH96/9gate-7134830d7fa1db25bac45d.jpg"
       ]
     },
-    "provisionalRating": 8.3
+    "provisionalRating": 8.3,
+    "android": "https://sj.qq.com/appdetail/com.tencent.tmgp.sgame",
+    "ios": "https://apps.apple.com/cn/app/%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80/id989673964",
+    "website": "http://pvp.qq.com"
   },
   {
     "slug": "legends-of-glory",
@@ -1302,7 +1322,9 @@
     },
     "seoTitle": "Legends Of Glory - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Legends Of Glory là game thuộc thể loại MOBA lấy đề tài Tây Du với cơ chế chiến đấu 5vs5 như các tựa game MOBA thông thường.",
-    "seoKeywords": "Legends Of Glory, tải Legends Of Glory, Nước Ngoài, MOBA"
+    "seoKeywords": "Legends Of Glory, tải Legends Of Glory, Nước Ngoài, MOBA",
+    "android": "https://play.google.com/store/apps/details?id=com.n2pg.log",
+    "website": "https://logm.gamehollywood.com"
   },
   {
     "slug": "dau-pha-thuong-khung-mobile",
@@ -1331,7 +1353,8 @@
       ]
     },
     "trailerType": "gameplay",
-    "provisionalRating": 8.9
+    "provisionalRating": 8.9,
+    "website": "https://dp.qq.com/"
   },
   {
     "slug": "dot-kich-vtc-online",
@@ -1447,7 +1470,10 @@
         "https://i.postimg.cc/Z5p6FN3b/9gate-e379f989a8e82feda2ff81.jpg"
       ]
     },
-    "provisionalRating": 8.9
+    "provisionalRating": 8.9,
+    "android": "https://play.google.com/store/apps/details?id=com.cyberstep.getampedx",
+    "ios": "https://itunes.apple.com/us/app/getamped-mobile/id1121909182?mt=8",
+    "website": "http://corp.cyberstep.com/getamped_mobile"
   },
   {
     "slug": "thien-than-truyen",
@@ -1563,7 +1589,10 @@
       ]
     },
     "trailerType": "gameplay",
-    "provisionalRating": 7
+    "provisionalRating": 7,
+    "android": "https://sj.qq.com/appdetail/com.tencent.tmgp.aligames.sgzhxdl",
+    "ios": "https://apps.apple.com/cn/app/%E4%B8%89%E5%9B%BD%E5%BF%97%E5%B9%BB%E6%83%B3%E5%A4%A7%E9%99%86/id1458466767",
+    "website": "https://sgzhx.lingxigames.com/"
   },
   {
     "slug": "gopet",
@@ -1619,7 +1648,10 @@
         "https://i.postimg.cc/mDxqpCpQ/9gate-f650e36f7c9469052eac7b.jpg"
       ]
     },
-    "provisionalRating": 7.3
+    "provisionalRating": 7.3,
+    "android": "https://play.google.com/store/apps/details?id=com.x980.ts4thd",
+    "ios": "https://itunes.apple.com/hk/app/id1008554641",
+    "website": "http://ts4.980app.com"
   },
   {
     "slug": "ba-dao-tam-quoc",
@@ -1677,7 +1709,8 @@
         "https://i.postimg.cc/bY18PNQZ/9gate-5726e440125bcb99d94636.jpg"
       ]
     },
-    "provisionalRating": 9.2
+    "provisionalRating": 9.2,
+    "website": "http://ldxy.163.com/"
   },
   {
     "slug": "i-am-naruto",
@@ -2052,7 +2085,8 @@
         "https://i.postimg.cc/0QqW0xr4/9gate-8f1598266a3dd7a2342229.jpg"
       ]
     },
-    "provisionalRating": 9
+    "provisionalRating": 9,
+    "website": "http://qnm.163.com"
   },
   {
     "slug": "mong-giang-ho",
@@ -2112,7 +2146,8 @@
       ]
     },
     "trailerType": "gameplay",
-    "provisionalRating": 8.7
+    "provisionalRating": 8.7,
+    "website": "https://dmbj.youzu.com/"
   },
   {
     "slug": "minh-chau-tam-quoc",
@@ -2437,7 +2472,9 @@
         "https://i.postimg.cc/zD7tKsNc/9gate-af28bf741833ab8d6db060.jpg"
       ]
     },
-    "provisionalRating": 8.7
+    "provisionalRating": 8.7,
+    "ios": "https://apps.apple.com/cn/app/%E6%88%90%E5%90%89%E6%80%9D%E6%B1%97%E6%89%8B%E6%9C%BA%E7%89%88/id1169868638?platform=ipad",
+    "website": "https://h.70yx.com/"
   },
   {
     "slug": "thuan-thien-kiem",
@@ -2494,7 +2531,9 @@
         "https://i.postimg.cc/XYmDX9Ww/9gate-42e16668d374c17ba79a4d.jpg"
       ]
     },
-    "provisionalRating": 9
+    "provisionalRating": 9,
+    "ios": "https://apps.apple.com/cn/app/%E4%B9%B1%E6%96%97%E8%A5%BF%E6%B8%B82/id895745892",
+    "website": "http://ldxy.163.com/"
   },
   {
     "slug": "huyen-thoai-dota",
@@ -2888,7 +2927,8 @@
         "https://i.postimg.cc/W1hH2XQB/9gate-bec3193a8b63699db81b3c.jpg"
       ]
     },
-    "provisionalRating": 8.6
+    "provisionalRating": 8.6,
+    "website": "http://mynhan.playcomet.com/home"
   },
   {
     "slug": "than-thu-dai-chien",
@@ -2982,7 +3022,8 @@
         "https://i.postimg.cc/90ky1tJX/9gate-8a3f6bfe4434ad230ca639.jpg"
       ]
     },
-    "provisionalRating": 8.9
+    "provisionalRating": 8.9,
+    "website": "https://tgsw.chujian.com/"
   },
   {
     "slug": "thoi-khong-trieu-hoan",
@@ -3011,7 +3052,9 @@
         "https://i.postimg.cc/C1Hvvtq8/9gate-fbe73c031ebd5e07a7f549.jpg"
       ]
     },
-    "provisionalRating": 8.4
+    "provisionalRating": 8.4,
+    "ios": "https://apps.apple.com/cn/app/id1022610807",
+    "website": "https://moba.yh.cn/"
   },
   {
     "slug": "pk-dai-chien",
@@ -3239,7 +3282,8 @@
       ]
     },
     "trailerType": "gameplay",
-    "provisionalRating": 8.2
+    "provisionalRating": 8.2,
+    "website": "http://www.eomoba.com"
   },
   {
     "slug": "manga-go",
@@ -6666,7 +6710,8 @@
       ],
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 8
+    "provisionalRating": 8,
+    "website": "http://bbct.mobi/"
   },
   {
     "slug": "ta-la-dai-anh-hung",
@@ -9784,7 +9829,9 @@
       ],
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 8.6
+    "provisionalRating": 8.6,
+    "android": "https://play.google.com/store/apps/details?id=com.gamevil.darknessreborn2.android.google.global.normal",
+    "ios": "https://itunes.apple.com/app/id914058799?mt=8&ign-mpt=uo%3D4"
   },
   {
     "slug": "hiep-chi-dao",
@@ -10083,7 +10130,8 @@
       ],
       "releaseDate": "17/11/2014"
     },
-    "provisionalRating": 8
+    "provisionalRating": 8,
+    "website": "http://huyenthoaininja.com"
   },
   {
     "slug": "world-of-tanks-blitz",
@@ -18656,7 +18704,9 @@
       ],
       "releaseDate": "21/09/2016"
     },
-    "provisionalRating": 7.5
+    "provisionalRating": 7.5,
+    "ios": "https://apps.apple.com/cn/app/id1042545880",
+    "website": "https://cfm.qq.com/"
   },
   {
     "slug": "ba-dao-chi-mong",
@@ -19250,7 +19300,8 @@
       "releaseDate": "07/04/2016",
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 8.8
+    "provisionalRating": 8.8,
+    "android": "https://play.google.com/store/apps/details?id=com.gmt.ythien"
   },
   {
     "slug": "tam-quoc-3q",
@@ -22451,7 +22502,8 @@
       "releaseDate": "16/02/2017",
       "status": "Đang hoạt động"
     },
-    "provisionalRating": 8.4
+    "provisionalRating": 8.4,
+    "pcDownload": "https://store.steampowered.com/app/3689540/"
   },
   {
     "slug": "ba-vuong-tam-quoc",
@@ -24567,7 +24619,8 @@
       "releaseDate": "11/05/2017",
       "status": "Đang thử nghiệm"
     },
-    "provisionalRating": 7.2
+    "provisionalRating": 7.2,
+    "website": "http://fs.zilongame.com/"
   },
   {
     "slug": "ngu-hanh-thien",
@@ -26385,7 +26438,8 @@
       ],
       "releaseDate": "01/06/2017"
     },
-    "provisionalRating": 7.5
+    "provisionalRating": 7.5,
+    "ios": "https://apps.apple.com/cn/app/%E6%94%BE%E5%BC%80%E9%82%A3%E4%B8%89%E5%9B%BD2-%E6%B5%B7%E9%87%8F%E7%A6%8F%E5%88%A9%E9%87%8D%E7%A3%85%E6%9D%A5%E8%A2%AD/id1175991050"
   },
   {
     "slug": "tien-hiep-truyen-ky",
@@ -27046,7 +27100,8 @@
       ],
       "releaseDate": "19/11/2014"
     },
-    "provisionalRating": 8.2
+    "provisionalRating": 8.2,
+    "ios": "https://apps.apple.com/be/app/vainglory/id671464704"
   },
   {
     "slug": "thieu-nien-tay-du",
@@ -28663,7 +28718,8 @@
         "https://cdn.so1.asia/game/screenshots/f3fd63d6d364a6893a0dfb8ec3d835b4034b41542a8f529db49749dbdf52d48a.webp"
       ]
     },
-    "provisionalRating": 9
+    "provisionalRating": 9,
+    "website": "https://longzhu.qq.com/"
   },
   {
     "slug": "gardius-empire",
@@ -28909,7 +28965,9 @@
       ],
       "releaseDate": "24/05/2018"
     },
-    "provisionalRating": 8
+    "provisionalRating": 8,
+    "ios": "https://apps.apple.com/cn/app/%E8%88%AA%E6%B5%B7%E7%8E%8B-%E7%87%83%E7%83%A7%E6%84%8F%E5%BF%97-%E6%AD%A3%E7%89%88%E6%8E%88%E6%9D%83/id1434047150",
+    "website": "https://op.nebulajoy.com/"
   },
   {
     "slug": "mu-origin-2",
@@ -37423,7 +37481,8 @@
       ],
       "releaseDate": "23/12/2020"
     },
-    "provisionalRating": 9.2
+    "provisionalRating": 9.2,
+    "website": "http://tgsw2.chujian.com/"
   },
   {
     "slug": "vo-lam-truyen-ky-1-mobile",
@@ -37866,7 +37925,8 @@
       ],
       "releaseDate": "06/01/2021"
     },
-    "provisionalRating": 7.1
+    "provisionalRating": 7.1,
+    "website": "https://shanhai.qq.com/"
   },
   {
     "slug": "lam-nguyet-truyen-ky-2",
@@ -37943,7 +38003,8 @@
       ],
       "releaseDate": "19/01/2021"
     },
-    "provisionalRating": 8.2
+    "provisionalRating": 8.2,
+    "website": "https://ywlljx.qq.com/"
   },
   {
     "slug": "arcana-tactics",
@@ -39155,7 +39216,9 @@
       ],
       "releaseDate": "22/04/2021"
     },
-    "provisionalRating": 8.7
+    "provisionalRating": 8.7,
+    "ios": "https://apps.apple.com/cn/app/%E8%88%AA%E6%B5%B7%E7%8E%8B%E7%83%AD%E8%A1%80%E8%88%AA%E7%BA%BF-%E6%AD%A3%E7%89%88%E6%8E%88%E6%9D%83/id1512093373",
+    "website": "https://op.nvsgames.cn/"
   },
   {
     "slug": "pham-nhan-mobile",
@@ -40309,7 +40372,8 @@
       ],
       "releaseDate": "25/06/2021"
     },
-    "provisionalRating": 7.1
+    "provisionalRating": 7.1,
+    "ios": "https://apps.apple.com/cn/app/%E6%A2%A6%E5%B9%BB%E6%96%B0%E8%AF%9B%E4%BB%99/id1503319491"
   },
   {
     "slug": "giang-ho-ngu-tuyet",
@@ -42938,7 +43002,8 @@
       ],
       "releaseDate": "03/03/2022"
     },
-    "provisionalRating": 7.3
+    "provisionalRating": 7.3,
+    "website": "https://blr3.nebulajoy.com/"
   },
   {
     "slug": "sieu-than-3q",
@@ -47820,7 +47885,8 @@
     "cover": "https://cdn.so1.asia/game/dc6d8aab751aff2751dea04d94fa278407977b7c25aa9bddcd7caef1bd4451c7.webp",
     "trailer": "https://www.youtube.com/watch?v=rz1B4B2yBZY",
     "description": "Game hành động thế giới mở của Rockstar Games, lấy bối cảnh bang Leonida và thành phố Vice City. Ra mắt 19/11/2026 trên PS5 và Xbox Series X|S, đạt 99 điểm Metacritic và 3,79 tỷ USD doanh số bán lẻ ngày đầu tiên.",
-    "provisionalRating": 7.9
+    "provisionalRating": 7.9,
+    "website": "https://www.rockstargames.com/VI"
   },
   {
     "slug": "gothic-3-classic",
@@ -47838,7 +47904,8 @@
     "cover": "https://i.postimg.cc/Vv6bFtBg/gothic3-cover.webp",
     "trailer": "https://www.youtube.com/watch?v=LqnfudVwoHI",
     "description": "RPG thế giới mở huyền thoại của Piranha Bytes lần đầu lên console: Myrtana chìm trong chiến tranh giữa orc, quân nổi dậy và hội Hashishin, số phận đại lục nằm trong tay anh hùng Vô Danh. Ra mắt 24/11/2026 trên PS5, PS4, Xbox One và Xbox Series X|S, tích hợp Community Patch 1.75.",
-    "provisionalRating": 8.3
+    "provisionalRating": 8.3,
+    "website": "https://gothic3classic.thqnordic.com/"
   },
   {
     "slug": "tam-quoc-muu-dinh-thien-ha",
@@ -47873,7 +47940,9 @@
     "cover": "https://i.postimg.cc/02GDdPqR/dow4-thumb-750.webp",
     "trailer": "https://www.youtube.com/watch?v=YVmXDMM48zg",
     "description": "Game chiến thuật thời gian thực trở lại cội nguồn dòng Dawn of War: 4 phe, 4 chiến dịch với hơn 70 nhiệm vụ trên hành tinh Kronus. Do KING Art Games phát triển, Deep Silver phát hành, ra mắt 3/12/2026 trên PC (Steam).",
-    "provisionalRating": 8.7
+    "provisionalRating": 8.7,
+    "pcDownload": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/",
+    "website": "https://dawnofwar4.com/"
   },
   {
     "slug": "hao-khi-nu-de",
@@ -47969,7 +48038,9 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNdw9nLdFplJIubaXdWJhJ3RwXUGf3XkrwKp7GHMEYqTIDtvBa8ANXMizCd3zkhfdL-IIo9kadV_iZm9mst__JF0Nx-iz-wWXC60zC4yUL1ekHcGN0N0xdVkDyWTQGH8WjVmn90K3fQQFq4W_4NkNAMXlaY3e5n7oZQFrlilow6mSvoddEJXV2jJFp2rg/s1600/warhammer-40000-space-marine-2-cover.webp",
     "trailer": "https://www.youtube.com/watch?v=5RlbrV641WA",
     "description": "Hành động bắn súng góc nhìn thứ ba trong vũ trụ Warhammer 40,000: vào vai Space Marine Titus chiến đấu chống bầy Tyranid và lực lượng Chaos, với chiến dịch co-op 3 người, chế độ PvE Operations và PvP Eternal War.",
-    "rating": 8.7
+    "rating": 8.7,
+    "pcDownload": "https://store.steampowered.com/app/2183900/",
+    "website": "https://www.focus-entmt.com/en/games/warhammer-40000-space-marine-2"
   },
   {
     "slug": "hitman-world-of-assassination",
@@ -47992,7 +48063,8 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyUjqa2is06gBQu9FD97G4z5W699AC7sxHWH9Weku3syt4NuFrnfwKZUB_jv6a3oL09h36msFJGBEm-G8ajOZVhg0wMgjFHVsDttf69SsPg9QWiBqTxk1laaO94AhFz3QnawoTL2uBDuMl7-WXe6A0KN03sKroXxZH1_B7SBtmidqKz69wM55dySip2qM/s1600/hitman-world-of-assassination-cover.webp",
     "trailer": "https://www.youtube.com/watch?v=ry9UrFINN8I",
     "description": "HITMAN World of Assassination gộp ba phần HITMAN thành một gói duy nhất, đưa Agent 47 đi ám sát khắp thế giới trong những màn chơi sandbox tự do, cùng chế độ Freelancer và các nhiệm vụ Elusive Target giới hạn thời gian.",
-    "rating": 8.7
+    "rating": 8.7,
+    "website": "https://www.hitman.com/"
   },
   {
     "slug": "rayman-legends-retold",
@@ -48010,7 +48082,8 @@
     "cover": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtplgqvbr5SHn7iWkft7edWyEdJ0VDfdIT_JKNb-Quu-FB6OU7rrhucp2nsbP-7T4bRFSOmS1bMmJrB1M2zUz1lx6o9pohBwMSopco8eZdULLzEzr78Iynbp6Qc__SUcaHXDP0h4nmTnX1NBethaoUaqwRciQD6jlfBokkStDXTn_mHXX3zYAzdAEmtvE/s1600/rayman-legends-retold-trailer-cot-truyen-ra-mat-3-12-2026-inline.webp",
     "trailer": "https://www.youtube.com/watch?v=hXLrSLQVv9w",
     "description": "Bản làm lại của Rayman Legends (2013) với đồ họa 3D hoàn toàn mới, cốt truyện mới có lồng tiếng đầy đủ và vùng đất thứ sáu chưa từng xuất hiện.",
-    "rating": 8.4
+    "rating": 8.4,
+    "website": "https://www.raymanlegendsretold.com/"
   },
   {
     "slug": "auto-chess-souls",
@@ -48045,7 +48118,8 @@
     "publisher": "Square Enix",
     "rating": 8.4,
     "slug": "dragon-quest-monsters-the-withered-world",
-    "trailer": "https://www.youtube.com/watch?v=GqoZZ-DcEtQ"
+    "trailer": "https://www.youtube.com/watch?v=GqoZZ-DcEtQ",
+    "pcDownload": "https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/"
   },
   {
     "category": "pc",
@@ -48060,7 +48134,8 @@
     "publisher": "Team Cherry",
     "rating": 8.2,
     "slug": "the-botanist-and-the-translator",
-    "trailer": "https://www.youtube.com/watch?v=Fm7T-5VE8jg"
+    "trailer": "https://www.youtube.com/watch?v=Fm7T-5VE8jg",
+    "pcDownload": "https://store.steampowered.com/app/5571450/The_Botanist_and_the_Translator/"
   },
   {
     "category": "pc",
@@ -48075,7 +48150,8 @@
     "publisher": "Team Cherry",
     "rating": 8,
     "slug": "radio-rain",
-    "trailer": "https://www.youtube.com/watch?v=X_5kv6wkU7Q"
+    "trailer": "https://www.youtube.com/watch?v=X_5kv6wkU7Q",
+    "pcDownload": "https://store.steampowered.com/app/4960150/Radio_Rain/"
   },
   {
     "category": "pc",
@@ -48090,7 +48166,8 @@
     "publisher": "Team Cherry",
     "rating": 8.1,
     "slug": "blokkan-secret-of-the-walking-city",
-    "trailer": "https://www.youtube.com/watch?v=p7JgTRSHzjQ"
+    "trailer": "https://www.youtube.com/watch?v=p7JgTRSHzjQ",
+    "pcDownload": "https://store.steampowered.com/app/5571470/Blokkan_Secret_of_the_Walking_City/"
   },
   {
     "category": "pc",
@@ -48105,7 +48182,8 @@
     ],
     "publisher": "G-MODE",
     "rating": 7.9,
-    "slug": "the-streamer-s-alt-account-labyrinth"
+    "slug": "the-streamer-s-alt-account-labyrinth",
+    "pcDownload": "https://store.steampowered.com/app/4078190/The_Streamers_Alt_Account_Labyrinth/"
   },
   {
     "category": "pc",
@@ -48141,7 +48219,11 @@
     "seoKeywords": "Petit Planet, Tinh Bố Cốc Địa, tải Petit Planet, tải game Petit Planet, game mô phỏng, HoYoverse",
     "seoTitle": "Petit Planet (Tinh Bố Cốc Địa) | 9Gate",
     "slug": "petit-planet",
-    "trailer": "https://www.youtube.com/watch?v=DJWF4TCITrs"
+    "trailer": "https://www.youtube.com/watch?v=DJWF4TCITrs",
+    "android": "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet",
+    "ios": "https://apps.apple.com/us/app/petit-planet/id6776621908",
+    "pcDownload": "https://store.epicgames.com/p/petit-planet-5f821d",
+    "website": "https://planet.hoyoverse.com"
   },
   {
     "category": "mobile",
@@ -48206,7 +48288,10 @@
     "seoKeywords": "The Hidden Ones, Dị Nhân Chi Hạ, tải The Hidden Ones, tải game The Hidden Ones, game đối kháng, Tencent",
     "seoTitle": "The Hidden Ones (Dị Nhân Chi Hạ) | 9Gate",
     "slug": "the-hidden-ones",
-    "trailer": "https://www.youtube.com/watch?v=jkq88Hl1YOw"
+    "trailer": "https://www.youtube.com/watch?v=jkq88Hl1YOw",
+    "ios": "https://apps.apple.com/cn/app/id6754126913",
+    "pcDownload": "https://store.steampowered.com/app/3345210/The_Hidden_Ones/",
+    "website": "https://playthehiddenones.com"
   },
   {
     "category": "mobile",
@@ -48225,7 +48310,9 @@
     "seoKeywords": "Don't Starve: Newhome, Cơ Khốn Hoang Dã, tải Don't Starve Newhome, game sinh tồn, Tencent",
     "seoTitle": "Don't Starve: Newhome (Cơ Khốn Hoang Dã) | 9Gate",
     "slug": "don-t-starve-newhome",
-    "trailer": ""
+    "trailer": "",
+    "ios": "https://apps.apple.com/cn/app/%E9%A5%A5%E5%9B%B0%E8%8D%92%E9%87%8E/id6479747214",
+    "website": "https://jihuang.qq.com/"
   },
   {
     "category": "mobile",
@@ -48244,7 +48331,9 @@
     "seoKeywords": "Fortune Farm, Tài Phú Nông Trường, tải Fortune Farm, tải game Fortune Farm, game mô phỏng, Lương Điền Vạn Khoảnh",
     "seoTitle": "Fortune Farm (Tài Phú Nông Trường) | 9Gate",
     "slug": "fortune-farm",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://www.taptap.cn/app/985573",
+    "website": "https://www.taptap.cn/app/985573"
   },
   {
     "category": "mobile",
@@ -48264,7 +48353,9 @@
     "seoKeywords": "Honkai: Nexus Anima, Băng Hoại: Nhân Duyên Tinh Linh, tải Honkai: Nexus Anima, tải game Honkai: Nexus Anima, game nhập vai, HoYoverse",
     "seoTitle": "Honkai: Nexus Anima (Băng Hoại: Nhân Duyên Tinh Linh) | 9Gate",
     "slug": "honkai-nexus-anima",
-    "trailer": "https://www.youtube.com/watch?v=RyWxkcQzAec"
+    "trailer": "https://www.youtube.com/watch?v=RyWxkcQzAec",
+    "android": "https://www.taptap.cn/app/753921",
+    "website": "https://hna.hoyoverse.com/"
   },
   {
     "category": "mobile",
@@ -48283,7 +48374,10 @@
     "seoKeywords": "Rakshasa Street: Return of the King, Trấn Hồn Nhai: Vương Giả Quy Lai, tải Rakshasa Street, tải game Rakshasa Street, game nhập vai, Thượng Hải Du Bích Diệu",
     "seoTitle": "Rakshasa Street: Return of the King (Trấn Hồn Nhai: Vương Giả Quy Lai) | 9Gate",
     "slug": "rakshasa-street-return-of-the-king",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://www.taptap.cn/app/792753",
+    "ios": "https://apps.apple.com/cn/app/id6805339748",
+    "website": "https://zhjwzgl.com/"
   },
   {
     "android": "https://www.taptap.cn/app/1006693",
@@ -48324,7 +48418,10 @@
     "seoKeywords": "Transformers: New Era, Biến Hình Kim Cương: Tân Kỷ Nguyên, tải Transformers: New Era, tải game Transformers: New Era, game chiến thuật, Wanda Cinemas Games",
     "seoTitle": "Transformers: New Era (Biến Hình Kim Cương: Tân Kỷ Nguyên) | 9Gate",
     "slug": "transformers-new-era",
-    "trailer": "https://www.youtube.com/watch?v=tgOEnEpARP4"
+    "trailer": "https://www.youtube.com/watch?v=tgOEnEpARP4",
+    "android": "https://www.taptap.cn/app/901325",
+    "ios": "https://apps.apple.com/cn/app/id6769632040",
+    "website": "https://transformerseternalwar.com/"
   },
   {
     "category": "mobile",
@@ -48343,7 +48440,9 @@
     "seoKeywords": "Under the Fog Sea, Vụ Hải Chi Hạ, Beneath the Misty Sea, tải Under the Fog Sea, tải game Under the Fog Sea, game sinh tồn, NetEase",
     "seoTitle": "Under the Fog Sea (Vụ Hải Chi Hạ) | 9Gate",
     "slug": "under-the-fog-sea",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://www.taptap.cn/app/894881",
+    "website": "https://www.taptap.cn/app/894881"
   },
   {
     "category": "pc-console",
@@ -48363,7 +48462,9 @@
     "seoKeywords": "The Eminence in Shadow: Phantom Echoes, tải The Eminence in Shadow: Phantom Echoes, tải game The Eminence in Shadow: Phantom Echoes, game hành động, NIS America",
     "seoTitle": "The Eminence in Shadow: Phantom Echoes | 9Gate",
     "slug": "the-eminence-in-shadow-phantom-echoes",
-    "trailer": "https://www.youtube.com/watch?v=dKYMMUQgzjU"
+    "trailer": "https://www.youtube.com/watch?v=dKYMMUQgzjU",
+    "pcDownload": "https://store.steampowered.com/app/4900380/The_Eminence_in_Shadow_Phantom_Echoes/",
+    "website": "https://www.nisamerica.com/eminence-in-shadow-phantom-echoes"
   },
   {
     "category": "pc",
@@ -48401,7 +48502,8 @@
     "seoKeywords": "Deathwake, tải Deathwake, tải game Deathwake, game Soulslike, Stormbird Games",
     "seoTitle": "Deathwake | 9Gate",
     "slug": "deathwake",
-    "trailer": ""
+    "trailer": "",
+    "pcDownload": "https://store.steampowered.com/app/5573010/Deathwake/"
   },
   {
     "category": "mobile",
@@ -48421,7 +48523,11 @@
     "seoKeywords": "Solo Leveling: ARISE, tải Solo Leveling: ARISE, tải game Solo Leveling: ARISE, game hành động, Netmarble",
     "seoTitle": "Solo Leveling: ARISE | 9Gate",
     "slug": "solo-leveling-arise",
-    "trailer": "https://www.youtube.com/watch?v=UC3PRfI6Yls"
+    "trailer": "https://www.youtube.com/watch?v=UC3PRfI6Yls",
+    "android": "https://play.google.com/store/apps/details?id=com.netmarble.sololv",
+    "ios": "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277",
+    "pcDownload": "https://sololeveling.netmarble.com/en/pcplay",
+    "website": "https://sololeveling.netmarble.com/en"
   },
   {
     "category": "pc",
@@ -48439,7 +48545,8 @@
     "seoKeywords": "Dead Age 2, tải Dead Age 2, tải game Dead Age 2, game sinh tồn zombie, Headup",
     "seoTitle": "Dead Age 2 | 9Gate",
     "slug": "dead-age-2",
-    "trailer": "https://www.youtube.com/watch?v=VjSMJESqGSc"
+    "trailer": "https://www.youtube.com/watch?v=VjSMJESqGSc",
+    "pcDownload": "https://store.steampowered.com/app/951430/Dead_Age_2_The_Zombie_Survival_RPG/"
   },
   {
     "category": "pc-console",
@@ -48460,7 +48567,8 @@
     "seoKeywords": "Visions of Mana, tải Visions of Mana, tải game Visions of Mana, game hành động, Square Enix",
     "seoTitle": "Visions of Mana | 9Gate",
     "slug": "visions-of-mana",
-    "trailer": "https://www.youtube.com/watch?v=Egbnx0vbIOY"
+    "trailer": "https://www.youtube.com/watch?v=Egbnx0vbIOY",
+    "pcDownload": "https://store.steampowered.com/app/2490990/Visions_of_Mana/"
   },
   {
     "category": "pc-console",
@@ -48479,7 +48587,8 @@
     "seoKeywords": "Tony Hawk's Pro Skater 3+4, tải Tony Hawk's Pro Skater 3+4, tải game Tony Hawk's Pro Skater 3+4, game trượt ván, Activision",
     "seoTitle": "Tony Hawk's Pro Skater 3+4 | 9Gate",
     "slug": "tony-hawk-s-pro-skater-3-4",
-    "trailer": "https://www.youtube.com/watch?v=Od6GRg0GhRc"
+    "trailer": "https://www.youtube.com/watch?v=Od6GRg0GhRc",
+    "pcDownload": "https://store.steampowered.com/app/2545710/Tony_Hawks_Pro_Skater_3__4/"
   },
   {
     "category": "pc",
@@ -48519,7 +48628,9 @@
     "seoKeywords": "Attack on Titan 3, tải Attack on Titan 3, tải game Attack on Titan 3, game hành động, Koei Tecmo",
     "seoTitle": "Attack on Titan 3 | 9Gate",
     "slug": "attack-on-titan-3",
-    "trailer": "https://www.youtube.com/watch?v=k7UZfOozH5Q"
+    "trailer": "https://www.youtube.com/watch?v=k7UZfOozH5Q",
+    "pcDownload": "https://store.steampowered.com/app/2916700/Attack_on_Titan_3/",
+    "website": "https://www.koeitecmoamerica.com/attackontitan3/us/"
   },
   {
     "category": "mobile",
@@ -48541,7 +48652,10 @@
     "seoKeywords": "Zenless Zone Zero, tải Zenless Zone Zero, tải game Zenless Zone Zero, game hành động, HoYoverse",
     "seoTitle": "Zenless Zone Zero | 9Gate",
     "slug": "zenless-zone-zero",
-    "trailer": "https://www.youtube.com/watch?v=oSNwzOoxpM4"
+    "trailer": "https://www.youtube.com/watch?v=oSNwzOoxpM4",
+    "android": "https://play.google.com/store/apps/details?id=com.HoYoverse.Nap",
+    "ios": "https://apps.apple.com/us/app/zenless-zone-zero/id1606356401",
+    "website": "https://zenless.hoyoverse.com/"
   },
   {
     "category": "pc-console",
@@ -48563,7 +48677,11 @@
     "seoKeywords": "Where Winds Meet, tải Where Winds Meet, tải game Where Winds Meet, game hành động, NetEase Games",
     "seoTitle": "Where Winds Meet | 9Gate",
     "slug": "where-winds-meet",
-    "trailer": "https://www.youtube.com/watch?v=z5tONtPyRS8"
+    "trailer": "https://www.youtube.com/watch?v=z5tONtPyRS8",
+    "android": "https://play.google.com/store/apps/details?id=com.netease.yysls",
+    "ios": "https://apps.apple.com/us/app/where-winds-meet/id6472396866",
+    "pcDownload": "https://store.steampowered.com/app/3564740/",
+    "website": "https://www.wherewindsmeetgame.com/"
   },
   {
     "category": "pc-console",
@@ -48583,7 +48701,9 @@
     "seoKeywords": "Jurassic World Evolution 3, tải Jurassic World Evolution 3, tải game Jurassic World Evolution 3, game mô phỏng, Frontier Developments",
     "seoTitle": "Jurassic World Evolution 3 | 9Gate",
     "slug": "jurassic-world-evolution-3",
-    "trailer": "https://www.youtube.com/watch?v=fC-FgGC5dmU"
+    "trailer": "https://www.youtube.com/watch?v=fC-FgGC5dmU",
+    "pcDownload": "https://store.steampowered.com/app/2958130/Jurassic_World_Evolution_3/",
+    "website": "https://www.jurassicworldevolution.com"
   },
   {
     "category": "pc-console",
@@ -48601,7 +48721,8 @@
     "seoKeywords": "Kirby and the World Beyond, Kirby and the World Beyond Nintendo Switch 2, Kirby 3D, game Kirby mới",
     "seoTitle": "Kirby and the World Beyond – Hành động, Phiêu lưu trên Nintendo Switch 2",
     "slug": "kirby-and-the-world-beyond",
-    "trailer": "https://www.youtube.com/watch?v=o0PrjF7u8ow"
+    "trailer": "https://www.youtube.com/watch?v=o0PrjF7u8ow",
+    "website": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/"
   },
   {
     "category": "pc-console",
@@ -48622,7 +48743,9 @@
     "seoKeywords": "Lufia I & II: The Sinistrals Saga, Lufia I & II: The Sinistrals Saga PS5, Lufia I & II: The Sinistrals Saga PC, Lufia remake",
     "seoTitle": "Lufia I & II: The Sinistrals Saga – Nhập vai trên PS5, Switch 2, Switch, PC",
     "slug": "lufia-i-ii-the-sinistrals-saga",
-    "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s"
+    "trailer": "https://www.youtube.com/watch?v=0oNm_yt4h7s",
+    "pcDownload": "https://store.steampowered.com/app/4027620/",
+    "website": "https://www.taito.co.jp/en/lufia"
   },
   {
     "category": "pc-console",
@@ -48636,7 +48759,8 @@
     "seoDescription": "Professor Layton to Tsukiyomi no Kaguyahime công bố 1/12/2026: game giải đố mới của LEVEL-5, phần thứ hai của trilogy mới sau New World of Steam, lấy bối cảnh Nhật Bản lần đầu tiên.",
     "seoKeywords": "Professor Layton to Tsukiyomi no Kaguyahime, Professor Layton mới, LEVEL-5, Layton Nhật Bản",
     "seoTitle": "Professor Layton to Tsukiyomi no Kaguyahime – Giải đố, Phiêu lưu",
-    "slug": "professor-layton-to-tsukiyomi-no-kaguyahime"
+    "slug": "professor-layton-to-tsukiyomi-no-kaguyahime",
+    "website": "https://www.layton.jp/"
   },
   {
     "slug": "astercord",
@@ -48654,7 +48778,9 @@
     "provisionalRating": 8.5,
     "seoTitle": "ASTERCORD | 9Gate",
     "seoDescription": "Tải ASTERCORD – game Soulslike mới của FuRyu: hai nữ chiến binh Aster và Marino, nhạc của Mili, ra mắt 2027 trên PC (Steam).",
-    "seoKeywords": "ASTERCORD, tải game ASTERCORD, FuRyu, Soulslike, game PC"
+    "seoKeywords": "ASTERCORD, tải game ASTERCORD, FuRyu, Soulslike, game PC",
+    "pcDownload": "https://store.steampowered.com/app/3455340/ASTERCORD/",
+    "website": "https://x.com/Aster_Marino"
   },
   {
     "slug": "dream-of-limbo",
@@ -48672,7 +48798,8 @@
     "provisionalRating": 8,
     "seoTitle": "Dream of Limbo | 9Gate",
     "seoDescription": "Tải Dream of Limbo – game bullet-hell 'phá đạn thay vì né' của Dream Yarn Studio, ra mắt tháng 3/2027 trên PC (Steam), giá 9,99 USD.",
-    "seoKeywords": "Dream of Limbo, tải game Dream of Limbo, KOMODO, bullet hell, game PC"
+    "seoKeywords": "Dream of Limbo, tải game Dream of Limbo, KOMODO, bullet hell, game PC",
+    "pcDownload": "https://store.steampowered.com/app/2658230/Dream_of_Limbo/"
   },
   {
     "slug": "geforce-8800-gtx-20-years-of-a-legend",
@@ -48711,7 +48838,8 @@
     "provisionalRating": 8.5,
     "seoTitle": "KILLUMINATE | 9Gate",
     "seoDescription": "KILLUMINATE, game phiêu lưu bí ẩn mới của NOVECT và Aniplex, ra mắt mùa thu 2027 trên PS5, Switch 2, Switch và PC. Hai nửa thám tử và tội phạm trong một câu chuyện.",
-    "seoKeywords": "KILLUMINATE, NOVECT, Aniplex, game phiêu lưu, mystery, PS5, Switch 2, PC, Steam"
+    "seoKeywords": "KILLUMINATE, NOVECT, Aniplex, game phiêu lưu, mystery, PS5, Switch 2, PC, Steam",
+    "website": "https://killuminate-official.com"
   },
   {
     "slug": "my-hero-ultra-rumble-mobile",
@@ -48730,7 +48858,10 @@
     "provisionalRating": 8.3,
     "seoTitle": "MY HERO ULTRA RUMBLE Mobile | 9Gate",
     "seoDescription": "My Hero Ultra Rumble Mobile, bản mobile của game battle royale 24 người theo My Hero Academia, bắt đầu soft launch trên iOS và Android từ 1/12/2026, miễn phí.",
-    "seoKeywords": "MY HERO ULTRA RUMBLE Mobile, My Hero Academia, Bandai Namco, battle royale, iOS, Android"
+    "seoKeywords": "MY HERO ULTRA RUMBLE Mobile, My Hero Academia, Bandai Namco, battle royale, iOS, Android",
+    "android": "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_us",
+    "ios": "https://apps.apple.com/us/app/my-hero-ultra-rumble-mobile/id6761742181",
+    "website": "https://mhaur.bn-ent.net/mobile/en/"
   },
   {
     "slug": "the-bazaar",
@@ -48773,7 +48904,8 @@
     "provisionalRating": 8.6,
     "seoTitle": "Marvel's Iron Man | 9Gate",
     "seoDescription": "Marvel's Iron Man, game hành động phiêu lưu góc nhìn thứ ba của EA Motive, đã công bố cho PS5, Xbox Series và PC. Trailer đầy đủ ra mắt ngày 3/12/2026.",
-    "seoKeywords": "Marvel's Iron Man, Iron Man, EA Motive, Electronic Arts, PS5, Xbox Series, PC"
+    "seoKeywords": "Marvel's Iron Man, Iron Man, EA Motive, Electronic Arts, PS5, Xbox Series, PC",
+    "website": "https://www.ea.com/studios/motive"
   },
   {
     "slug": "state-of-decay-3",
@@ -48793,7 +48925,8 @@
     "provisionalRating": 8.5,
     "seoTitle": "State of Decay 3 | 9Gate",
     "seoDescription": "State of Decay 3 mở Early Access trên PC ngày 2/3/2027 qua Steam và Xbox PC Game Preview, bản đầy đủ sau đó lên PS5 và Xbox Series X|S.",
-    "seoKeywords": "State of Decay 3, Undead Labs, Secret Mode, zombie, sinh tồn, PC, Steam"
+    "seoKeywords": "State of Decay 3, Undead Labs, Secret Mode, zombie, sinh tồn, PC, Steam",
+    "website": "https://www.stateofdecay.com/"
   },
   {
     "slug": "panzer-dragoon-ii-zwei-remake",
@@ -48814,7 +48947,8 @@
     "provisionalRating": 8.2,
     "seoTitle": "Panzer Dragoon II Zwei: Remake | 9Gate",
     "seoDescription": "Panzer Dragoon II Zwei: Remake ra mắt 21/1/2027 trên PS5, Xbox Series, Switch 2 và PC, giá 24,99 USD. Cưỡi rồng Lagi qua những màn rail shooter cổ điển.",
-    "seoKeywords": "Panzer Dragoon II Zwei Remake, Panzer Dragoon, Forever Entertainment, rail shooter, PS5, Switch 2, PC"
+    "seoKeywords": "Panzer Dragoon II Zwei Remake, Panzer Dragoon, Forever Entertainment, rail shooter, PS5, Switch 2, PC",
+    "pcDownload": "https://store.steampowered.com/app/3417530/Panzer_Dragoon_Zwei_Remake/"
   },
   {
     "slug": "metro-2039",
@@ -48834,7 +48968,8 @@
     "provisionalRating": 8.7,
     "seoTitle": "Metro 2039 | 9Gate",
     "seoDescription": "Metro 2039 ra mắt 4/2/2027 trên PC, PS5 và Xbox Series X|S, giá 69,99 USD. 18 phút gameplay mới từ IGN First hé lộ giao diện và thế giới Moskva hậu tận thế.",
-    "seoKeywords": "Metro 2039, 4A Games, Deep Silver, FPS, hậu tận thế, PS5, Xbox Series, PC, Steam"
+    "seoKeywords": "Metro 2039, 4A Games, Deep Silver, FPS, hậu tận thế, PS5, Xbox Series, PC, Steam",
+    "website": "https://www.metro2039.com/"
   },
   {
     "slug": "tougen-anki-crimson-inferno",
@@ -48854,7 +48989,11 @@
     "provisionalRating": 8.3,
     "seoTitle": "Tougen Anki: Crimson Inferno | 9Gate",
     "seoDescription": "Tougen Anki: Crimson Inferno mở bản Nhật ngày 15/12/2026 trên App Store, Google Play, Google Play Games, DMM GAMES và animate Games Online.",
-    "seoKeywords": "Tougen Anki Crimson Inferno, Com2uS, turn-based RPG, anime, mobile, PC, Nhật Bản"
+    "seoKeywords": "Tougen Anki Crimson Inferno, Com2uS, turn-based RPG, anime, mobile, PC, Nhật Bản",
+    "android": "https://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal",
+    "ios": "https://apps.apple.com/jp/app/id6476490037",
+    "pcDownload": "https://store.steampowered.com/app/3779470/TOUGEN_ANKI_Crimson_Inferno/",
+    "website": "https://tougenanki-crimsoninferno.com/"
   },
   {
     "slug": "wukong-chien-long-ky",
@@ -48962,7 +49101,8 @@
     "provisionalRating": 8.3,
     "seoTitle": "Edge of Memories | 9Gate",
     "seoDescription": "Edge of Memories, action RPG của Midgar Studio và Nacon, ra mắt 3/12/2026 trên PS5, Xbox Series X|S và PC. Giá 39,99 USD, nhạc Yasunori Mitsuda.",
-    "seoKeywords": "Edge of Memories, Edge of Memories PS5, Edge of Memories PC, Edge of Memories Nacon, trailer Edge of Memories"
+    "seoKeywords": "Edge of Memories, Edge of Memories PS5, Edge of Memories PC, Edge of Memories Nacon, trailer Edge of Memories",
+    "website": "https://www.nacongaming.com/en/edge-of-memories"
   },
   {
     "slug": "burn-nor-blaze",
@@ -48976,7 +49116,8 @@
     "provisionalRating": 8.4,
     "seoTitle": "Burn Nor Blaze | 9Gate",
     "seoDescription": "Burn Nor Blaze, game hành động multiplayer đầu tiên của Kuro Games, đã công bố kèm 2 trailer đầu tiên và mở đăng ký trước.",
-    "seoKeywords": "Burn Nor Blaze, Kuro Games, Wuthering Waves, Burn Nor Blaze pre-reg"
+    "seoKeywords": "Burn Nor Blaze, Kuro Games, Wuthering Waves, Burn Nor Blaze pre-reg",
+    "website": "https://burnnorblaze.kurogames.com"
   },
   {
     "slug": "dead-account-two-blue-flames",
@@ -48995,7 +49136,8 @@
     "provisionalRating": 8.3,
     "seoTitle": "Dead Account: Two Blue Flames | 9Gate",
     "seoDescription": "Dead Account: Two Blue Flames, game Team Roguelite Action RPG của Smilegate, soft launch tại 4 nước Đông Nam Á từ 3/12/2026.",
-    "seoKeywords": "Dead Account Two Blue Flames, Smilegate, Dead Account, soft launch, SEA"
+    "seoKeywords": "Dead Account Two Blue Flames, Smilegate, Dead Account, soft launch, SEA",
+    "website": "https://deadaccount.onstove.com"
   },
   {
     "slug": "aurora-reborn",
@@ -49059,7 +49201,8 @@
     "seoTitle": "Doom Breaker - Tải game, cập nhật, review | 9Gate",
     "slug": "doom-breaker",
     "trailer": "https://www.youtube.com/watch?v=qfklr-o5BFY",
-    "rating": 7.5
+    "rating": 7.5,
+    "website": "https://doom-breaker.offbeatplay.com"
   },
   {
     "addedAt": "2026-12-04T17:12:00+07:00",
@@ -49098,7 +49241,8 @@
     "seoKeywords": "Fire Emblem: Fortune's Weave, tải Fire Emblem Fortune's Weave, Nintendo, Chiến thuật, Nhập vai",
     "seoTitle": "Fire Emblem: Fortune's Weave - Tải game, cập nhật, review | 9Gate",
     "slug": "fire-emblem-fortunes-weave",
-    "rating": 8.3
+    "rating": 8.3,
+    "website": "https://www.nintendo.com/us/store/products/fire-emblem-fortunes-weave-switch-2/"
   },
   {
     "addedAt": "2026-12-07T09:40:00+07:00",
@@ -49117,7 +49261,8 @@
     "seoTitle": "KILL DEMONS: ASCENSION - Tải game, cập nhật, review | 9Gate",
     "slug": "kill-demons-ascension",
     "trailer": "https://www.youtube.com/watch?v=Piqyykxr-oM",
-    "rating": 7.3
+    "rating": 7.3,
+    "android": "https://play.google.com/store/apps/details?id=com.threeansoft.killdemons"
   },
   {
     "addedAt": "2026-12-07T09:55:00+07:00",
@@ -49240,7 +49385,8 @@
     "seoTitle": "TASK BAR & DRAGONS - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "TASK BAR & DRAGONS là game idle defense thường trú trên desktop do GungHo Online Entertainment phát triển, thuộc dòng Puzzle & Dragons. Đàn quái vật t",
     "seoKeywords": "TASK BAR & DRAGONS, tải TASK BAR & DRAGONS, GungHo Online Entertainment, Idle defense",
-    "addedAt": "2026-12-08"
+    "addedAt": "2026-12-08",
+    "pcDownload": "https://store.steampowered.com/app/5099520/TASK_BAR_DRAGONS/"
   },
   {
     "slug": "sandcastle",
@@ -49259,7 +49405,9 @@
     "seoTitle": "Sandcastle - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Sandcastle là game sandbox xây dựng thư giãn của Bubblebird Studio, do Future Friends Games phát hành trên Steam cho Windows, macOS và Linux. Người ch",
     "seoKeywords": "Sandcastle, tải Sandcastle, Future Friends Games, Sandbox, Mô phỏng, Thư giãn",
-    "addedAt": "2026-12-08"
+    "addedAt": "2026-12-08",
+    "pcDownload": "https://store.steampowered.com/app/3216520/Sandcastle/",
+    "website": "https://sandcastlegame.com/"
   },
   {
     "slug": "drone-vs-zombie-air-strike",
@@ -49449,7 +49597,9 @@
     "seoTitle": "Machinarium 2 - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Machinarium 2 là phần tiếp theo của Machinarium (2009) do Amanita Design phát triển và phát hành, dự kiến ra mắt năm 2027 trên PC qua Steam, Epic Games Store",
     "seoKeywords": "Machinarium 2, tải game Machinarium 2, Machinarium 2 PC, Amanita Design, game phiêu lưu giải đố",
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-10",
+    "pcDownload": "https://store.steampowered.com/app/1619280/Machinarium_2",
+    "website": "https://amanita-design.net/games/machinarium2.html"
   },
   {
     "slug": "demi-and-the-fractured-dream",
@@ -49472,7 +49622,9 @@
     "seoTitle": "Demi and the Fractured Dream - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Demi and the Fractured Dream là game hành động phiêu lưu của Yarn Owl Studios, do Annapurna Interactive phát hành ngày 11/2/2027 trên PlayStation 5, Xbox Ser",
     "seoKeywords": "Demi and the Fractured Dream, tải game Demi and the Fractured Dream, Annapurna Interactive, Yarn Owl, game hành động phiêu lưu",
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-10",
+    "pcDownload": "https://store.steampowered.com/app/1725710/Demi_and_the_Fractured_Dream/",
+    "website": "https://annapurnainteractive.com/games/demi-and-the-fractured-dream"
   },
   {
     "slug": "a-wasteland-full-of-cats",
@@ -49515,7 +49667,9 @@
     "seoTitle": "Riders Republic - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "Riders Republic là game thể thao mạo hiểm thế giới mở của Ubisoft, đã lên Nintendo Switch 2 ngày 9/12/2026 kèm Season 21 và chế độ chơi offline.",
     "seoKeywords": "Riders Republic, tải game Riders Republic, Ubisoft, Nintendo Switch 2, Season 21, game thể thao",
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-10",
+    "pcDownload": "https://store.steampowered.com/app/2290180/Riders_Republic/",
+    "website": "https://www.ubisoft.com/en-gb/game/riders-republic"
   },
   {
     "slug": "rollercoaster-tycoon-wonderworks",
@@ -49534,7 +49688,9 @@
     "seoTitle": "RollerCoaster Tycoon Wonderworks - Tải game, cập nhật, review | 9Gate",
     "seoDescription": "RollerCoaster Tycoon Wonderworks của Atari và Springloaded vào Early Access trên Steam ngày 21/1/2027, giá 24,99 USD.",
     "seoKeywords": "RollerCoaster Tycoon Wonderworks, tải game RollerCoaster Tycoon Wonderworks, Atari, Springloaded, game mô phỏng",
-    "addedAt": "2026-12-10"
+    "addedAt": "2026-12-10",
+    "pcDownload": "https://store.steampowered.com/app/4734550/RollerCoaster_Tycoon_Wonderworks/",
+    "website": "https://atari.com/"
   },
   {
     "slug": "cat-me-if-you-can",
@@ -49576,7 +49732,8 @@
     "seoDescription": "Last Hope: Final Stand là game thủ thành 3D trên Android, nơi người chơi tự kéo tường xây mê cung phòng thủ, rút thẻ bài mỗi đợt tấn công và điều khiể",
     "seoKeywords": "Last Hope: Final Stand, tải Last Hope: Final Stand, game thủ thành, tower defense zombie",
     "rating": 8.1,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "android": "https://play.google.com/store/apps/details?id=com.KalamTech.LastHope"
   },
   {
     "slug": "final-fantasy-vii-revelation",
@@ -49598,7 +49755,8 @@
     "seoDescription": "Final Fantasy VII Revelation là game nhập vai hành động thế giới mở của Square Enix, phần thứ ba và cuối cùng của bộ ba Final Fantasy VII Remake, ra m",
     "seoKeywords": "Final Fantasy VII Revelation, tải game Final Fantasy VII Revelation, Square Enix, trailer Final Fantasy VII Revelation, Final Fantasy VII Revelation PS5, Final Fantasy VII Revelation PC, JRPG, nhập vai hành động",
     "rating": 8.5,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.square-enix.com/ffvii/en-us/games/revelation/"
   },
   {
     "slug": "kingdom-hearts-iv",
@@ -49620,7 +49778,8 @@
     "seoDescription": "Kingdom Hearts IV là game nhập vai hành động của Square Enix hợp tác cùng Disney & Pixar Games, mở đầu chương truyện mới sau Kingdom Hearts III. Sora ",
     "seoKeywords": "Kingdom Hearts IV, tải Kingdom Hearts IV, Kingdom Hearts 4, Square Enix, game nhập vai hành động, action RPG, Kingdom Hearts IV PS5, Kingdom Hearts IV PC",
     "rating": 8.6,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.square-enix.com/asia/newsportal/en/topics/KH4/post02.html"
   },
   {
     "slug": "the-witcher-iv",
@@ -49641,7 +49800,8 @@
     "seoDescription": "The Witcher IV: RPG thế giới mở của CD PROJEKT RED, Ciri làm nhân vật chính, mạch truyện Cintra và Kovir phi tuyến, ra mắt 2028 trên PS5, Xbox Series X|S và PC.",
     "seoKeywords": "The Witcher IV, tải game The Witcher IV, The Witcher IV CD PROJEKT RED, Cintra Kovir, RPG thế giới mở, The Witcher 4",
     "rating": 8.4,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.thewitcher.com/us/en/witcher4"
   },
   {
     "slug": "bioshock-remake",
@@ -49662,7 +49822,8 @@
     "seoDescription": "BioShock Remake (tên chính thức BioShock) là bản làm lại từ đầu của BioShock (2007) do Certain Affinity phát triển cùng Lightkeeper, 2K phát hành đầu ",
     "seoKeywords": "BioShock Remake, tải game BioShock Remake, BioShock 2028, BioShock Memento Mori, 2K, Certain Affinity, Lightkeeper",
     "rating": 7.4,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "pcDownload": "https://store.steampowered.com/app/4029400/BioShock/"
   },
   {
     "slug": "tales-of-the-abyss-reprise",
@@ -49684,7 +49845,8 @@
     "seoDescription": "Tales of the Abyss Reprise là bản remake action RPG của Tales of the Abyss (2005) do Bandai Namco Studios và TOSE phát triển, Bandai Namco Entertainme",
     "seoKeywords": "Tales of the Abyss Reprise, tải game Tales of the Abyss Reprise, Tales of the Abyss Reprise remake, Bandai Namco, action RPG, JRPG",
     "rating": 8.0,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.bandainamcoent.com/games/tales-of-the-abyss-reprise"
   },
   {
     "slug": "dead-rising-wreckoning",
@@ -49706,7 +49868,8 @@
     "seoDescription": "Dead Rising Wreckoning: game hành động zombie của Capcom, Frank West trở lại tại phim trường đầy zombie, ra mắt 2028 trên PS5, Xbox Series X|S, Switch",
     "seoKeywords": "dead rising wreckoning, tải dead rising wreckoning, dead rising wreckoning 2028, frank west, capcom, game zombie, game hành động",
     "rating": 8.7,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.deadrising.com/wreckoning/"
   },
   {
     "slug": "project-sanguis",
@@ -49723,7 +49886,8 @@
     "seoDescription": "Project Sanguis là tên tạm của game mới do Shinji Mikami dẫn dắt tại UNBOUND, SHIFT UP phát hành, công bố tại The Game Awards 2026 bằng teaser cinemat",
     "seoKeywords": "Project Sanguis, tải game Project Sanguis, Shinji Mikami, UNBOUND, SHIFT UP, game kinh dị",
     "rating": 8.2,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.youtube.com/watch?v=BFFgYhD5ZXA"
   },
   {
     "slug": "god-of-war-laufey",
@@ -49742,7 +49906,8 @@
     "seoDescription": "God of War Laufey là game hành động phiêu lưu của Santa Monica Studio, Sony Interactive Entertainment phát hành, ra mắt 20/5/2027 trên PS5. Người chơi",
     "seoKeywords": "God of War Laufey, tải game God of War Laufey, Santa Monica Studio, God of War Laufey PS5, game hành động phiêu lưu",
     "rating": 8.0,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.playstation.com/en-th/games/god-of-war-laufey/"
   },
   {
     "slug": "tomb-raider-legacy-of-atlantis",
@@ -49764,7 +49929,8 @@
     "addedAt": "2026-12-11",
     "description": "Tomb Raider: Legacy of Atlantis là game hành động phiêu lưu do Crystal Dynamics và Flying Wild Hog phát triển, Amazon Game Studios phát hành. Đây là bản tái hiện hoàn toàn của Tomb Raider (1996) bằng Unreal Engine 5: Lara Croft truy tìm các mảnh của Scion qua Peru, Hy Lạp, Ai Cập và hòn đảo Địa Trung Hải huyền bí, đồng thời tuyến truyện hiện tại tại Croft Manor nối chuyến phiêu lưu đầu tiên với tương lai của cô. Game ra mắt 12/2/2027 trên PlayStation 5, Xbox Series X|S, PC (Steam) và Nintendo Switch 2.",
     "seoTitle": "Tomb Raider: Legacy of Atlantis - Tải game, cập nhật, review | 9Gate",
-    "seoDescription": "Tomb Raider: Legacy of Atlantis là bản tái hiện mới Tomb Raider (1996) bằng Unreal Engine 5, ra mắt 12/2/2027 trên PS5, Xbox Series X|S, PC, Switch 2."
+    "seoDescription": "Tomb Raider: Legacy of Atlantis là bản tái hiện mới Tomb Raider (1996) bằng Unreal Engine 5, ra mắt 12/2/2027 trên PS5, Xbox Series X|S, PC, Switch 2.",
+    "website": "https://www.playtombraider.com"
   },
   {
     "slug": "resident-evil-veronica",
@@ -49786,7 +49952,8 @@
     "seoDescription": "Resident Evil Veronica là game survival horror của Capcom, remake Code: Veronica (2000), ra mắt mùa thu 2027 trên PS5, Xbox Series X|S, Switch 2 và PC",
     "seoKeywords": "Resident Evil Veronica, tải game Resident Evil Veronica, Resident Evil Veronica ra mắt, Capcom, survival horror, Code Veronica remake",
     "rating": 8.9,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.residentevil.com/veronica"
   },
   {
     "slug": "spyro-a-realm-beyond",
@@ -49808,7 +49975,8 @@
     "seoDescription": "Spyro: A Realm Beyond là game hành động phiêu lưu platformer thế giới mở do Toys for Bob phát triển, Activision phát hành, ra mắt 2/4/2027 trên PS5, X",
     "seoKeywords": "Spyro: A Realm Beyond, tải game Spyro: A Realm Beyond, Toys for Bob, Activision, Spyro ra mắt 2/4/2027, game platformer thế giới mở",
     "rating": 8.2,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.spyrothedragon.com"
   },
   {
     "slug": "lords-of-the-fallen-ii",
@@ -49830,7 +49998,8 @@
     "seoDescription": "Lords of the Fallen II: soulslike dark fantasy của CI Games, ra mắt 29/4/2027 trên PC, PS5, Xbox Series X|S và Switch 2. Cập nhật tin tức, giá bán và ",
     "seoKeywords": "Lords of the Fallen II, tải game Lords of the Fallen II, Lords of the Fallen II ra mắt, CI Games, soulslike",
     "rating": 8.7,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.lordsofthefallen.com"
   },
   {
     "slug": "the-duskbloods",
@@ -49849,7 +50018,8 @@
     "seoDescription": "The Duskbloods là game hành động multiplayer PvPvE của FromSoftware, đạo diễn Hidetaka Miyazaki, ra mắt 18/3/2027 độc quyền Nintendo Switch 2. Tối đa ",
     "seoKeywords": "The Duskbloods, tải game The Duskbloods, FromSoftware, Nintendo Switch 2, game PvPvE, Hidetaka Miyazaki",
     "rating": 8.2,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.theduskbloods.jp/"
   },
   {
     "slug": "judas",
@@ -49870,7 +50040,8 @@
     "seoDescription": "Judas là FPS kể chuyện chơi đơn của Ghost Story Games do Ken Levine dẫn dắt, ra mắt 2027 trên PS5, Xbox Series X|S và PC. Trên tàu Mayflower đang tan ",
     "seoKeywords": "Judas, tải game Judas, Ghost Story Games, Ken Levine, FPS, BioShock",
     "rating": 9.1,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.ghoststorygames.com/"
   },
   {
     "slug": "injustice-3",
@@ -49892,7 +50063,8 @@
     "seoDescription": "Injustice 3 ra mắt 27/4/2027 trên PS5, Xbox Series X|S, Switch 2 và PC: Batman đại chiến Superman, dàn đấu sĩ DC, đặt trước nhận Harley Quinn.",
     "seoKeywords": "Injustice 3, tải game Injustice 3, Injustice 3 Warner Bros. Games, Injustice 3 ra mắt 27/4/2027, game đối kháng DC, Injustice 3 PS5, Injustice 3 PC",
     "rating": 9.0,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://injustice.com"
   },
   {
     "slug": "star-wars-kotor-remake",
@@ -49914,7 +50086,8 @@
     "seoDescription": "Star Wars: Knights of the Old Republic Remake là RPG hành động của Saber Interactive và Lucasfilm Games trên PS5, Xbox Series X|S, Switch 2 và PC. Cập",
     "seoKeywords": "Star Wars Knights of the Old Republic Remake, KOTOR Remake, tải game Star Wars KOTOR Remake, Saber Interactive, Lucasfilm Games",
     "rating": 8.2,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.StarWarsKotorRemake.com"
   },
   {
     "slug": "back-4-blood-2",
@@ -49935,7 +50108,8 @@
     "seoDescription": "Back 4 Blood 2 là game bắn súng co-op góc nhìn thứ nhất của Turtle Rock Studios, ra mắt 27/5/2027 trên PS5, Xbox Series X|S và PC. Lấy bối cảnh 15 năm",
     "seoKeywords": "Back 4 Blood 2, tải game Back 4 Blood 2, Turtle Rock Studios, game bắn súng co-op, FPS zombie",
     "rating": 7.8,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.back4blood2.com/"
   },
   {
     "slug": "armored-core-prisoners-vigil",
@@ -49956,7 +50130,8 @@
     "seoDescription": "Armored Core: Prisoner's Vigil là game hành động mech do FromSoftware và Bandai Namco đồng phát triển, ra mắt năm 2027 trên PS5, Xbox Series X|S và PC",
     "seoKeywords": "Armored Core: Prisoner's Vigil, tải game Armored Core: Prisoner's Vigil, FromSoftware, Bandai Namco, game mech, game hành động",
     "rating": 9.1,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "website": "https://www.bandainamcoent.com/games/armored-core-prisoners-vigil"
   },
   {
     "slug": "it-takes-another-two",
@@ -49978,7 +50153,9 @@
     "seoDescription": "It Takes Another Two: game co-op của Hazelight và EA, Cody cùng con gái Rose phiêu lưu năm 2028 trên PS5, Xbox, Switch 2, PC.",
     "seoKeywords": "It Takes Another Two, tải game It Takes Another Two, It Takes Another Two Hazelight, It Takes Two 2, game co-op 2028, It Takes Another Two PS5, It Takes Another Two Steam",
     "rating": 8.2,
-    "addedAt": "2026-12-11"
+    "addedAt": "2026-12-11",
+    "pcDownload": "https://store.steampowered.com/app/4377440/",
+    "website": "https://www.ea.com/games/it-takes-two/it-takes-another-two"
   },
   {
     "slug": "tong-tai-go-rap",
@@ -50043,7 +50220,8 @@
     "seoDescription": "Sea of Remnants là RPG phiêu lưu đại dương miễn phí phong cách Puppet Punk do Joker Studio phát triển, NetEase Games phát hành, hẹn ra mắt năm 2027 trên PC, PS5",
     "seoKeywords": "Sea of Remnants, tải game Sea of Remnants, NetEase Games, Joker Studio, Nhập vai, Game hải tặc",
     "rating": 8.1,
-    "addedAt": "2026-12-12"
+    "addedAt": "2026-12-12",
+    "website": "https://www.seaofremnants.com/"
   },
   {
     "slug": "path-of-exile-2",
@@ -50065,7 +50243,8 @@
     "seoDescription": "Path of Exile 2 là game ARPG của Grinding Gear Games, rời Early Access với bản 1.0 lúc 02:00 sáng 12/12/2026 giờ Việt Nam và chuyển miễn phí trên PC, ",
     "seoKeywords": "Path of Exile 2, tải game Path of Exile 2, Grinding Gear Games, Path of Exile 2 miễn phí, ARPG",
     "rating": 8.6,
-    "addedAt": "2026-12-12"
+    "addedAt": "2026-12-12",
+    "website": "http://www.pathofexile2.com"
   },
   {
     "slug": "wuthering-waves",
@@ -50088,7 +50267,11 @@
     "seoDescription": "Wuthering Waves là game nhập vai hành động thế giới mở miễn phí của Kuro Games, nơi người chơi vào vai Rover đồng hành cùng các Resonator khám phá thế giới mở rộng lớn",
     "seoKeywords": "Wuthering Waves, tải game Wuthering Waves, Kuro Games, cập nhật Wuthering Waves 4.0, game nhập vai hành động",
     "rating": 8.9,
-    "addedAt": "2026-12-12"
+    "addedAt": "2026-12-12",
+    "android": "https://play.google.com/store/apps/details?id=com.kurogame.wutheringwaves.global",
+    "ios": "https://apps.apple.com/us/app/wuthering-waves/id6475033368",
+    "pcDownload": "https://store.steampowered.com/app/3513350/Wuthering_Waves/",
+    "website": "https://wutheringwaves.kurogames.com/main/"
   },
   {
     "slug": "tan-kinh-dem-tay-du",
@@ -50133,7 +50316,11 @@
     "seoDescription": "BLUMON là MMORPG 2.5D tranh mực vẽ tay miễn phí do Team BLUMON (Thái Lan) phát triển, đang mở Closed Beta đến 10/01/2027 và hẹn Grand Opening 30/01/20",
     "seoKeywords": "BLUMON, tải game BLUMON, Team BLUMON, game MMORPG, BLUMON Closed Beta, game nhập vai",
     "rating": 7.8,
-    "addedAt": "2026-12-13"
+    "addedAt": "2026-12-13",
+    "android": "https://blumon.app/download",
+    "ios": "https://blumon.app/download",
+    "pcDownload": "https://blumon.app/download",
+    "website": "https://blumon.app/"
   },
   {
     "slug": "pixel-slash-endless-adventure",
@@ -50311,7 +50498,9 @@
     "seoTitle": "Tải game Crazyracing KartRider PC - Đua xe kart",
     "seoDescription": "Crazyracing KartRider của Nexon trở lại trên PC, mở đăng ký CBT Hàn Quốc 17/12/2026 với client 64-bit DirectX 11 và 5 engine đua xe kart làm lại cân bằng.",
     "seoKeywords": "Crazyracing KartRider, tải game Crazyracing KartRider, KartRider PC, Nexon, 크레이지레이싱 카트라이더, game đua xe kart",
-    "addedAt": "2026-12-15"
+    "addedAt": "2026-12-15",
+    "pcDownload": "https://kart.nexon.com",
+    "website": "https://kart.nexon.com"
   },
   {
     "slug": "retro-arcade-tycoon",
@@ -50402,7 +50591,10 @@
     "seoKeywords": "Abydos, tải game Abydos, game MMORPG, game nhập vai hành động, game thế giới mở, game Android, game PC",
     "seoTitle": "Tải game Abydos Android, Windows, macOS - MMORPG",
     "slug": "abydos",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://play.google.com/store/apps/details?id=com.abydos.game",
+    "pcDownload": "https://apps.microsoft.com/detail/9P67T4PMD32Q",
+    "website": "https://abydos.app/#download"
   },
   {
     "addedAt": "2026-12-15",
@@ -50469,7 +50661,10 @@
     "seoDescription": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki của Aniplex và GungHo là game hành động 4v1 ra mắt mùa xuân 2027 trên iOS, Android, test kín 14–17/1/2027 tại Nhật.",
     "seoKeywords": "Demon Slayer: Kimetsu no Yaiba Mobile – Kengeki, tải game Demon Slayer Mobile Kengeki, cập nhật Demon Slayer Mobile Kengeki, Aniplex, GungHo, game Demon Slayer mobile, game hành động 4v1, game Android, game iOS",
     "rating": 8.5,
-    "addedAt": "2026-12-16"
+    "addedAt": "2026-12-16",
+    "android": "https://play.google.com/store/apps/details?id=com.aniplex.kimetsu.ww",
+    "ios": "https://apps.apple.com/jp/app/id6802253691",
+    "website": "https://game.kimetsu.com/app/"
   },
   {
     "slug": "monster-jam-mania",
@@ -50494,7 +50689,9 @@
     "seoDescription": "Monster Jam Mania của Milestone là game đua xe monster truck arcade với 65 xe chính thức, ra mắt 18/2/2027 trên PS5, Xbox Series, Switch 2, Switch và PC.",
     "seoKeywords": "Monster Jam Mania, tải game Monster Jam Mania, cập nhật Monster Jam Mania, Milestone, Feld Motor Sports, game đua xe monster truck, game đua xe arcade, Monster Jam Mania PC, Monster Jam Mania PS5",
     "rating": 8.2,
-    "addedAt": "2026-12-16"
+    "addedAt": "2026-12-16",
+    "pcDownload": "https://store.steampowered.com/app/3873070/",
+    "website": "https://monsterjamvideogame.com/"
   },
   {
     "slug": "aliens-fireteam-elite-2",
@@ -50518,7 +50715,9 @@
     "seoDescription": "Aliens: Fireteam Elite 2 của Daybreak và Cold Iron là game bắn súng co-op 4 người chống Xenomorph, bản Switch 2 và bản vật lý ra mắt 9/3/2027.",
     "seoKeywords": "Aliens: Fireteam Elite 2, tải game Aliens Fireteam Elite 2, cập nhật Aliens Fireteam Elite 2, Daybreak Game Company, Cold Iron Studios, game bắn súng co-op, Aliens Fireteam Elite 2 Switch 2, Aliens Fireteam Elite 2 PC",
     "rating": 8.4,
-    "addedAt": "2026-12-16"
+    "addedAt": "2026-12-16",
+    "pcDownload": "https://store.steampowered.com/app/3448650/",
+    "website": "https://aliensfireteamelite2.com"
   },
   {
     "addedAt": "2026-12-16",
@@ -50607,7 +50806,9 @@
     "seoDescription": "Iron Saga VS là game đối kháng mecha 2D của Gameduchy với Mazinger Z, Getter Robo và Dancouga, ra mắt PS5 ngày 18/12/2026, bản PC trên Steam từ 21/3/2025.",
     "seoKeywords": "Iron Saga VS, tải game Iron Saga VS, Iron Saga VS PS5, Iron Saga VS PC, cập nhật Iron Saga VS, Gameduchy, Mazinger Z, Getter Robo, Dancouga, game đối kháng mecha, 机动战队VS",
     "rating": 8.4,
-    "addedAt": "2026-12-16"
+    "addedAt": "2026-12-16",
+    "pcDownload": "https://store.steampowered.com/app/2463800/Iron_Saga_VS/",
+    "website": "https://en.ironsagavs.com/"
   },
   {
     "slug": "the-legend-of-heroes-trails-beyond-the-horizon-ii",
@@ -50630,7 +50831,9 @@
     "seoDescription": "Trails beyond the Horizon II của Nihon Falcom là JRPG chương cuối arc Calvard, phát hành tại Nhật năm 2027 trên PS5, Nintendo Switch 2 và PC qua Steam.",
     "seoKeywords": "Trails beyond the Horizon II, tải game Trails beyond the Horizon II, cập nhật Trails beyond the Horizon II, Nihon Falcom, JRPG, 界の軌跡Ⅱ",
     "rating": 8.6,
-    "addedAt": "2026-12-17"
+    "addedAt": "2026-12-17",
+    "pcDownload": "https://store.steampowered.com/app/5705640/",
+    "website": "https://www.falcom.co.jp/kai2/"
   },
   {
     "slug": "gungrave-gore-blood-heat",
@@ -50653,7 +50856,9 @@
     "seoDescription": "GUNGRAVE G.O.R.E: BLOOD HEAT là bản dựng lại bằng Unreal Engine 5 của IGGYMOB, phát hành 25/3/2027 trên PS5, Xbox Series X|S và PC.",
     "seoKeywords": "GUNGRAVE G.O.R.E: BLOOD HEAT, tải game GUNGRAVE G.O.R.E: BLOOD HEAT, cập nhật GUNGRAVE G.O.R.E: BLOOD HEAT, IGGYMOB, SEGA, game hành động bắn súng",
     "rating": 8.2,
-    "addedAt": "2026-12-17"
+    "addedAt": "2026-12-17",
+    "pcDownload": "https://store.steampowered.com/app/4039300/",
+    "website": "https://gungrave-gore-blood-heat.sega.com/ja/"
   },
   {
     "slug": "vampire-survivors-final-update",
@@ -50681,7 +50886,9 @@
     "seoDescription": "Vampire Survivors: Final Update là DLC crossover Terraria của poncle với hơn 30 nhân vật và hơn 80 vũ khí, phát hành tháng 2/2027 đa nền tảng.",
     "seoKeywords": "Vampire Survivors: Final Update, tải game Vampire Survivors: Final Update, cập nhật Vampire Survivors: Final Update, poncle, Terraria, game roguelite",
     "rating": 9.0,
-    "addedAt": "2026-12-17"
+    "addedAt": "2026-12-17",
+    "pcDownload": "https://store.steampowered.com/app/5241360/",
+    "website": "https://poncle.games/vampire-survivors.html"
   },
   {
     "slug": "marathon",
@@ -50704,7 +50911,9 @@
     "seoDescription": "Marathon của Bungie là FPS extraction shooter PvPvE trên PS5, Xbox Series X|S và PC, mở Free Starter Edition miễn phí từ tháng 3/2027.",
     "seoKeywords": "Marathon, tải game Marathon, cập nhật Marathon, Bungie, Marathon Free Starter Edition, game FPS extraction shooter",
     "rating": 8.4,
-    "addedAt": "2026-12-17"
+    "addedAt": "2026-12-17",
+    "pcDownload": "https://store.steampowered.com/app/3065800/Marathon/",
+    "website": "https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement"
   },
   {
     "slug": "zingspeed-mobile",
@@ -50792,7 +51001,10 @@
     "seoKeywords": "Totopia, tải game Totopia, Nuverse Games, JNG Studio, game mô phỏng cuộc sống, game Android, game PC",
     "seoTitle": "Tải game Totopia Android, PC, iOS, PlayStation 5, Xbox Series X|S - Mô phỏng cuộc sống",
     "slug": "totopia",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://play.google.com/store/apps/details?id=com.asia.totopia",
+    "pcDownload": "https://www.playtotopia.com/",
+    "website": "https://www.playtotopia.com/"
   },
   {
     "addedAt": "2026-12-18",
@@ -50815,7 +51027,9 @@
     "seoKeywords": "ASVALD: THE UNSEEN, tải game ASVALD: THE UNSEEN, Com2uS Holdings, game MMORPG, game Android, game iOS",
     "seoTitle": "Tải game ASVALD: THE UNSEEN Android, iOS, PC - MMORPG",
     "slug": "asvald-the-unseen",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal",
+    "website": "https://asvald.com2us.com/en?r=p1"
   },
   {
     "addedAt": "2026-12-18",
@@ -50836,7 +51050,10 @@
     "seoKeywords": "Ragnarok Online PLUS+, tải game Ragnarok Online PLUS+, GRAVITY, game MMORPG, game PC, game Android, game iOS",
     "seoTitle": "Tải game Ragnarok Online PLUS+ PC, Android, iOS - MMORPG",
     "slug": "ragnarok-online-plus",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://play.google.com/store/apps/details?id=com.gravity.ro15.google",
+    "ios": "https://apps.apple.com/kr/app/%EB%9D%BC%EA%B7%B8%EB%82%98%EB%A1%9C%ED%81%AC-%EC%98%A8%EB%9D%BC%EC%9D%B8-plus/id6745774724",
+    "website": "https://rop.gnjoy.com/event/2026/pre-reservation"
   },
   {
     "slug": "dungeon-vending-idle-rpg",
@@ -50858,7 +51075,8 @@
     "description": "Dungeon Vending: Idle RPG là game nhập vai nhàn rỗi của 제트 trên Android, nơi người chơi đặt máy bán hàng ở cửa 100 hầm ngục và bán thuốc cho các thợ săn qua lại. Game gồm 35 thợ săn có thể cử đi khám phá hoặc làm quản lý tự châm hàng, 85 món trang bị thuộc 17 bộ cường hóa tối đa +20, 10 skin máy và doanh thu tích lũy cả khi offline. Game miễn phí, không cần tài khoản, dữ liệu lưu trên thiết bị.",
     "seoTitle": "Tải game Dungeon Vending: Idle RPG Android - Idle RPG",
     "seoDescription": "Dungeon Vending: Idle RPG của 제트 là game idle RPG Android đặt máy bán hàng qua 100 hầm ngục, thuê 35 thợ săn, gom 85 món trang bị và thu tiền offline.",
-    "seoKeywords": "Dungeon Vending: Idle RPG, tải game Dungeon Vending: Idle RPG, 제트, game idle RPG, game Android, game quản lý"
+    "seoKeywords": "Dungeon Vending: Idle RPG, tải game Dungeon Vending: Idle RPG, 제트, game idle RPG, game Android, game quản lý",
+    "android": "https://play.google.com/store/apps/details?id=com.jet.dungeonvending"
   },
   {
     "addedAt": "2026-12-18",
@@ -50881,7 +51099,9 @@
     "seoKeywords": "Ace Combat 8: Wings of Theve, tải game Ace Combat 8: Wings of Theve, Bandai Namco, demo Ace Combat 8, game không chiến, game PS5, game Xbox Series X|S, game PC",
     "seoTitle": "Tải game Ace Combat 8: Wings of Theve PS5, Xbox Series X|S, PC - Không chiến",
     "slug": "ace-combat-8-wings-of-theve",
-    "trailer": "https://www.youtube.com/watch?v=5i_W3HDZVLA"
+    "trailer": "https://www.youtube.com/watch?v=5i_W3HDZVLA",
+    "pcDownload": "https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/",
+    "website": "https://acecombat.com/"
   },
   {
     "slug": "kings-raid-reverse",
@@ -50902,7 +51122,11 @@
     "description": "King's Raid RE:VERSE là game RPG sưu tầm anh hùng của Masangsoft, bản làm lại của King's Raid với thế giới, dàn nhân vật và cốt truyện quen thuộc được nâng cấp đồ họa, cân bằng và tiện ích. Người chơi chọn trực tiếp anh hùng yêu thích thay vì quay gacha, xếp đội 4 thành viên chiến đấu thời gian thực, tham gia raid co-op và PvP. Game đang soft launch Android, iOS tại 8 nước Đông Nam Á, bản PC Steam mở wishlist; Việt Nam và ngày ra mắt toàn cầu chưa công bố.",
     "seoTitle": "Tải game King's Raid RE:VERSE Android, iOS, PC - RPG sưu tầm anh hùng",
     "seoDescription": "King's Raid RE:VERSE của Masangsoft là game RPG chọn anh hùng không gacha, soft launch 8 nước Đông Nam Á trên Android, iOS, PC Steam mở wishlist.",
-    "seoKeywords": "King's Raid RE:VERSE, tải game King's Raid RE:VERSE, Masangsoft, game RPG, game sưu tầm anh hùng, game Android, game iOS, game PC"
+    "seoKeywords": "King's Raid RE:VERSE, tải game King's Raid RE:VERSE, Masangsoft, game RPG, game sưu tầm anh hùng, game Android, game iOS, game PC",
+    "android": "https://play.google.com/store/apps/details?id=com.masang.kingsraid",
+    "ios": "https://apps.apple.com/th/app/kings-raid-re-verse/id6743420318",
+    "pcDownload": "https://store.steampowered.com/app/3689540",
+    "website": "https://kr.ludenus.com/?lang=en"
   },
   {
     "slug": "fatal-fury-city-of-the-wolves",
@@ -50927,7 +51151,9 @@
     "description": "FATAL FURY: City of the Wolves là game đối kháng versus của SNK, phát hành 24/4/2025 trên PS5, PS4, Xbox Series X|S, Nintendo Switch 2 và PC qua Steam, Epic Games Store. Game nổi bật với hệ thống REV System, chế độ đơn nhập vai Episodes of South Town, đấu online chéo nền tảng kèm rollback netcode và dàn nhân vật khách mời như Ken, Chun-Li, Reina từ TEKKEN 8. Reina ra mắt 17/12/2026, khép lại Season Pass 3 gồm 7 nhân vật DLC.",
     "seoTitle": "Tải game FATAL FURY: City of the Wolves PS5, PS4, Xbox Series X|S, Nintendo Switch 2, PC - Đối kháng",
     "seoDescription": "FATAL FURY: City of the Wolves của SNK là game đối kháng REV System trên PS5, PS4, Xbox, Switch 2, PC; Reina từ TEKKEN 8 ra mắt 17/12/2026 khép Season Pass 3.",
-    "seoKeywords": "FATAL FURY: City of the Wolves, tải game FATAL FURY: City of the Wolves, SNK, Reina, TEKKEN 8, Season Pass 3, game đối kháng"
+    "seoKeywords": "FATAL FURY: City of the Wolves, tải game FATAL FURY: City of the Wolves, SNK, Reina, TEKKEN 8, Season Pass 3, game đối kháng",
+    "pcDownload": "https://store.steampowered.com/app/2492040",
+    "website": "https://www.snk-corp.co.jp/official/fatalfury-cotw/"
   },
   {
     "slug": "merge-mystery-resort",
@@ -50947,7 +51173,10 @@
     "description": "Merge Mystery: Resort là game puzzle ghép đồ của SUPERBOX Inc trên Android và iOS, phát hành tháng 11/2026. Người chơi theo chân Ella thừa kế nhà hàng ven biển ở thị trấn Silent Bay, ghép nguyên liệu phục vụ thực khách theo cơ chế Merge & Serve, cải tạo nhà hàng, lâu đài cổ, công viên giải trí và giải đố tìm manh mối về bí mật gia đình. Game miễn phí kèm mua trong ứng dụng, chưa hỗ trợ tiếng Việt.",
     "seoTitle": "Tải game Merge Mystery: Resort Android, iOS - Puzzle ghép đồ",
     "seoDescription": "Merge Mystery: Resort của SUPERBOX Inc là game ghép đồ phục vụ nhà hàng, cải tạo Silent Bay và trinh thám trên Android, iOS, miễn phí kèm mua trong ứng dụng.",
-    "seoKeywords": "Merge Mystery: Resort, tải game Merge Mystery: Resort, SUPERBOX Inc, game ghép đồ, game puzzle, Silent Bay"
+    "seoKeywords": "Merge Mystery: Resort, tải game Merge Mystery: Resort, SUPERBOX Inc, game ghép đồ, game puzzle, Silent Bay",
+    "android": "https://play.google.com/store/apps/details?id=com.superbox.mergemysteryresort",
+    "ios": "https://apps.apple.com/us/app/merge-mystery-resort/id6808075143",
+    "website": "https://superboxgo.com"
   },
   {
     "slug": "su-muoi-nam-yen-nao",
@@ -50990,7 +51219,8 @@
     "description": "Vampire Party là game party đấu trường tối đa 4 người chơi của poncle, studio đứng sau Vampire Survivors, ra mắt ngày 18/12/2026 trên PC qua Steam. Lấy cảm hứng từ Poy Poy và Crash Bash, người chơi nhặt đá, tên lửa, vũ khí đặc biệt, thậm chí nhấc đối thủ lên để ném vào nhau. Game hỗ trợ chơi một mình, chơi chung máy, online qua mã phòng và Remote Play Together. Vampire Party miễn phí nhận về thư viện trong 48 giờ đầu, sau đó có giá 1,99 USD.",
     "seoTitle": "Tải game Vampire Party PC - Party hành động",
     "seoDescription": "Vampire Party của poncle ra mắt 18/12/2026 trên Steam, miễn phí 48 giờ đầu: game party 4 người lấy cảm hứng Poy Poy, ném đá và vũ khí vào đối thủ.",
-    "seoKeywords": "Vampire Party, tải game Vampire Party, poncle, Vampire Survivors, game party, game PC"
+    "seoKeywords": "Vampire Party, tải game Vampire Party, poncle, Vampire Survivors, game party, game PC",
+    "pcDownload": "https://store.steampowered.com/app/5711280/Vampire_Party/"
   },
   {
     "slug": "palworld",
@@ -51013,7 +51243,9 @@
     "description": "Palworld là game sinh tồn, chế tạo và thu thập sinh vật thế giới mở của Pocketpair trên PC, PS5, Xbox Series X|S và Xbox One. Người chơi chiến đấu, làm nông, xây dựng căn cứ và làm việc cùng các sinh vật bí ẩn gọi là Pal. Bản cập nhật lớn v1.1 Side by Side ra mắt 15/12/2026 cho phép chiêu mộ mọi boss tháp làm đồng hành, bổ sung độ khó Extreme cho Panthalus và World Tree Boss, 22 skin Pal mới, nội thất mới, hàng rào chéo cùng tính năng Production Queue và Batch Change Base Pals giúp quản lý căn cứ thuận tiện hơn.",
     "seoTitle": "Tải game Palworld PC, PS5, Xbox Series X|S, Xbox One - Sinh tồn",
     "seoDescription": "Palworld của Pocketpair cập nhật v1.1 Side by Side ngày 15/12/2026: chiêu mộ boss tháp, độ khó Extreme, 22 skin Pal mới trên PC, PS5 và Xbox.",
-    "seoKeywords": "Palworld, tải game Palworld, Pocketpair, Palworld Side by Side, cập nhật Palworld, game sinh tồn, game PC, game PS5, game Xbox"
+    "seoKeywords": "Palworld, tải game Palworld, Pocketpair, Palworld Side by Side, cập nhật Palworld, game sinh tồn, game PC, game PS5, game Xbox",
+    "pcDownload": "https://store.steampowered.com/app/1623730/Palworld/",
+    "website": "https://www.pocketpair.jp/palworld"
   },
   {
     "addedAt": "2026-12-19",
@@ -51035,7 +51267,8 @@
     "seoKeywords": "Wei Qing, tải game Wei Qing, Gratesca, game PC, game hành động nhập vai, game chiến thuật, Tây Hán",
     "seoTitle": "Tải game Wei Qing PC - Hành động nhập vai",
     "slug": "wei-qing",
-    "trailer": "https://www.youtube.com/watch?v=WV_vteU0S9E"
+    "trailer": "https://www.youtube.com/watch?v=WV_vteU0S9E",
+    "website": "http://www.gratesca.com/"
   },
   {
     "addedAt": "2026-12-19",
@@ -51081,7 +51314,10 @@
     "seoKeywords": "Fyora's Souls, tải game Fyora's Souls, Guangzhou Obelisk, game Android, game Soulslike, game thế giới mở",
     "seoTitle": "Tải game Fyora's Souls Android, iOS, PC - Hành động nhập vai",
     "slug": "fyora-souls",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://www.taptap.cn/app/737243",
+    "ios": "https://apps.apple.com/cn/app/id6785353852",
+    "website": "https://www.taptap.cn/app/737243"
   },
   {
     "addedAt": "2026-12-19",
@@ -51102,7 +51338,11 @@
     "seoKeywords": "Laid-Back Camp: Cook-off!, tải game Laid-Back Camp: Cook-off!, enish, game mobile, game hành động, game co-op, Yuru Camp",
     "seoTitle": "Tải game Laid-Back Camp: Cook-off! iOS, Android, PC - Hành động",
     "slug": "laid-back-camp-cook-off",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://play.google.com/store/apps/details?id=jp.enish.yurucampcampingcook",
+    "ios": "https://apps.apple.com/vn/app/laid-back-camp-cook-off/id6797799811",
+    "pcDownload": "https://store.steampowered.com/app/3882430/",
+    "website": "https://yurucamp-campingcook.enish.com/"
   },
   {
     "slug": "jujutsu-kaisen-rumble-survivaton",
@@ -51125,7 +51365,9 @@
     "description": "Jujutsu Kaisen Rumble: Survivaton là game roguelike hành động theo thể thức survivors royale do poncle (Vampire Survivors) phát triển và Shueisha Games phát hành, dự kiến ra mắt năm 2027 trên PS5, Xbox Series X|S, Nintendo Switch 2 và PC qua Steam. Tối đa 8 người chơi trực tuyến hoặc chơi đơn: tấn công tự động, diệt chú linh tích điểm, đạt 100 điểm kích hoạt Rule Addition, hai người dẫn đầu đấu 1v1 phân định thắng thua. Dàn nhân vật hơn 20 chú thuật sư gồm Panda và Aoi Todo, lên cấp xây build, tung Domain Expansion và Black Flash.",
     "seoTitle": "Tải game Jujutsu Kaisen Rumble: Survivaton PC, PS5, Xbox Series, Switch 2 - Roguelike hành động",
     "seoDescription": "Jujutsu Kaisen Rumble: Survivaton của poncle và Shueisha Games ra mắt 2027 trên PC, PS5, Xbox Series, Switch 2: survivors royale 8 người, Panda và Aoi Todo góp mặt.",
-    "seoKeywords": "Jujutsu Kaisen Rumble: Survivaton, tải game Jujutsu Kaisen Rumble: Survivaton, Shueisha Games, poncle, Jujutsu Kaisen, game roguelike, game PC, game PS5"
+    "seoKeywords": "Jujutsu Kaisen Rumble: Survivaton, tải game Jujutsu Kaisen Rumble: Survivaton, Shueisha Games, poncle, Jujutsu Kaisen, game roguelike, game PC, game PS5",
+    "pcDownload": "https://store.steampowered.com/app/4753290/JUJUTSU_KAISEN_RUMBLE_SURVIVATON/",
+    "website": "https://jjkrsurvivaton.shueisha-games.com/en/"
   },
   {
     "addedAt": "2026-12-19",
@@ -51169,7 +51411,8 @@
     "seoKeywords": "Until Dawn 2, tải game until dawn 2, Sony Interactive Entertainment, Firesprite, game kinh dị, game PS5, Dead True",
     "seoTitle": "Tải game Until Dawn 2 PS5 - Kinh dị tương tác",
     "slug": "until-dawn-2",
-    "trailer": ""
+    "trailer": "",
+    "website": "https://www.playstation.com/en-ca/games/until-dawn-2"
   },
   {
     "name": "KOF: Legacy",
@@ -51190,7 +51433,8 @@
     "seoTitle": "Tải game KOF: Legacy Android - Đối kháng RPG",
     "seoDescription": "KOF: Legacy của Ice Bird Interactive, được SNK cấp phép, là game đối kháng RPG đội hình tái hiện KOF '98 trên Android, tải miễn phí, chiêu mộ võ sĩ SSR.",
     "seoKeywords": "KOF: Legacy, tải game KOF: Legacy, Ice Bird Interactive, SNK, game đối kháng, game Android",
-    "pcDownload": ""
+    "pcDownload": "",
+    "android": "https://play.google.com/store/apps/details?id=com.kof98hd.gp"
   },
   {
     "slug": "ragnarok-project",
@@ -51265,7 +51509,8 @@
     "pcDownload": "",
     "seoTitle": "Tải game KonoSuba Machisuba Android, iOS, PC - RPG xây dựng thị trấn",
     "seoDescription": "KonoSuba Machisuba của KADOKAWA là RPG xây dựng thị trấn Axel, mở đăng ký trước tại Nhật và ra mắt 18/2/2027 trên iOS, Android, PC.",
-    "seoKeywords": "KonoSuba Machisuba, tải game KonoSuba Machisuba, KADOKAWA, RPG xây dựng thị trấn, đăng ký trước"
+    "seoKeywords": "KonoSuba Machisuba, tải game KonoSuba Machisuba, KADOKAWA, RPG xây dựng thị trấn, đăng ký trước",
+    "website": "https://konosuba-machisuba.com/"
   },
   {
     "slug": "chainsaw-man-devil-crush",
@@ -51285,7 +51530,10 @@
     "description": "Chainsaw Man Devil Crush là game match-3 puzzle đầu tiên của anime Chainsaw Man trên di động, do GOODROID (CyberAgent) phát triển và vận hành trên iOS và Android. Người chơi lập đội cùng Denji, Makima, Power và Aki Hayakawa, xếp ba mảnh cùng màu tạo combo để hạ gục các con quỷ, với dàn diễn viên lồng tiếng gốc của anime. Game miễn phí kèm mua vật phẩm trong game và đã mở đăng ký trước toàn cầu từ 18/12/2026.",
     "seoTitle": "Tải game Chainsaw Man Devil Crush iOS, Android - Match-3 puzzle",
     "seoDescription": "Chainsaw Man Devil Crush của GOODROID là game match-3 puzzle săn quỷ trên iOS và Android, đã mở đăng ký trước toàn cầu từ 18/12/2026.",
-    "seoKeywords": "Chainsaw Man Devil Crush, tải game Chainsaw Man Devil Crush, GOODROID, CyberAgent, game match-3, game anime"
+    "seoKeywords": "Chainsaw Man Devil Crush, tải game Chainsaw Man Devil Crush, GOODROID, CyberAgent, game match-3, game anime",
+    "android": "https://play.google.com/store/apps/details?id=jp.co.goodroid.chaincrush",
+    "ios": "https://apps.apple.com/us/app/chainsaw-man-devil-crush/id6819987305",
+    "website": "https://devilcrush.com/"
   },
   {
     "slug": "sakamoto-days-pocket",
@@ -51375,7 +51623,9 @@
     "seoKeywords": "007 First Light, tải game 007 First Light, IO Interactive, James Bond, game hành động phiêu lưu",
     "seoTitle": "Tải game 007 First Light PlayStation 5, Xbox Series X|S, PC, Nintendo Switch 2 - Hành động phiêu lưu",
     "slug": "007-first-light",
-    "trailer": ""
+    "trailer": "",
+    "pcDownload": "https://store.steampowered.com/app/3768760/007_First_Light/",
+    "website": "https://ioi.dk/007firstlightgame"
   },
   {
     "slug": "soulcalibur",
@@ -51398,7 +51648,9 @@
     "seoDescription": "Soulcalibur là series đối kháng 3D dùng vũ khí của Bandai Namco từ Soul Edge 1996, phần mới nhất Soulcalibur VI trên PC, PS4, Xbox One, kỷ niệm 30 năm năm 2026.",
     "seoKeywords": "Soulcalibur, tải game Soulcalibur, Bandai Namco, Soulcalibur VI, Soul Edge, game đối kháng, game PC, game PS4, game Xbox One",
     "rating": 8.7,
-    "addedAt": "2026-12-22"
+    "addedAt": "2026-12-22",
+    "pcDownload": "https://store.steampowered.com/app/544750/SOULCALIBUR_VI",
+    "website": "https://www.bandainamcoent.com/games/soulcalibur-vi"
   },
   {
     "slug": "nam-de-khoi-binh",
@@ -51442,7 +51694,9 @@
     "seoKeywords": "PRAGMATA, tải game PRAGMATA, Capcom, Hugh, Diana, game hành động phiêu lưu, game PC, game PS5, game Xbox Series X|S, game Nintendo Switch 2",
     "seoTitle": "Tải game PRAGMATA PC, PlayStation 5, Xbox Series X|S, Nintendo Switch 2 - Hành động phiêu lưu",
     "slug": "pragmata",
-    "trailer": ""
+    "trailer": "",
+    "pcDownload": "https://store.steampowered.com/app/3357650/PRAGMATA/",
+    "website": "https://capcom-games.com/pragmata"
   },
   {
     "slug": "marvel-future-fight",
@@ -51462,7 +51716,8 @@
     "description": "MARVEL Future Fight là game RPG hành động di động của Netmarble, nơi người chơi tập hợp đội hình siêu anh hùng và phản diện Marvel để chiến đấu qua các nhiệm vụ cốt truyện và chế độ đối kháng. Game có hơn 170 triệu người chơi toàn cầu trên Android và iOS, liên tục cập nhật nhân vật, uniform và sự kiện theo các phim Marvel Studios, mới nhất là đợt hợp tác Avengers: Doomsday ra mắt Part 1 ngày 22/12/2026.",
     "seoTitle": "Tải game MARVEL Future Fight Android, iOS - RPG hành động",
     "seoDescription": "MARVEL Future Fight của Netmarble là game RPG hành động di động trên Android và iOS với hơn 170 triệu người chơi, cập nhật Avengers: Doomsday Part 1 ngày 22/12/2026.",
-    "seoKeywords": "MARVEL Future Fight, tải game MARVEL Future Fight, Netmarble, Avengers Doomsday, game RPG hành động, game Marvel"
+    "seoKeywords": "MARVEL Future Fight, tải game MARVEL Future Fight, Netmarble, Avengers Doomsday, game RPG hành động, game Marvel",
+    "website": "http://marvelfuturefight.netmarble.com"
   },
   {
     "slug": "rf-online-next",
@@ -51483,7 +51738,11 @@
     "seoDescription": "RF ONLINE NEXT của Netmarble là MMORPG khoa học viễn tưởng trên PC, Android, iOS, hậu duệ RF Online với Biosuit, MAU, Animus và chiến tranh quy mô lớn.",
     "seoKeywords": "RF ONLINE NEXT, tải game RF ONLINE NEXT, Netmarble, RF Online, game MMORPG, game PC, game Android, game iOS",
     "rating": 9.0,
-    "addedAt": "2026-12-22"
+    "addedAt": "2026-12-22",
+    "android": "https://play.google.com/store/apps/details?id=com.netmarble.rfnext",
+    "ios": "https://apps.apple.com/us/app/rf-online-next/id6740848451",
+    "pcDownload": "https://rfonlinenextgb.netmarble.com",
+    "website": "https://rfonlinenextgb.netmarble.com"
   },
   {
     "slug": "guns-of-eschaton",
@@ -51505,7 +51764,9 @@
     "seoTitle": "Tải game Guns of Eschaton PC, PS5, Xbox Series X|S - FPS Soulslike",
     "seoDescription": "Guns of Eschaton của Eschatology Entertainment và 4Divinity ra mắt 8/12/2026 trên PC, PS5, Xbox Series X|S: FPS Soulslike miền viễn Tây tận thế, co-op 2 người.",
     "seoKeywords": "Guns of Eschaton, tải game Guns of Eschaton, 4Divinity, Eschatology Entertainment, game FPS, game Soulslike, game PC, game PS5, game Xbox",
-    "addedAt": "2026-12-22"
+    "addedAt": "2026-12-22",
+    "pcDownload": "https://store.steampowered.com/app/3734220/Guns_of_Eschaton/",
+    "website": "https://www.4divinity.com/gunsofeschaton"
   },
   {
     "slug": "alundra",
@@ -51524,7 +51785,8 @@
     "seoDescription": "Alundra là game nhập vai hành động kinh điển trên PlayStation năm 1997, kể về chàng trai có khả năng bước vào giấc mơ của người khác để giải mã bí ẩn và chiến đấu với quái vật. Bản Steam dự kiến ra mắt 30/12/2026 đang gây tranh cãi về bản quyền.",
     "seoKeywords": "Alundra, Alundra Nhập vai hành động, Alundra PC, Alundra Kaeru Interactive, trailer Alundra",
     "rating": 8.5,
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "pcDownload": "https://store.steampowered.com/app/5678890/Alundra/"
   },
   {
     "slug": "team-buddies",
@@ -51543,7 +51805,8 @@
     "seoDescription": "Team Buddies là game hành động chiến thuật của Psygnosis ra mắt năm 2000, nơi người chơi thu thập thùng hàng, ghép tạo vũ khí và đơn vị để phá hủy căn cứ đối thủ. Bản Steam mở bán 6/12/2026 với chơi mạng và chia màn hình 4 người.",
     "seoKeywords": "Team Buddies, Team Buddies Chiến thuật hành động, Team Buddies PC, Team Buddies Kaeru Interactive, trailer Team Buddies",
     "rating": 7.8,
-    "addedAt": "2026-12-23"
+    "addedAt": "2026-12-23",
+    "pcDownload": "https://store.steampowered.com/app/3521810/Team_Buddies/"
   },
   {
     "category": "pc",
@@ -51559,7 +51822,8 @@
     "rating": 8.6,
     "seoTitle": "Tải game CROSSFIRE PC - Bắn súng FPS",
     "slug": "crossfire",
-    "trailer": ""
+    "trailer": "",
+    "website": "https://esportsworldcup.com/en/competitions/2027/crossfire"
   },
   {
     "category": "mobile",
@@ -51596,7 +51860,8 @@
     "rating": 8.9,
     "seoTitle": "Tải game Ragnarok M: Eternal Love 2 Android, iOS, PC - MMORPG",
     "slug": "ragnarok-m-eternal-love-2",
-    "trailer": ""
+    "trailer": "",
+    "website": "https://www.taptap.cn/app/737471"
   },
   {
     "slug": "the-legend-of-zelda-ocarina-of-time",
@@ -51607,12 +51872,13 @@
       "Nintendo Switch 2"
     ],
     "category": "pc-console",
-    "icon": "https://i.postimg.cc/pVjfCXH4/zelda-cover.webp",
-    "cover": "https://i.postimg.cc/pVjfCXH4/zelda-cover.webp",
+    "icon": "{{ICON}}",
+    "cover": "{{COVER}}",
     "trailer": "",
     "rating": 8.7,
     "description": "The Legend of Zelda: Ocarina of Time là bản remake từ đầu của kinh điển Nintendo 64 năm 1998, do Nintendo phát hành độc quyền trên Switch 2 ngày 5/11/2026. Người chơi vào vai Link du hành thời gian, giải đố hầm ngục và dùng sáo ocarina để cứu Hyrule.",
-    "seoTitle": "Tải game The Legend of Zelda: Ocarina of Time Nintendo Switch 2 - Phiêu lưu hành động"
+    "seoTitle": "Tải game The Legend of Zelda: Ocarina of Time Nintendo Switch 2 - Phiêu lưu hành động",
+    "website": "https://www.nintendo.com/us/store/products/the-legend-of-zelda-ocarina-of-time-switch-2/"
   },
   {
     "category": "pc-console",
@@ -51631,7 +51897,9 @@
     "rating": 9.1,
     "seoTitle": "Tải game Persona 4 Revival PlayStation 5, Xbox Series X|S, PC, Nintendo Switch 2 - JRPG",
     "slug": "persona-4-revival",
-    "trailer": "https://www.youtube.com/watch?v=ixPT-6WDw6c"
+    "trailer": "https://www.youtube.com/watch?v=ixPT-6WDw6c",
+    "pcDownload": "https://store.steampowered.com/app/2963950/Persona_4_Revival/",
+    "website": "https://asia.sega.com/p4r/en/"
   },
   {
     "category": "pc-console",
@@ -51650,7 +51918,11 @@
     "rating": 8.7,
     "seoTitle": "Tải game Arknights: Endfield PC, PlayStation 5, Android, iOS - RPG chiến thuật",
     "slug": "arknights-endfield",
-    "trailer": ""
+    "trailer": "",
+    "android": "https://play.google.com/store/apps/details?id=com.gryphline.endfield.gp",
+    "ios": "https://apps.apple.com/us/app/arknights-endfield/id6752642477",
+    "pcDownload": "https://store.steampowered.com/app/4732690/Arknights_Endfield/",
+    "website": "https://endfield.gryphline.com"
   },
   {
     "slug": "gunbow",
@@ -51687,7 +51959,8 @@
     "website": "",
     "rating": 8.8,
     "seoTitle": "Tải game Minecraft Dungeons iOS - Nhập vai hành động",
-    "addedAt": "2026-12-24"
+    "addedAt": "2026-12-24",
+    "ios": "https://apps.apple.com/us/app/minecraft-dungeons/id6841177668"
   },
   {
     "slug": "tu-tien-giay",
@@ -51722,7 +51995,8 @@
     "rating": 7.4,
     "seoTitle": "Tải game Desert Series MMO (nền tảng chưa công bố) - MMO",
     "slug": "desert-series-mmo",
-    "trailer": ""
+    "trailer": "",
+    "website": "https://www.pearlabyss.com"
   },
   {
     "addedAt": "2026-12-25",
@@ -51740,7 +52014,8 @@
     "seoTitle": "Tải game Drifters: Nightmare Survival Android - Bắn súng extraction kinh dị",
     "slug": "drifters-nightmare-survival",
     "trailer": "",
-    "website": ""
+    "website": "",
+    "android": "https://play.google.com/store/apps/details?id=com.roblox.drifters"
   },
   {
     "addedAt": "2026-12-25",
@@ -51757,7 +52032,9 @@
     "rating": 8.9,
     "seoTitle": "Tải game Sea of Stars PC - Nhập vai theo lượt",
     "slug": "sea-of-stars",
-    "trailer": ""
+    "trailer": "",
+    "pcDownload": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+    "website": "https://seaofstarsgame.co"
   },
   {
     "category": "pc",
@@ -51773,6 +52050,8 @@
     "rating": 8.6,
     "seoTitle": "Tải game WonderPaws PC - Mô phỏng",
     "slug": "wonderpaws",
-    "trailer": ""
+    "trailer": "",
+    "pcDownload": "https://store.steampowered.com/app/5057350/WonderPaws/",
+    "website": "https://www.wonderpawsgame.com/"
   }
 ]
