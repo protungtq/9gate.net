@@ -52035,5 +52035,23 @@
     "slug": "sea-of-stars",
     "trailer": "",
     "website": "https://seaofstarsgame.co"
+  },
+  {
+    "category": "pc",
+    "cover": "https://i.postimg.cc/Z5RK2Jw1/wonderpaws-cover.webp",
+    "description": "WonderPaws là game mô phỏng đời sống của Cat Paw Latte và Farlight Games, đưa người chơi đến Paw City, thành phố do động vật xây dựng, để sống, trang trí nhà và kết bạn cùng các cư dân đặc biệt.",
+    "genre": "Mô phỏng",
+    "icon": "https://i.postimg.cc/Z5RK2Jw1/wonderpaws-cover.webp",
+    "name": "WonderPaws",
+    "pcDownload": "https://store.steampowered.com/app/5057350/WonderPaws/",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "Farlight Games",
+    "rating": 8.6,
+    "seoTitle": "Tải game WonderPaws PC - Mô phỏng",
+    "slug": "wonderpaws",
+    "trailer": "",
+    "website": "https://www.wonderpawsgame.com/"
   }
 ]
