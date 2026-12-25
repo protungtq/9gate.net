@@ -36,6 +36,8 @@ Hệ thống chiến đấu theo lượt của Sea of Stars kết hợp canh th�
 
 Bản Sunset Edition được tặng kèm DLC Throes of the Watchmaker, chuyến phiêu lưu hậu truyện hơn 8 giờ đưa hai nhân vật chính vào Horloge, thế giới đồng hồ thu nhỏ, với khu vực, hầm ngục, câu đố và trùm mới, cũng hỗ trợ co-op 3 người. Trên Steam, Sea of Stars: Sunset Edition có giá thường 34,99 USD.
 
+Anh em xem thêm [cảm nhận Sea of Stars](https://game8.info/sea-of-stars-mien-phi-epic-minh-nhan-ngay/) và [hướng dẫn nhận Sea of Stars miễn phí](https://gamethuviet.com/p/sea-of-stars-mien-phi-epic-cach-nhan/) nhé.
+
 ## Hỏi nhanh
 
 **Sea of Stars miễn phí trên Epic đến khi nào?**
