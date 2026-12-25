@@ -52053,5 +52053,22 @@
     "trailer": "",
     "pcDownload": "https://store.steampowered.com/app/5057350/WonderPaws/",
     "website": "https://www.wonderpawsgame.com/"
+  },
+  {
+    "category": "pc",
+    "cover": "https://i.postimg.cc/9QdrHcTB/phong-than-2-0-cover.webp",
+    "description": "Phong Thần 2.0 là game MMORPG PC mới của Kingsoft do VNGGames phát hành độc quyền tại Việt Nam, tiếp nối vũ trụ Tam Giới sau hơn 20 năm đồng hành cùng game thủ Việt. Ngày ra mắt chính thức chưa được công bố.",
+    "genre": "MMORPG",
+    "icon": "https://i.postimg.cc/9QdrHcTB/phong-than-2-0-cover.webp",
+    "name": "Phong Thần 2.0",
+    "platforms": [
+      "PC"
+    ],
+    "publisher": "VNGGames",
+    "rating": 8.7,
+    "seoTitle": "Tải game Phong Thần 2.0 PC - MMORPG",
+    "slug": "phong-than-2-0",
+    "trailer": "",
+    "website": "https://www.facebook.com/phongthan20.vnggames"
   }
 ]
