@@ -16,7 +16,7 @@ Chủ Công Cứu Thành do VTC Game phát hành tại Việt Nam trên mobile l
 - **Nhà phát hành:** VTC Game
 - **Nền tảng:** Android, iOS
 - **Thể loại:** Thủ thành, chiến thuật, Roguelike
-- **Trạng thái:** Sắp ra mắt, chưa công bố ngày cụ thể
+- **Trạng thái:** Ra mắt 9h ngày 29/12/2026
 
 ![Thủ thành Tam Quốc trong Chủ Công Cứu Thành](https://i.postimg.cc/KYswRNNn/chu-cong-a-img1.webp)
 
@@ -49,7 +49,7 @@ Ngoài thủ thành PvE, Chủ Công Cứu Thành có các hình thức PvP cá 
 ## Hỏi nhanh
 
 **Chủ Công Cứu Thành ra mắt khi nào?**
-VTC Game chưa công bố ngày cụ thể; game đang ở trạng thái sắp ra mắt.
+Game chính thức ra mắt lúc 9h ngày 29/12/2026.
 
 **Random Build trong game là gì?**
 Là cơ chế chọn thẻ kỹ năng ngẫu nhiên trong trận để xây dựng sức mạnh, khiến mỗi trận đấu có hướng phát triển khác nhau.

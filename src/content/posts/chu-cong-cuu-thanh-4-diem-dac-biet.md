@@ -8,7 +8,7 @@ type: "Cập nhật"
 tags: ["Chủ Công Cứu Thành", "tải game Chủ Công Cứu Thành", "VTC Game", "Chủ Công Cứu Thành có gì đặc biệt", "Thủ thành", "Roguelike"]
 ---
 
-Nếu chỉ nhìn đồ họa chibi, Chủ Công Cứu Thành dễ bị xem là một game Tam Quốc nhẹ nhàng. Nhưng VTC Game đang đặt cược vào bốn điểm: thủ thành đông quân, Random Build biến hóa, dàn danh tướng quen thuộc và nhịp trận ngắn kiểu dễ chơi, khó thắng. Game sắp ra mắt trên Android và iOS, ngày cụ thể chưa được công bố.
+Nếu chỉ nhìn đồ họa chibi, Chủ Công Cứu Thành dễ bị xem là một game Tam Quốc nhẹ nhàng. Nhưng VTC Game đang đặt cược vào bốn điểm: thủ thành đông quân, Random Build biến hóa, dàn danh tướng quen thuộc và nhịp trận ngắn kiểu dễ chơi, khó thắng. Game ra mắt trên Android và iOS lúc 9h ngày 29/12/2026.
 
 ## Thông tin nhanh
 
@@ -48,7 +48,7 @@ Thao tác đơn giản, nhịp trận nhanh, không cần cày từ sáng tới 
 Cơ chế Random Build Roguelike trong game thủ thành Tam Quốc, khiến mỗi trận có hướng xây dựng sức mạnh khác nhau.
 
 **Game đã ra mắt chưa?**
-Chưa. VTC Game chưa công bố ngày ra mắt cụ thể.
+Game ra mắt lúc 9h ngày 29/12/2026.
 
 **Người mới chơi có khó không?**
 Thao tác đơn giản và trận ngắn, nhưng độ khó tăng dần theo tiến trình.
