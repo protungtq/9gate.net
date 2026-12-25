@@ -32,7 +32,7 @@ Persona 4 Revival đưa người chơi trở lại thị trấn Inaba, nơi kên
 
 ## Lịch ra mắt và đặt trước
 
-Game đã mở đặt trước trên [Steam](https://store.steampowered.com/app/2963950/Persona_4_Revival/) với giá 69,99 USD cho bản tiêu chuẩn, cùng các bản Digital Deluxe và Digital Premium kèm trang phục, Persona và nhạc bổ sung. Trang Steam hiện hiển thị ngày 17/2/2027 do chênh lệch múi giờ, trong khi ngày phát hành chính thức Atlus công bố là 18/2/2027. Bản Nintendo Switch 2 sẽ đến sau vào ngày 20/5/2027. Hỗ trợ tiếng Việt hiện chưa được công bố chính thức.
+Game đã mở đặt trước trên Steam với giá 69,99 USD cho bản tiêu chuẩn, cùng các bản Digital Deluxe và Digital Premium kèm trang phục, Persona và nhạc bổ sung. Trang Steam hiện hiển thị ngày 17/2/2027 do chênh lệch múi giờ, trong khi ngày phát hành chính thức Atlus công bố là 18/2/2027. Bản Nintendo Switch 2 sẽ đến sau vào ngày 20/5/2027. Hỗ trợ tiếng Việt hiện chưa được công bố chính thức.
 
 Anh em muốn đọc [cảm nhận cá nhân về Persona 4 Revival](https://game8.info/persona-4-revival-2-trieu-wishlist-minh-cho-inaba/) hoặc xem [góc nhìn cộng đồng chờ Persona 4 Revival](https://gamethuviet.com/p/persona-4-revival-2-trieu-wishlist-anh-em-cho-gi/) có thể ghé qua hai bài viết liên quan.
 

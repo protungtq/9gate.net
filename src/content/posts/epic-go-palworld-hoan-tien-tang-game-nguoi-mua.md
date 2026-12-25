@@ -21,7 +21,7 @@ Epic Games Store đã gỡ Palworld, game sinh tồn thế giới mở của Poc
 - **Quyền lợi người mua trên Epic:** Hoàn tiền mua game và được tặng Palworld miễn phí
 - **Ngày Palworld trở lại Epic Games Store:** Chưa được công bố, Epic chỉ nói sẽ trở lại sớm
 - **Trang chính thức:** https://www.pocketpair.jp/palworld
-- **Steam:** https://store.steampowered.com/app/1623730/Palworld/
+- **Steam:** 
 
 ![Palworld của Pocketpair](https://i.ibb.co/mLMR4kJ/palworld-icon.webp)
 

@@ -27,5 +27,5 @@ Trong Petit Planet, người chơi vào vai một **Planet Tender** - người c
 Petit Planet chơi hoàn toàn miễn phí, doanh thu đến từ các vật phẩm thời trang và nội thất trong game. Dung lượng trống cần chuẩn bị trước khi tải: khoảng 18 GB trên PC, 12 GB trên Android và 10 GB trên iOS.
 
 - **Trang chủ:** https://planet.hoyoverse.com
-- **Android:** https://play.google.com/store/apps/details?id=com.HoYoverse.Planet
-- **iOS:** https://apps.apple.com/app/id6776621908
+- **Android:** 
+- **iOS:** 

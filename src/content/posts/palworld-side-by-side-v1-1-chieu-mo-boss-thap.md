@@ -19,7 +19,7 @@ Pocketpair đã phát hành bản cập nhật v1.1 Side by Side cho Palworld v�
 - **Thể loại:** Sinh tồn, chế tạo, thu thập sinh vật
 - **Nền tảng:** PC, PS5, Xbox Series X|S và Xbox One
 - **Bản cập nhật:** v1.1 Side by Side, ra mắt 15/12/2026
-- **Tải game:** [Palworld trên Steam](https://store.steampowered.com/app/1623730/Palworld/) · [Trang chính thức](https://www.pocketpair.jp/palworld)
+- **Tải game:** Palworld trên Steam · [Trang chính thức](https://www.pocketpair.jp/palworld)
 
 ## Boss tháp giờ chiến đấu bên cạnh người chơi
 

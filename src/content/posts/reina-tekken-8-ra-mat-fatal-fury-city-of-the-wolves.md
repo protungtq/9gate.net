@@ -19,7 +19,7 @@ Reina từ TEKKEN 8 đã chính thức ra mắt trong FATAL FURY: City of the Wo
 - **Ngày ra mắt Reina:** 17/12/2026, nhân vật DLC thứ 7 của Season Pass 3
 - **Giá Season Pass 3:** 19,99 USD / 19,99 EUR
 - **Lồng tiếng Reina:** Kate Clarke (tiếng Anh), Asami Seto (tiếng Nhật)
-- **Tải game:** [Steam](https://store.steampowered.com/app/2492040) | [Trang chính thức](https://www.snk-corp.co.jp/official/fatalfury-cotw/)
+- **Tải game:** Steam | [Trang chính thức](https://www.snk-corp.co.jp/official/fatalfury-cotw/)
 
 ## Tia sét tím Reina đổ bộ South Town
 

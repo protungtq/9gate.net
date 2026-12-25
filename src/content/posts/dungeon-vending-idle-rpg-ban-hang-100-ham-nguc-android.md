@@ -19,7 +19,7 @@ Dungeon Vending: Idle RPG là game nhập vai nhàn rỗi của nhà phát tri�
 - **Trạng thái:** Đã phát hành trên Google Play, cập nhật ghi ngày 17/12/2026
 - **Giá:** Miễn phí, có quảng cáo và mua vật phẩm trong game
 - **Ngôn ngữ:** Hàn, Anh, Nhật, Trung giản thể và Trung phồn thể; chưa có tiếng Việt
-- **Tải game:** [Google Play](https://play.google.com/store/apps/details?id=com.jet.dungeonvending)
+- **Tải game:** Google Play
 
 ## Bán hàng xuyên 100 hầm ngục
 

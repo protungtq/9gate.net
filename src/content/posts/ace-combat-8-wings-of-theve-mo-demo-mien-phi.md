@@ -42,7 +42,7 @@ Trên PC, cấu hình tối thiểu theo Steam gồm Windows 11, CPU Intel Core 
 
 ![Đội hình tiêm kích trong hangar ở Ace Combat 8: Wings of Theve](https://i.postimg.cc/zGXCDm87/ace-combat-8-img2.webp)
 
-Người chơi PS5 tải demo trên PlayStation Store, người chơi Xbox Series X|S tải trên Xbox Store, còn người chơi PC tải bản demo miễn phí ngay trên [trang Steam của Ace Combat 8: Wings of Theve](https://store.steampowered.com/app/2288340/ACE_COMBAT_8_WINGS_OF_THEVE/). Lưu ý chọn đúng mục demo miễn phí thay vì bản đầy đủ khi cài đặt.
+Người chơi PS5 tải demo trên PlayStation Store, người chơi Xbox Series X|S tải trên Xbox Store, còn người chơi PC tải bản demo miễn phí ngay trên trang Steam của Ace Combat 8: Wings of Theve. Lưu ý chọn đúng mục demo miễn phí thay vì bản đầy đủ khi cài đặt.
 
 ## Hỏi nhanh
 

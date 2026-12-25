@@ -20,7 +20,7 @@ Shueisha Games vừa công bố Panda và Aoi Todo là hai nhân vật chơi đ�
 - **Thể loại:** Roguelike hành động, survivors royale
 - **Nền tảng:** PS5, Xbox Series X|S, Nintendo Switch 2, PC (Steam)
 - **Thời điểm ra mắt:** Năm 2027
-- **Trang Steam:** [Jujutsu Kaisen Rumble: Survivaton trên Steam](https://store.steampowered.com/app/4753290/JUJUTSU_KAISEN_RUMBLE_SURVIVATON/)
+- **Trang Steam:** Jujutsu Kaisen Rumble: Survivaton trên Steam
 
 ## Panda và Aoi Todo gia nhập dàn nhân vật
 

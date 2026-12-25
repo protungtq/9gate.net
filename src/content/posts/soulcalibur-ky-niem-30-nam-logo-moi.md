@@ -19,7 +19,7 @@ Bandai Namco đã chính thức khởi động chuỗi kỷ niệm 30 năm của
 - **Mốc kỷ niệm:** 20/12/2026, tròn 30 năm bản console của Soul Edge (tên quốc tế Soul Blade) ra mắt trên PlayStation tại Nhật ngày 20/12/1996
 - **Game mới:** Chưa được công bố; Bandai Namco mới hé lộ logo 30 năm và video tri ân
 - **Trang chính thức:** [Soulcalibur VI trên Bandai Namco](https://www.bandainamcoent.com/games/soulcalibur-vi)
-- **Tải game:** [Steam](https://store.steampowered.com/app/544750/SOULCALIBUR_VI)
+- **Tải game:** Steam
 
 ## Logo 30 năm và thông điệp "The Legend Will Never Die"
 

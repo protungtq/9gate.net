@@ -22,7 +22,7 @@ Trong hầm ngục còn có các NPC quỷ và thiên thần tại các thánh �
 
 ## Thông tin tải game
 
-- **Android:** https://play.google.com/store/apps/details?id=com.threeansoft.killdemons
+- **Android:** 
 - **Trailer:** https://www.youtube.com/watch?v=Piqyykxr-oM
 
 Lưu ý: game có cảnh máu me và bạo lực thường xuyên trong chiến đấu, có mua vật phẩm trong ứng dụng (bao gồm vật phẩm ngẫu nhiên), và chơi được mà không cần kết nối mạng.

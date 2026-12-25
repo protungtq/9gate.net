@@ -16,7 +16,7 @@ Minecraft Dungeons đã bất ngờ lên iPhone và iPad ngày 16/12/2026. Bản
 - **Nhà phát hành:** Mojang
 - **Nền tảng:** iOS
 - **Thể loại:** Nhập vai hành động
-- **Trang chính thức:** [Tại đây](https://apps.apple.com/us/app/minecraft-dungeons/id6841177668)
+- **Trang chính thức:** Tại đây
 
 ![Minecraft Dungeons](https://i.postimg.cc/1Xp7N5jM/minecraft-dungeons-img1.webp)
 

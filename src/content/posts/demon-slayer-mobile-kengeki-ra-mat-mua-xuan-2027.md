@@ -43,11 +43,11 @@ Ngoài chiến trường, khu vực Town là nơi người chơi thư giãn và 
 
 ## Đăng ký trước và lịch test kín
 
-Đăng ký trước đã bắt đầu mở theo từng đợt trên [Google Play](https://play.google.com/store/apps/details?id=com.aniplex.kimetsu.ww) và [App Store](https://apps.apple.com/jp/app/id6802253691); thời điểm mở có thể khác nhau theo từng cửa hàng và khu vực, hiện chưa xác nhận đã mở tại Việt Nam. Lưu ý ngày 31/5/2027 hiển thị trên App Store chỉ là ngày giữ chỗ, không phải ngày ra mắt chính thức — Aniplex mới chốt khung mùa xuân 2027.
+Đăng ký trước đã bắt đầu mở theo từng đợt trên Google Play và App Store; thời điểm mở có thể khác nhau theo từng cửa hàng và khu vực, hiện chưa xác nhận đã mở tại Việt Nam. Lưu ý ngày 31/5/2027 hiển thị trên App Store chỉ là ngày giữ chỗ, không phải ngày ra mắt chính thức — Aniplex mới chốt khung mùa xuân 2027.
 
 Chiến dịch đăng ký trước tại Nhật đặt mốc thưởng tới 500.000 lượt đăng ký, gồm icon X của Tanjiro, Nezuko, Zenitsu, Inosuke ở mốc 100.000, nhân vật UR phe Quân đoàn ở mốc 200.000, nhân vật UR phe Quỷ ở mốc 300.000 và Demon Slayer Pals UR ở hai mốc 400.000–500.000. Khi game mở cửa, người chơi đăng nhập còn nhận gói quà gồm lượng đá quay gacha tương đương 30 lượt quay cùng nhân vật SR tự chọn trong nhóm ra mắt đầu tiên.
 
-Trước ngày phát hành, đợt test kín mạng (closed network test) sẽ diễn ra tại Nhật từ 14–17/1/2027 để kiểm tra tải máy chủ và độ ổn định kết nối. Game cũng xuất hiện tại gian hàng Aniplex ở Jump Festa 2027 ngày 19–20/12/2026. Chi tiết chính thức xem tại [trang chủ Kengeki](https://game.kimetsu.com/app/en/) và [trailer công bố](https://www.youtube.com/watch?v=moQ9pXDx3Oo).
+Trước ngày phát hành, đợt test kín mạng (closed network test) sẽ diễn ra tại Nhật từ 14–17/1/2027 để kiểm tra tải máy chủ và độ ổn định kết nối. Game cũng xuất hiện tại gian hàng Aniplex ở Jump Festa 2027 ngày 19–20/12/2026. Chi tiết chính thức xem tại trang chủ Kengeki và [trailer công bố](https://www.youtube.com/watch?v=moQ9pXDx3Oo).
 
 ## Hỏi nhanh
 

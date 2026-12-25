@@ -21,7 +21,7 @@ Laid-Back Camp: Cook-off! của enish Inc. đã mở đăng ký trước trên A
 - **Chế độ chơi:** 1-4 người, chơi đơn hoặc co-op online
 - **Ngôn ngữ:** Nhật, Anh, Thái, Pháp, Ý, Đức, Tây Ban Nha, Bồ Đào Nha (Brazil), Ba Lan, Nga, Trung giản thể, Trung phồn thể, Hàn; lồng tiếng chỉ tiếng Nhật; chưa có tiếng Việt
 - **Cấu hình khuyến nghị:** Thiết bị RAM 4 GB trở lên; bản iOS yêu cầu iOS 18.0 trở lên, dung lượng khoảng 440 MB
-- **Đăng ký trước:** [App Store](https://apps.apple.com/vn/app/laid-back-camp-cook-off/id6797799811) · [Google Play](https://play.google.com/store/apps/details?id=jp.enish.yurucampcampingcook) · [Steam](https://store.steampowered.com/app/3882430/)
+- **Đăng ký trước:** App Store · Google Play · Steam
 
 ## Cắm trại chill nhưng việc thì không chill chút nào
 

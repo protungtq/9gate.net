@@ -39,7 +39,7 @@ Khi phòng tuyến sắp vỡ, người chơi có thể trực tiếp điều kh
 
 Chiến dịch của Last Hope: Final Stand có lồng tiếng đầy đủ với Trung úy Kiara và trí tuệ nhân tạo A.U.R.A. dẫn dắt người chơi từ màn hướng dẫn. Mỗi màn kết thúc bằng đợt boss, kèm yếu tố môi trường như bão cát che khuất tầm nhìn. Sau khi hoàn thành chiến dịch và nâng cấp công trình, vũ khí, bộ bài, chế độ Vô tận mở ra để kiểm chứng giới hạn của pháo đài.
 
-Người chơi Android có thể tải bản thử nghiệm miễn phí trên Google Play tại https://play.google.com/store/apps/details?id=com.KalamTech.LastHope . Phiên bản iOS và ngày ra mắt chính thức hiện chưa được công bố.
+Người chơi Android có thể tải bản thử nghiệm miễn phí trên Google Play tại  . Phiên bản iOS và ngày ra mắt chính thức hiện chưa được công bố.
 
 ## Hỏi nhanh
 

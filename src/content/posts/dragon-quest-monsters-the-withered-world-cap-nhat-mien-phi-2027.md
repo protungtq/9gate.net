@@ -22,7 +22,7 @@ Dragon Quest Monsters: The Withered World, game nhập vai nuôi quái của Squ
 - **Giá game:** 59,99 USD bản Standard, 94,99 USD bản Digital Deluxe trên Steam tại Mỹ; có bản chơi thử miễn phí
 - **Cập nhật miễn phí:** Đầu tháng 1/2027, ra mắt cùng đợt bảo trì; chưa có ngày cụ thể
 - **Nội dung cập nhật:** Tính năng Battle Arena mới, dungeon có bố cục luôn thay đổi, The Wrangler's Cauldron và 3 quái vật hạng cao mới
-- **Steam:** [Dragon Quest Monsters: The Withered World trên Steam](https://store.steampowered.com/app/3681610/DRAGON_QUEST_MONSTERS_The_Withered_World/)
+- **Steam:** Dragon Quest Monsters: The Withered World trên Steam
 - **Square Enix Store:** [Dragon Quest Monsters: The Withered World](https://na.store.square-enix-games.com/dragon-quest-monsters-the-withered-world)
 
 ## Bản cập nhật miễn phí tháng 1/2027 gồm những gì?

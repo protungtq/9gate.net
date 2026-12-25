@@ -22,7 +22,7 @@ tags: ["Sea of Stars", "tải game Sea of Stars", "Sabotage Studio", "Sea of Sta
 
 ## Cách nhận Sea of Stars miễn phí
 
-Người chơi đăng nhập tài khoản Epic Games, mở [trang Sea of Stars: Sunset Edition trên Epic Games Store](https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97), bấm nút nhận game và hoàn tất đơn hàng 0 đồng trước thời hạn trên. Sau khi nhận, game nằm vĩnh viễn trong thư viện và có thể tải về chơi bất cứ lúc nào, kể cả khi chương trình tặng game đã kết thúc.
+Người chơi đăng nhập tài khoản Epic Games, mở trang Sea of Stars: Sunset Edition trên Epic Games Store, bấm nút nhận game và hoàn tất đơn hàng 0 đồng trước thời hạn trên. Sau khi nhận, game nằm vĩnh viễn trong thư viện và có thể tải về chơi bất cứ lúc nào, kể cả khi chương trình tặng game đã kết thúc.
 
 ![Chiến đấu theo lượt trong Sea of Stars](https://i.postimg.cc/c4YnX6GG/sea-of-stars-img1.webp)
 

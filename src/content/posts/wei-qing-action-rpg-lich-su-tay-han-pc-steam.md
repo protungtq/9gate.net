@@ -22,7 +22,7 @@ Wei Qing của Gratesca đã mở trang Steam cho PC, cho phép người chơi t
 - **Chế độ chơi:** Chơi đơn, hỗ trợ tay cầm đầy đủ
 - **Ngôn ngữ:** Tiếng Anh, tiếng Trung giản thể, tiếng Trung phồn thể, tiếng Nhật, tiếng Hàn; chưa có tiếng Việt
 - **Cấu hình tối thiểu:** Windows 10 64-bit, Intel Core i5-6500, RAM 8 GB, GeForce GTX 1060, trống 30 GB
-- **Trang Steam:** [Wei Qing trên Steam](https://store.steampowered.com/app/4583600/Wei_Qing/)
+- **Trang Steam:** Wei Qing trên Steam
 
 ## Từ thân phận thấp kém tới Đại tướng quân thời Tây Hán
 

@@ -23,7 +23,7 @@ Totopia là game mô phỏng cuộc sống kết hợp party game nhiều ngư�
 - **Giá:** Miễn phí tải, có mua vật phẩm trong game
 - **Ngôn ngữ beta:** Anh, Đức, Pháp, Tây Ban Nha, Bồ Đào Nha, Thái, Indonesia; chưa có tiếng Việt
 - **Trang chính thức:** [playtotopia.com](https://www.playtotopia.com/)
-- **Tải game:** [Google Play](https://play.google.com/store/apps/details?id=com.asia.totopia) · [Steam](https://store.steampowered.com/app/3897280/Totopia)
+- **Tải game:** Google Play · Steam
 
 ## Fashion Fes Beta có gì đáng chú ý?
 

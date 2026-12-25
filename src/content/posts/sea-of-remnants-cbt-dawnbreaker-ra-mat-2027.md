@@ -21,7 +21,7 @@ Sea of Remnants, game RPG phiêu lưu đại dương phong cách Puppet Punk c�
 - **Ra mắt chính thức:** Năm 2027 theo trang Steam, chưa công bố ngày cụ thể
 - **Tiếng Việt:** Chưa được công bố chính thức
 - **Trang chủ:** https://www.seaofremnants.com/
-- **Steam:** https://store.steampowered.com/app/3633680/Sea_of_Remnants/
+- **Steam:** 
 
 ## CBT Dawnbreaker chạy đến 18/12, đăng ký đã đầy
 
@@ -41,7 +41,7 @@ Vòng lặp gameplay gồm ra khơi, khám phá, thu thập rồi trở về: tr
 
 ## Đăng ký trước nhận quà, chưa có tiếng Việt chính thức
 
-Người chơi đăng ký trước tại trang chủ https://www.seaofremnants.com/ sẽ nhận quà qua thư trong game khi game ra mắt, gồm 20 Silver Shake và 1 Boarding Pass Bundle chọn một trong sáu nhân vật Epic. Các mốc đăng ký trước toàn cầu 30 triệu và 40 triệu còn mở thêm Silver Shake, Rosa Shard và avatar. Ngoài Steam, người chơi có thể wishlist game trên PlayStation Store tại https://store.playstation.com/concept/10015232, Xbox Store tại https://www.xbox.com/games/store/sea-of-remnants/9P91H06T8J30 và Epic Games Store tại https://store.epicgames.com/p/sea-of-remnants-7b78c3.
+Người chơi đăng ký trước tại trang chủ https://www.seaofremnants.com/ sẽ nhận quà qua thư trong game khi game ra mắt, gồm 20 Silver Shake và 1 Boarding Pass Bundle chọn một trong sáu nhân vật Epic. Các mốc đăng ký trước toàn cầu 30 triệu và 40 triệu còn mở thêm Silver Shake, Rosa Shard và avatar. Ngoài Steam, người chơi có thể wishlist game trên PlayStation Store tại https://store.playstation.com/concept/10015232, Xbox Store tại https://www.xbox.com/games/store/sea-of-remnants/9P91H06T8J30 và Epic Games Store tại 
 
 Về ngôn ngữ, bản CBT hỗ trợ tiếng Anh, Nhật, Hàn, Trung giản thể và Trung phồn thể; bản chính thức dự kiến có thêm tiếng Tây Ban Nha (Mỹ Latinh), Pháp và Đức ở phần chữ. Tiếng Việt hiện chưa nằm trong danh sách ngôn ngữ được công bố chính thức, người chơi Việt nên chờ thông báo thêm từ NetEase Games.
 

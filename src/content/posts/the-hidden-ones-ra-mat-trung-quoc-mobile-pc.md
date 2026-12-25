@@ -22,8 +22,8 @@ The Hidden Ones, game hành động đối kháng 3D của Tencent do MoreFun St
 - **Giá:** Chơi miễn phí, có mua vật phẩm trong game
 - **Ngôn ngữ bản Trung Quốc:** Tiếng Trung giản thể; chưa có tiếng Việt
 - **Bản toàn cầu:** Chưa công bố ngày phát hành, trang Steam đang ở trạng thái sắp ra mắt
-- **Tải bản Trung Quốc:** [App Store Trung Quốc](https://apps.apple.com/cn/app/%E5%BC%82%E4%BA%BA%E4%B9%8B%E4%B8%8B/id6754126913) · [TapTap Trung Quốc](https://www.taptap.cn/app/730674) · [Trang chủ Trung Quốc](https://yirenzhixia.qq.com/)
-- **Theo dõi bản quốc tế:** [Steam](https://store.steampowered.com/app/3345210/) · [Trang chủ tiếng Anh](https://playthehiddenones.com/)
+- **Tải bản Trung Quốc:** App Store Trung Quốc · [TapTap Trung Quốc](https://www.taptap.cn/app/730674) · Trang chủ Trung Quốc
+- **Theo dõi bản quốc tế:** Steam · Trang chủ tiếng Anh
 
 ## Võ thuật Trung Hoa gặp dị thuật trong đấu trường 3D
 

@@ -19,7 +19,7 @@ KOF: Legacy là game đối kháng RPG đội hình của Ice Bird Interactive, 
 - **Giá:** Miễn phí
 - **Cập nhật gần nhất trên Google Play:** 17/12/2026
 - **Ngôn ngữ:** Chưa xác nhận chính thức tiếng Việt
-- **Tải game:** [Google Play](https://play.google.com/store/apps/details?id=com.kof98hd.gp)
+- **Tải game:** Google Play
 
 ## KOF '98 trở lại theo hướng RPG đội hình
 

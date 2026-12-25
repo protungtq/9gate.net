@@ -44,7 +44,7 @@ Số vàng thu được dùng để nâng cấp pháo đài, mở tính năng c�
 
 GungHo cho biết giai đoạn Early Access dự kiến kéo dài khoảng 3-6 tháng, có thể thay đổi tùy tiến độ và phản hồi của người chơi. Bản Early Access khi mở đã có nội dung đủ chơi hàng chục giờ; các cập nhật sau đó dự kiến bổ sung thành tựu Steam, nội dung mới và cân bằng lại game. Vật phẩm đã mua trong Early Access vẫn dùng được sau khi game ra mắt chính thức, và game vẫn giữ mô hình miễn phí.
 
-Cấu hình tối thiểu khá nhẹ: Windows 10 64-bit bản 22H2, CPU Intel Core i5-8250U, RAM 8 GB, đồ họa Intel UHD Graphics 620, DirectX 12 và 500 MB dung lượng trống. Người chơi quan tâm có thể xem [trang Steam của TASK BAR & DRAGONS](https://store.steampowered.com/app/5099520/TASK_BAR_DRAGONS/) hoặc [website chính thức](https://tad.gungho.jp/) và thêm game vào danh sách mong muốn để nhận thông báo khi mở Early Access.
+Cấu hình tối thiểu khá nhẹ: Windows 10 64-bit bản 22H2, CPU Intel Core i5-8250U, RAM 8 GB, đồ họa Intel UHD Graphics 620, DirectX 12 và 500 MB dung lượng trống. Người chơi quan tâm có thể xem trang Steam của TASK BAR & DRAGONS hoặc [website chính thức](https://tad.gungho.jp/) và thêm game vào danh sách mong muốn để nhận thông báo khi mở Early Access.
 
 ## Hỏi nhanh
 

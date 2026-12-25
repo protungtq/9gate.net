@@ -20,7 +20,7 @@ Until Dawn 2 có thể đã hoàn tất quá trình phát triển chính (gone g
 - **Thể loại:** Kinh dị tương tác
 - **Nền tảng:** PS5
 - **Thời điểm ra mắt:** Có thể vào 28/1/2027
-- **Trang chính thức:** [Until Dawn 2 trên PlayStation](https://www.playstation.com/en-ca/games/until-dawn-2)
+- **Trang chính thức:** Until Dawn 2 trên PlayStation
 
 ## Có thể đã gone gold trước mốc 28/1/2027
 

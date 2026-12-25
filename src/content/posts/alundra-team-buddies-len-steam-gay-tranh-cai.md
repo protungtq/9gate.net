@@ -20,7 +20,7 @@ Alundra và Team Buddies, hai game PlayStation kinh điển, đã xuất hiện 
 - **Studio gốc:** Matrix Software (Alundra), Psygnosis (Team Buddies)
 - **Tiếng Việt:** chưa hỗ trợ
 
-![Alundra trên Steam](https://i.postimg.cc/SKcTThcp/alundra-img1.webp)
+!Alundra trên Steam
 
 ## Vì sao hai bản Steam gây tranh cãi?
 
@@ -28,7 +28,7 @@ Alundra là game nhập vai hành động ra mắt trên PlayStation năm 1997 d
 
 Team Buddies là game hành động chiến thuật của Psygnosis, ra mắt trên PlayStation năm 2000. Bản Steam ghi Kaeru Interactive và Hiroshi Shimizu là nhà phát triển, không nhắc Psygnosis hay Sony. Người chơi phản ánh texture và phim cắt cảnh có dấu hiệu nâng cấp bằng AI, trong khi trang Steam không có khai báo sử dụng AI. Đây vẫn là phản ánh của cộng đồng, chưa phải kết luận chính thức từ chủ sở hữu bản quyền.
 
-![Team Buddies trên Steam](https://i.postimg.cc/SKcTThch/alundra-img2.webp)
+!Team Buddies trên Steam
 
 ## Người chơi cần cân nhắc gì trước khi mua?
 

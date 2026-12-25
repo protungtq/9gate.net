@@ -21,7 +21,7 @@ Capcom đã mở tải miễn phí **PRAGMATA: CUPNOODLES PACK**, gói DLC trang
 - **Nội dung:** 4 trang phục, gồm 2 bộ cho Hugh và 2 bộ cho Diana, lấy cảm hứng từ CUPNOODLES và CUPNOODLES SEAFOOD
 - **Hạn nhận:** Capcom chưa công bố thời hạn kết thúc đợt tặng DLC này
 - **Trang chính thức:** [PRAGMATA trên Capcom](https://capcom-games.com/pragmata)
-- **Tải DLC trên Steam:** [PRAGMATA: CUPNOODLES PACK](https://store.steampowered.com/app/5547230/PRAGMATA_CUPNOODLES_PACK/)
+- **Tải DLC trên Steam:** PRAGMATA: CUPNOODLES PACK
 
 ## Bốn trang phục mì ly cho Hugh và Diana
 

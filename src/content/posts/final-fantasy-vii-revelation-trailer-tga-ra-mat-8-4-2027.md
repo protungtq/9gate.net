@@ -19,7 +19,7 @@ tags: [Final Fantasy VII Revelation, "tải game Final Fantasy VII Revelation", 
 - **Ngày ra mắt:** 8/4/2027
 - **Giá bản tiêu chuẩn:** 69,99 USD, đã mở đặt trước
 - **Vị trí trong series:** Phần cuối bộ ba Remake, sau Final Fantasy VII Remake (2020) và Final Fantasy VII Rebirth (2024)
-- **Trang chủ:** [square-enix.com](https://www.square-enix.com/ffvii/en-us/games/revelation/) · [Steam](https://store.steampowered.com/app/4354570) · [Trailer TGA 2026](https://www.youtube.com/watch?v=qWS8wAAXM1w)
+- **Trang chủ:** [square-enix.com](https://www.square-enix.com/ffvii/en-us/games/revelation/) · Steam · [Trailer TGA 2026](https://www.youtube.com/watch?v=qWS8wAAXM1w)
 
 ## Trailer "Battle for the Planet" tại The Game Awards 2026
 

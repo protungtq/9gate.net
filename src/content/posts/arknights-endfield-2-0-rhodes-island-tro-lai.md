@@ -34,7 +34,7 @@ Phiên bản 2.0 bổ sung mô phỏng quản lý cùng bộ tộc Golden Branch
 
 ![Xây dựng nhà máy AIC trong Arknights: Endfield](https://i.postimg.cc/QCqb6rtB/arknights-endfield-img2.webp)
 
-Hypergryph gọi 2.0 là bản cập nhật mang tính chuyển đổi sau một năm vận hành, nhưng nội dung chơi thử vẫn đang phát triển và có thể thay đổi trước ngày ra mắt. Ngày phát hành cụ thể của phiên bản 2.0 hiện chưa được công bố chính thức. Người chơi có thể tải game trên [Steam](https://store.steampowered.com/app/4732690/Arknights_Endfield/), [Google Play](https://play.google.com/store/apps/details?id=com.gryphline.endfield.gp) và [App Store](https://apps.apple.com/us/app/arknights-endfield/id6752642477).
+Hypergryph gọi 2.0 là bản cập nhật mang tính chuyển đổi sau một năm vận hành, nhưng nội dung chơi thử vẫn đang phát triển và có thể thay đổi trước ngày ra mắt. Ngày phát hành cụ thể của phiên bản 2.0 hiện chưa được công bố chính thức. Người chơi có thể tải game trên Steam, Google Play và App Store.
 
 ## Hỏi nhanh
 

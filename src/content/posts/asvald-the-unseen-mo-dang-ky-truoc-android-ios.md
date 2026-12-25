@@ -22,7 +22,7 @@ ASVALD: THE UNSEEN là game MMORPG của Com2uS Holdings, do UTPlus Interactive 
 - **Giá:** Chơi miễn phí, có mua vật phẩm trong game
 - **Ngôn ngữ:** Tiếng Anh, tiếng Hàn, tiếng Nhật, tiếng Trung giản thể và tiếng Trung phồn thể; chưa có tiếng Việt
 - **Cấu hình Android:** Tối thiểu Android 12, RAM 8 GB; khuyến nghị Android 15, RAM 12 GB
-- **Đăng ký trước:** [Google Play](https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal) · [Trang chủ chính thức](https://asvald.com2us.com/en?r=p1)
+- **Đăng ký trước:** Google Play · Trang chủ chính thức
 
 ## ASVALD: THE UNSEEN là game gì?
 
@@ -48,7 +48,7 @@ Nội dung tổ đội được thiết kế theo hướng bất đồng bộ, k
 
 ## Cách đăng ký trước ASVALD: THE UNSEEN
 
-Người chơi Android vào trang chính thức trên [Google Play](https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal) và bấm đăng ký trước, kiểm tra thêm máy có đáp ứng tối thiểu Android 12 và RAM 8 GB hay không. Người chơi iOS đăng ký trước qua App Store theo thông báo mở đăng ký toàn cầu, hoặc theo dõi nút tải trên [trang chủ chính thức](https://asvald.com2us.com/en?r=p1). Bản PC đã được xác nhận trong kế hoạch phát hành nhưng link tải chính thức hiện chưa công bố. Đăng ký trước sẽ nhận Skin Summon Ticket và Mount Summon Ticket sau khi game chính thức ra mắt.
+Người chơi Android vào trang chính thức trên Google Play và bấm đăng ký trước, kiểm tra thêm máy có đáp ứng tối thiểu Android 12 và RAM 8 GB hay không. Người chơi iOS đăng ký trước qua App Store theo thông báo mở đăng ký toàn cầu, hoặc theo dõi nút tải trên trang chủ chính thức. Bản PC đã được xác nhận trong kế hoạch phát hành nhưng link tải chính thức hiện chưa công bố. Đăng ký trước sẽ nhận Skin Summon Ticket và Mount Summon Ticket sau khi game chính thức ra mắt.
 
 ## Hỏi nhanh về ASVALD: THE UNSEEN
 

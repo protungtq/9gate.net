@@ -20,7 +20,7 @@ GRAVITY đã mở đăng ký trước Ragnarok Online PLUS+ tại Hàn Quốc t�
 - **Nền tảng:** PC, Android và iOS
 - **Đăng ký trước:** Từ 16/12/2026 tại Hàn Quốc qua website chính thức, Google Play và App Store
 - **Ngày ra mắt dự kiến:** 25/2/2027 tại Hàn Quốc
-- **Đăng ký trước:** [Website chính thức](https://rop.gnjoy.com/event/2026/pre-reservation) · [Google Play](https://play.google.com/store/apps/details?id=com.gravity.ro15.google) · [App Store](https://apps.apple.com/kr/app/%EB%9D%BC%EA%B7%B8%EB%82%98%EB%A1%9C%ED%81%AC-%EC%98%A8%EB%9D%BC%EC%9D%B8-plus/id6745774724)
+- **Đăng ký trước:** [Website chính thức](https://rop.gnjoy.com/event/2026/pre-reservation) · Google Play · App Store
 
 ## Ragnarok Online PLUS+ có gì mới?
 

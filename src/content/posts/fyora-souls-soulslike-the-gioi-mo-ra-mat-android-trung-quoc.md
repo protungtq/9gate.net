@@ -22,7 +22,7 @@ Fyora's Souls (芙娅之魂) của Guangzhou Obelisk Network Technology đã ch�
 - **Ngôn ngữ:** Tiếng Trung giản thể ở bản Trung Quốc; chưa công bố tiếng Việt hay bản quốc tế tiếng Anh
 - **Dung lượng iOS:** Khoảng 2,3 GB, yêu cầu iOS 16.0 trở lên
 - **Trang tải Android:** [Fyora's Souls trên TapTap](https://www.taptap.cn/app/737243)
-- **Trang iOS:** [Fyora's Souls trên App Store Trung Quốc](https://apps.apple.com/cn/app/id6785353852)
+- **Trang iOS:** Fyora's Souls trên App Store Trung Quốc
 
 ## Thế giới suy tàn sau khi sáu vị thần nuốt chửng lẫn nhau
 

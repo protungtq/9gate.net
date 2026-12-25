@@ -20,7 +20,7 @@ Abydos là game nhập vai hành động trực tuyến (MMORPG) góc nhìn isom
 - **Giá:** Miễn phí trên Google Play (0 USD) và tài khoản miễn phí; thông tin mua vật phẩm trong game chưa được công bố rõ
 - **Ngôn ngữ:** Tiếng Anh và tiếng Ả Rập; chưa xác nhận có tiếng Việt
 - **Link tải chính thức:** https://abydos.app/#download
-- **Google Play:** https://play.google.com/store/apps/details?id=com.abydos.game
+- **Google Play:** 
 - **Microsoft Store:** https://apps.microsoft.com/detail/9P67T4PMD32Q
 
 ## Abydos là game gì?

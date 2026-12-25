@@ -20,7 +20,7 @@ Guns of Eschaton đã chính thức ra mắt vào ngày 8/12/2026 trên PC (Stea
 - **Thể loại:** FPS Soulslike
 - **Nền tảng:** PC, PS5, Xbox Series X|S
 - **Ngày ra mắt:** 8/12/2026
-- **Trang chính thức:** [Guns of Eschaton trên Steam](https://store.steampowered.com/app/3734220/Guns_of_Eschaton/)
+- **Trang chính thức:** Guns of Eschaton trên Steam
 
 ## Miền viễn Tây tận thế và hành trình trở về nhà
 

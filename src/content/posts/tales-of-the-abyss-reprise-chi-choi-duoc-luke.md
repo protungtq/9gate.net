@@ -24,7 +24,7 @@ Tales of the Abyss Reprise, bản tái tưởng tượng hiện đại (modern r
 - **Vai trò đồng đội:** Hỗ trợ trong chiến đấu (ally assists), không điều khiển trực tiếp; chi tiết đầy đủ chưa được công bố
 - **Bản gốc:** Tales of the Abyss, ra mắt lần đầu trên PlayStation 2 năm 2005
 - **Trang chính thức:** [Tales of the Abyss Reprise](https://www.bandainamcoent.com/games/tales-of-the-abyss-reprise)
-- **Steam:** [Tales of the Abyss Reprise trên Steam](https://store.steampowered.com/app/2574710/)
+- **Steam:** Tales of the Abyss Reprise trên Steam
 
 ## Vì sao Tales of the Abyss Reprise chỉ cho chơi Luke?
 

@@ -20,7 +20,7 @@ poncle, studio đứng sau Vampire Survivors, vừa bất ngờ phát hành Vamp
 - **Nền tảng:** PC (Steam)
 - **Ngày ra mắt:** 18/12/2026
 - **Giá:** Miễn phí nhận về thư viện trong 48 giờ đầu, sau đó 1,99 USD
-- **Tải game:** [Vampire Party trên Steam](https://store.steampowered.com/app/5711280/Vampire_Party/)
+- **Tải game:** Vampire Party trên Steam
 
 ## Vampire Party chơi như thế nào?
 

@@ -20,7 +20,7 @@ King's Raid RE:VERSE, game RPG sưu tầm anh hùng của Masangsoft, đã mở 
 - **Việt Nam:** Chưa mở soft launch, chưa công bố ngày ra mắt
 - **Ra mắt toàn cầu:** Chưa công bố ngày cụ thể
 - **Trang chính thức:** [kr.ludenus.com](https://kr.ludenus.com/?lang=en)
-- **Tải / đăng ký:** [Google Play](https://play.google.com/store/apps/details?id=com.masang.kingsraid), [App Store](https://apps.apple.com/th/app/kings-raid-re-verse/id6743420318), [Steam](https://store.steampowered.com/app/3689540)
+- **Tải / đăng ký:** Google Play, App Store, Steam
 
 ## Soft launch đã mở ở 8 nước, Việt Nam chưa có tên
 

@@ -23,7 +23,7 @@ Path of Exile 2 của Grinding Gear Games đã có "Martyr of the First Edict" �
 - **Thời gian cày:** Khoảng 92 giờ để đạt cấp 100
 - **Danh hiệu:** Martyr of the First Edict, người đầu tiên của bản 1.0
 - **Phần thưởng:** 1 điểm Passive Skill miễn phí cho mọi người chơi trong league Conquerors of Wraeclast
-- **Trang chính thức:** https://pathofexile2.com · [Steam](https://store.steampowered.com/app/2694490/Path_of_Exile_2/)
+- **Trang chính thức:** https://pathofexile2.com · Steam
 
 ## Hiến tế cấp 100 là cơ chế gì?
 

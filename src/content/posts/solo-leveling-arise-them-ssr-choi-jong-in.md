@@ -20,7 +20,7 @@ Solo Leveling: ARISE, game hành động của Netmarble do Netmarble Neo phát 
 - **Cập nhật mới:** 17/12/2026, thêm SSR Choi Jong-In: Falsehood's Sacrifice
 - **Sự kiện cuối năm:** 17/12/2026 - 13/1/2027, hoạt động mới mỗi tuần
 - **Quay miễn phí:** 1 lượt Custom Draw và 1 lượt Weapon Custom Draw mỗi ngày tới 1/1/2027
-- **Tải game:** [Google Play](https://play.google.com/store/apps/details?id=com.netmarble.sololv) · [App Store](https://apps.apple.com/us/app/solo-leveling-arise/id1662742277) · [Trang chủ chính thức](https://sololeveling.netmarble.com/en)
+- **Tải game:** Google Play · App Store · Trang chủ chính thức
 
 ## Choi Jong-In: Falsehood's Sacrifice là thợ săn SSR hệ Bóng tối
 

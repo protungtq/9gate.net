@@ -20,7 +20,7 @@ Merge Mystery: Resort của SUPERBOX Inc đã có mặt trên Android và iOS t�
 - **Giá:** Miễn phí, có quảng cáo và mua trong ứng dụng
 - **Dung lượng:** Khoảng 280,9 MB trên iOS
 - **Ngôn ngữ:** App Store liệt kê tiếng Anh cùng 8 ngôn ngữ khác, chưa có tiếng Việt
-- **Tải game:** [Google Play](https://play.google.com/store/apps/details?id=com.superbox.mergemysteryresort) | [App Store](https://apps.apple.com/us/app/merge-mystery-resort/id6808075143)
+- **Tải game:** Google Play | App Store
 
 ## Ghép đồ để dựng lại nhà hàng ở Silent Bay
 

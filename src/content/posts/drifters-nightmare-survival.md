@@ -17,7 +17,7 @@ Drifters: Nightmare Survival đã có mặt trên Android qua Google Play, miễ
 - **Nền tảng:** Android
 - **Thể loại:** Bắn súng extraction kinh dị
 - **Giá:** Miễn phí, có mua trong ứng dụng
-- **Trang chính thức:** [Tại đây](https://play.google.com/store/apps/details?id=com.roblox.drifters)
+- **Trang chính thức:** Tại đây
 
 ![Drifters: Nightmare Survival ở Paleview](https://i.postimg.cc/c4YnX6yz/drifters-nightmare-survival-img1.webp)
 
