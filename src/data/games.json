@@ -52105,5 +52105,62 @@
     "seoTitle": "Tải game Nobunaga's Ambition: Shinsen iOS - Chiến thuật",
     "slug": "nobunagas-ambition-shinsen",
     "trailer": ""
+  },
+  {
+    "slug": "tieu-hiep-xuat-son",
+    "name": "Tiểu Hiệp Xuất Sơn",
+    "publisher": "Weplay Software",
+    "genre": "Nhập vai kiếm hiệp",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/JzPcSCWd/tieu-hiep-img3.webp",
+    "cover": "https://i.postimg.cc/13Jcb1Zc/tieu-hiep-cover.webp",
+    "trailer": "",
+    "description": "Tiểu Hiệp Xuất Sơn là game nhập vai kiếm hiệp thủy mặc của Weplay Software, ra mắt tại Việt Nam ngày 25/12/2026. Người chơi tự phối kiếm pháp, tuyệt kỹ, nội công và thân pháp từ gần 100 môn võ học, khai thông kinh mạch và tranh tài bang hội liên server.",
+    "website": "https://yjxyvi.weplayz.com/",
+    "android": "https://play.google.com/store/apps/details?id=com.weplay.jkxvn.gg",
+    "ios": "https://apps.apple.com/vn/app/id6827837805",
+    "rating": 8.2,
+    "seoTitle": "Tải game Tiểu Hiệp Xuất Sơn Android, iOS - Nhập vai kiếm hiệp"
+  },
+  {
+    "slug": "thung-lung-suong-gia",
+    "name": "Thung Lũng Sương Giá",
+    "publisher": "Funtap",
+    "genre": "Giải đố ghép đồ",
+    "platforms": [
+      "Android"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/rwQC72L3/thung-lung-img3.webp",
+    "cover": "https://i.postimg.cc/L8NBGFMC/thung-lung-cover.webp",
+    "trailer": "",
+    "description": "Thung Lũng Sương Giá (Frost Valley: Merge & Story) là game merge puzzle do Funtap phát hành tại Việt Nam. Người chơi ghép vật phẩm giống nhau để nâng bậc, sửa sang nhà cửa đóng băng và theo dõi cốt truyện hồi sinh thung lũng sau mùa đông dài.",
+    "android": "https://play.google.com/store/apps/details?id=com.mergegame.frostvalley.vn",
+    "rating": 8.0,
+    "seoTitle": "Tải game Thung Lũng Sương Giá Android - Giải đố ghép đồ"
+  },
+  {
+    "slug": "warline-xa-thu",
+    "name": "Warline: Xạ Thủ",
+    "publisher": "Gamota",
+    "genre": "Bắn tỉa chiến thuật",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/7LhMktxm/warline-img3.webp",
+    "cover": "https://i.postimg.cc/pdrYHc2B/warline-cover.webp",
+    "trailer": "",
+    "description": "Warline: Xạ Thủ do Gamota phát hành tại Việt Nam từ 23/12/2026, kết hợp bắn tỉa chiến thuật với SLG xây căn cứ. Người chơi hạ mục tiêu cốt lõi bằng phát bắn xuyên thấu, khôi phục thành phố, xây tổ đội và tham gia chiến tranh liên minh.",
+    "website": "https://warline.powerfantasygames.com/",
+    "android": "https://play.google.com/store/apps/details?id=com.warline.gp.vn",
+    "ios": "https://apps.apple.com/vn/app/id6828739746",
+    "rating": 8.4,
+    "seoTitle": "Tải game Warline: Xạ Thủ Android, iOS - Bắn tỉa chiến thuật"
   }
 ]
