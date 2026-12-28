@@ -48002,7 +48002,7 @@
     "featuredHours": 240,
     "hot": true,
     "hotAt": "2026-11-27",
-    "seoTitle": "Tải game Chủ Công Cứu Thành Mobile - Thủ thành",
+    "seoTitle": "Tải game Chủ Công Cứu Thành VTC - Game mobile thủ thành, Giftcode mới nhất!",
     "seoDescription": "Chủ Công Cứu Thành VTC - Game thủ thành Tam Quốc kết hợp Roguelike, mỗi ván chỉ 5 phút định thắng thua, bản lĩnh và may mắn sẽ định đoạt kết quả, tựa game do VTC Game phát hành tại Việt Nam.",
     "seoKeywords": "Chủ Công Cứu Thành VTC, Chủ Công Cứu Thành, code game Chủ Công Cứu Thành VTC, tải game Chủ Công Cứu Thành VTC",
     "android": "https://play.google.com/store/apps/details?id=gamethuthanh.tamquoc.chucong.cuuthanh.roguelike.vtc",
@@ -51874,8 +51874,8 @@
       "Nintendo Switch 2"
     ],
     "category": "pc-console",
-    "icon": "{{ICON}}",
-    "cover": "{{COVER}}",
+    "icon": "https://i.postimg.cc/pVjfCXH4/zelda-cover.webp",
+    "cover": "https://i.postimg.cc/pVjfCXH4/zelda-cover.webp",
     "trailer": "",
     "rating": 8.7,
     "description": "The Legend of Zelda: Ocarina of Time là bản remake từ đầu của kinh điển Nintendo 64 năm 1998, do Nintendo phát hành độc quyền trên Switch 2 ngày 5/11/2026. Người chơi vào vai Link du hành thời gian, giải đố hầm ngục và dùng sáo ocarina để cứu Hyrule.",
@@ -52162,5 +52162,24 @@
     "ios": "https://apps.apple.com/vn/app/id6828739746",
     "rating": 8.4,
     "seoTitle": "Tải game Warline: Xạ Thủ Android, iOS - Bắn tỉa chiến thuật"
+  },
+  {
+    "category": "mobile",
+    "cover": "https://i.ibb.co/N69MC3k9/3k-cover.webp",
+    "description": "3K: Quyết Chiến Thiên Hạ Mobile là game RPG quốc chiến 2D Tam Quốc do Tepaylink phát hành tại Việt Nam trên PC, Android và iOS. Người chơi vào vai Tướng Quân chiêu mộ binh sĩ, dẫn đạo quân công thành đoạt đất, dùng Võ Hồn nhập thể hóa thân danh tướng và lập quốc gia riêng ngang hàng Ngụy, Thục, Ngô.",
+    "genre": "RPG quốc chiến",
+    "icon": "https://i.ibb.co/jk3GLZX6/3k-img3.webp",
+    "name": "3K: Quyết Chiến Thiên Hạ Mobile",
+    "platforms": [
+      "PC",
+      "Android",
+      "iOS"
+    ],
+    "publisher": "Tepaylink",
+    "rating": 8.1,
+    "seoTitle": "Tải game 3K: Quyết Chiến Thiên Hạ Mobile PC, Android, iOS - RPG quốc chiến",
+    "slug": "3k-quyet-chien-thien-ha-mobile",
+    "trailer": "",
+    "website": "https://www.facebook.com/TamQuoc.2D"
   }
 ]
