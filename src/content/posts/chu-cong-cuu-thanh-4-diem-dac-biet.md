@@ -1,14 +1,14 @@
 ---
 title: "4 điểm đặc biệt của Chủ Công Cứu Thành VTC"
-description: "Chủ Công Cứu Thành VTC có gì đáng chờ? Vạn quân công thành, Random Build mỗi trận một khác, dàn danh tướng Tam Quốc và trận đấu ngắn dễ chơi khó thắng."
-date: 2026-12-25T09:53:49+07:00
+description: "Chủ Công Cứu Thành VTC đã chính thức ra mắt, có gì đáng chơi? Vạn quân công thành, Random Build mỗi trận một khác, dàn danh tướng Tam Quốc và trận đấu ngắn dễ chơi khó thắng."
+date: 2026-12-29T09:00:30+07:00
 image: "https://i.postimg.cc/hG36frrd/chu-cong-b-cover.webp"
 game: chu-cong-cuu-thanh
 type: "Cập nhật"
 tags: ["Chủ Công Cứu Thành", "tải game Chủ Công Cứu Thành", "VTC Game", "Chủ Công Cứu Thành có gì đặc biệt", "Thủ thành", "Roguelike"]
 ---
 
-Nếu chỉ nhìn đồ họa chibi, Chủ Công Cứu Thành dễ bị xem là một game Tam Quốc nhẹ nhàng. Nhưng VTC Game đang đặt cược vào bốn điểm: thủ thành đông quân, Random Build biến hóa, dàn danh tướng quen thuộc và nhịp trận ngắn kiểu dễ chơi, khó thắng. Game ra mắt trên Android và iOS lúc 9h ngày 29/12/2026.
+Nếu chỉ nhìn đồ họa chibi, Chủ Công Cứu Thành dễ bị xem là một game Tam Quốc nhẹ nhàng. Nhưng VTC Game đang đặt cược vào bốn điểm: thủ thành đông quân, Random Build biến hóa, dàn danh tướng quen thuộc và nhịp trận ngắn kiểu dễ chơi, khó thắng. Game đã chính thức ra mắt trên Android và iOS lúc 9h ngày 29/12/2026.
 
 ## Thông tin nhanh
 
@@ -16,6 +16,7 @@ Nếu chỉ nhìn đồ họa chibi, Chủ Công Cứu Thành dễ bị xem là 
 - **Nhà phát hành:** VTC Game
 - **Nền tảng:** Android, iOS
 - **Thể loại:** Thủ thành, chiến thuật, Roguelike
+- **Trạng thái:** Đã chính thức ra mắt 9h ngày 29/12/2026
 - **Điểm nhấn:** Random Build, danh tướng Tam Quốc, trận ngắn
 
 ## 1. Vạn quân công thành, thành chưa mạnh đã bị ép
@@ -48,7 +49,7 @@ Thao tác đơn giản, nhịp trận nhanh, không cần cày từ sáng tới 
 Cơ chế Random Build Roguelike trong game thủ thành Tam Quốc, khiến mỗi trận có hướng xây dựng sức mạnh khác nhau.
 
 **Game đã ra mắt chưa?**
-Game ra mắt lúc 9h ngày 29/12/2026.
+Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS.
 
 **Người mới chơi có khó không?**
 Thao tác đơn giản và trận ngắn, nhưng độ khó tăng dần theo tiến trình.

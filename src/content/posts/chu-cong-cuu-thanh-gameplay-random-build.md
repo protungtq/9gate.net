@@ -1,14 +1,14 @@
 ---
 title: "Gameplay Chủ Công Cứu Thành: thủ thành Random Build"
 description: "Chủ Công Cứu Thành của VTC Game kết hợp thủ thành Tam Quốc với Random Build Roguelike: chọn thẻ kỹ năng trong trận, phối danh tướng và PvP đội nhóm."
-date: 2026-12-25T09:53:49+07:00
+date: 2026-12-29T09:00:30+07:00
 image: "https://i.postimg.cc/hG36frrz/chu-cong-a-cover.webp"
 game: chu-cong-cuu-thanh
 type: "Cập nhật"
 tags: ["Chủ Công Cứu Thành", "tải game Chủ Công Cứu Thành", "VTC Game", "gameplay Chủ Công Cứu Thành", "Thủ thành", "Chiến thuật"]
 ---
 
-Chủ Công Cứu Thành do VTC Game phát hành tại Việt Nam trên mobile là game thủ thành Tam Quốc kết hợp Random Build Roguelike: người chơi giữ thành trước từng đợt quân địch, đồng thời chọn thẻ kỹ năng ngẫu nhiên ngay trong trận để định hình sức mạnh đội quân. Ngày ra mắt chính thức hiện chưa được công bố.
+Chủ Công Cứu Thành do VTC Game phát hành tại Việt Nam trên mobile là game thủ thành Tam Quốc kết hợp Random Build Roguelike: người chơi giữ thành trước từng đợt quân địch, đồng thời chọn thẻ kỹ năng ngẫu nhiên ngay trong trận để định hình sức mạnh đội quân. Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS.
 
 ## Thông tin nhanh
 
@@ -16,7 +16,7 @@ Chủ Công Cứu Thành do VTC Game phát hành tại Việt Nam trên mobile l
 - **Nhà phát hành:** VTC Game
 - **Nền tảng:** Android, iOS
 - **Thể loại:** Thủ thành, chiến thuật, Roguelike
-- **Trạng thái:** Ra mắt 9h ngày 29/12/2026
+- **Trạng thái:** Đã chính thức ra mắt 9h ngày 29/12/2026
 
 ![Thủ thành Tam Quốc trong Chủ Công Cứu Thành](https://i.postimg.cc/KYswRNNn/chu-cong-a-img1.webp)
 
@@ -48,8 +48,8 @@ Ngoài thủ thành PvE, Chủ Công Cứu Thành có các hình thức PvP cá 
 
 ## Hỏi nhanh
 
-**Chủ Công Cứu Thành ra mắt khi nào?**
-Game chính thức ra mắt lúc 9h ngày 29/12/2026.
+**Chủ Công Cứu Thành đã ra mắt chưa?**
+Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS.
 
 **Random Build trong game là gì?**
 Là cơ chế chọn thẻ kỹ năng ngẫu nhiên trong trận để xây dựng sức mạnh, khiến mỗi trận đấu có hướng phát triển khác nhau.

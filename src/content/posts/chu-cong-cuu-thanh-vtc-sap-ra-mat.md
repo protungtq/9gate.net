@@ -1,13 +1,13 @@
 ---
-title: "Chủ Công Cứu Thành VTC sắp ra mắt: fanpage hẹn ngày Tam Quốc mở hội"
-description: "Fanpage Chủ Công Cứu Thành VTC vừa đăng video hẹn ngày Tam Quốc mở hội. Game thủ thành Tam Quốc kết hợp Roguelike, mỗi ván chỉ 5 phút, sắp ra mắt trên mobile."
+title: "Chủ Công Cứu Thành VTC đã chính thức ra mắt"
+description: "Chủ Công Cứu Thành VTC đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS. Game thủ thành Tam Quốc kết hợp Roguelike, mỗi ván chỉ 5 phút."
 image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdxNKaKiqy7S13R-J0ks2FOk5WnUsxiVmFrg07x4PZ4TwVggoG0btXub8UC1yjZID0CGs2fMz3bD8gpdIj-6KqrrDSqwpScpBBxKPVUSx8N680w7uFiYwWOxwM8wjo20F4Fuz74wWGC8E9z9UK6Fn-yv5BrWbvXoU_Rcrh7ofVD5811mX7nW3zw4Q35Zs/s1600/cover-750.webp"
 tags: ["Chủ Công Cứu Thành", "tải game Chủ Công Cứu Thành", "VTC Game", "cập nhật Chủ Công Cứu Thành", "Thủ thành", "Chiến thuật", "Roguelike"]
 game: "chu-cong-cuu-thanh"
-date: "2026-11-26"
+date: 2026-12-29T09:00:30+07:00
 ---
 
-**Chiều nay 26/11, fanpage Chủ Công Cứu Thành VTC đăng video mới hẹn "ngày Tam Quốc mở hội", kèm dòng giới thiệu game thủ thành Tam Quốc chibi "sắp ra mắt". Mình lướt một vòng fanpage thì thấy mấy ngày qua page đăng khá đều tay, toàn xoay quanh lối chơi và dàn danh tướng — dấu hiệu cho thấy ngày khai chiến đang đến gần, dù nhà phát hành vẫn chưa công bố ngày cụ thể.**
+**Chủ Công Cứu Thành của VTC Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS. Đây là game thủ thành Tam Quốc chibi kết hợp Roguelike, mỗi ván khoảng 5 phút, do VTC Game phát hành tại Việt Nam.**
 
 ## Thông tin nhanh
 
@@ -16,7 +16,7 @@ date: "2026-11-26"
 | Thể loại | Thủ thành, Chiến thuật, Roguelike |
 | Nền tảng | Mobile (Android, iOS) |
 | Nhà phát hành | VTC Game |
-| Trạng thái | Sắp ra mắt, chưa công bố ngày cụ thể |
+| Trạng thái | Đã chính thức ra mắt 9h ngày 29/12/2026 |
 | Giấy phép | Số 72/QĐ-TTĐTCĐS |
 | Cộng đồng | [Fanpage](https://www.facebook.com/chucongcuuthanhvtc) · [Group](https://www.facebook.com/groups/chucongcuuthanhvtc) |
 
@@ -39,18 +39,18 @@ Mấy nét chính rút từ các bài đăng trên fanpage:
 
 Chỉ trong ba ngày 24–26/11, fanpage đăng liên tiếp 5 bài, cộng thêm 2 bài ghim từ 19/11. Bài mới nhất là video đăng 17:20 hôm nay 26/11, mở đầu bằng câu "Hẹn Chủ Công ngày Tam Quốc mở hội!". Trước đó, bài đăng 14:03 cùng ngày nhấn mạnh trận chiến 5 phút "hơn thua từng nước đi", còn bài 25/11 giới thiệu dàn danh tướng hội tụ. Page hiện có khoảng 12.000 người theo dõi, và dưới bài đăng đã có người chơi hỏi "Khi nào chơi được ad" — câu hỏi mà đến giờ page vẫn chưa trả lời bằng một ngày cụ thể.
 
-Nói thật thì với một game chưa có ngày ra mắt, mình chỉ dám chắc một điều: VTC đang hâm nóng lại cộng đồng sau thời gian im ắng. Ai hóng thì cứ like fanpage và vào group trước, có ngày chính thức mình sẽ cập nhật ngay trong bài này.
+Phần trên là diễn biến hâm nóng cộng đồng trước ngày mở cửa. Nay game đã chính thức ra mắt, người chơi có thể vào game trên Android và iOS, đồng thời theo dõi fanpage và group để cập nhật sự kiện mới.
 
 ## Hỏi nhanh
 
-**Chủ Công Cứu Thành ra mắt khi nào?**
-Chưa có ngày cụ thể. Fanpage chỉ nói "sắp ra mắt" và "ngày hội khai chiến đang đến gần".
+**Chủ Công Cứu Thành đã ra mắt chưa?**
+Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS.
 
 **Game chơi trên nền tảng nào?**
 Mobile, Android và iOS.
 
 **Có giftcode không?**
-Chưa. Fanpage chưa đăng giftcode nào, mình sẽ cập nhật khi có.
+Có 5 giftcode tân thủ: CHUCONGVTC999, THUTHANHVTC999, TAMQUOCVTC999, CHUCONGCUUTHANH và CHUCONGXINCHAO.
 
 **Game gốc là game nào?**
 Bản gốc tiếng Trung tên Ngã Thị Đại Chủ Công, do VTC Game đưa về Việt Nam.
