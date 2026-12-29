@@ -1,6 +1,6 @@
 ---
 title: "Giftcode Chủ Công Cứu Thành mới nhất"
-description: "Tổng hợp 5 giftcode Chủ Công Cứu Thành VTC mới nhất: CHUCONGVTC999, THUTHANHVTC999, TAMQUOCVTC999, CHUCONGCUUTHANH và CHUCONGXINCHAO."
+description: "Tổng hợp 7 giftcode Chủ Công Cứu Thành VTC mới nhất: CHUCONGVTC999, THUTHANHVTC999, TAMQUOCVTC999, CHUCONGCUUTHANH và CHUCONGXINCHAO, XINCHAOCHUCONG và CHUCONG2026."
 date: 2026-12-29T09:00:30+07:00
 image: "https://i.postimg.cc/hG36frrz/chu-cong-a-cover.webp"
 game: chu-cong-cuu-thanh
@@ -8,7 +8,7 @@ type: "Sự kiện"
 tags: ["Chủ Công Cứu Thành", "tải game Chủ Công Cứu Thành", "VTC Game", "Giftcode", "giftcode Chủ Công Cứu Thành", "Thủ thành", "Chiến thuật"]
 ---
 
-Chủ Công Cứu Thành của VTC Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS. Dưới đây là 5 giftcode tân thủ để người chơi nhập ngay khi vào game, nhận quà khởi đầu cho hành trình thủ thành Tam Quốc.
+Chủ Công Cứu Thành của VTC Game đã chính thức ra mắt lúc 9h ngày 29/12/2026 trên Android và iOS. Dưới đây là 7 giftcode tân thủ để người chơi nhập ngay khi vào game, nhận quà khởi đầu cho hành trình thủ thành Tam Quốc.
 
 ## Thông tin nhanh
 
@@ -30,6 +30,8 @@ Chủ Công Cứu Thành của VTC Game đã chính thức ra mắt lúc 9h ngà
 | `TAMQUOCVTC999` |
 | `CHUCONGCUUTHANH` |
 | `CHUCONGXINCHAO` |
+| `XINCHAOCHUCONG` |
+| `CHUCONG2026` |
 
 Người chơi nên nhập đủ cả 5 code ngay trong ngày đầu ra mắt để không bỏ lỡ quà tân thủ. Phần thưởng cụ thể của từng code sẽ hiển thị trong game khi nhập thành công.
 
@@ -48,7 +50,7 @@ Nếu code báo không hợp lệ, hãy kiểm tra lại chính tả từng ký 
 ## Hỏi nhanh
 
 **Giftcode Chủ Công Cứu Thành gồm những code nào?**
-CHUCONGVTC999, THUTHANHVTC999, TAMQUOCVTC999, CHUCONGCUUTHANH và CHUCONGXINCHAO.
+CHUCONGVTC999, THUTHANHVTC999, TAMQUOCVTC999, CHUCONGCUUTHANH và CHUCONGXINCHAO, XINCHAOCHUCONG và CHUCONG2026.
 
 **Khi nào nhập được giftcode?**
 Nhập ngay được, game đã chính thức ra mắt lúc 9h ngày 29/12/2026.
