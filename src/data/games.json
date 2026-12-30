@@ -52199,5 +52199,26 @@
     "rating": 8.0,
     "seoTitle": "Tải game Gun Gà ZL Mobile - Bắn súng tọa độ",
     "addedAt": "2026-12-30"
+  },
+  {
+    "slug": "huyen-mong-vo-lam",
+    "name": "Huyễn Mộng Võ Lâm",
+    "publisher": "Vplay",
+    "genre": "MMORPG kiếm hiệp",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/15S3svk1/huyen-mong-vo-lam-icon.webp",
+    "cover": "https://i.postimg.cc/3JZJRgTq/huyen-mong-vo-lam-cover.webp",
+    "trailer": "",
+    "description": "Huyễn Mộng Võ Lâm là MMORPG nhập vai kiếm hiệp 3D do Vplay phát hành tại Việt Nam, ra mắt 06/01/2027 trên Android và iOS. Người chơi gia nhập ngũ đại môn phái Võ Đang, Thúy Yên, Thiếu Lâm, Toàn Chân, Nga My, PK tự do 24/24, săn Boss Hoàng Kim, tham gia Bang Chiến 1000vs1000, Công Thành Chiến và giao thương tự do bằng Kim Cương không khóa.",
+    "website": "https://www.facebook.com/huyenmongvolam",
+    "android": "https://play.google.com/store/apps/details?id=vn.vplay.ngaothevolam.t035a",
+    "ios": "https://apps.apple.com/vn/app/id6770415332",
+    "rating": 8.2,
+    "seoTitle": "Tải game Huyễn Mộng Võ Lâm Android, iOS - MMORPG kiếm hiệp",
+    "addedAt": "2026-12-31"
   }
 ]
