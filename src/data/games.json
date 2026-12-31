@@ -49862,29 +49862,6 @@
     "android": "https://play.google.com/store/apps/details?id=com.KalamTech.LastHope"
   },
   {
-    "slug": "final-fantasy-vii-revelation",
-    "name": "Final Fantasy VII Revelation",
-    "publisher": "Square Enix",
-    "genre": "Nhập vai hành động, JRPG",
-    "platforms": [
-      "PlayStation 5",
-      "Nintendo Switch 2",
-      "Xbox Series X|S",
-      "PC"
-    ],
-    "category": "pc-console",
-    "icon": "https://i.postimg.cc/L8fxXrxD/final-fantasy-vii-revelation-icon.webp",
-    "cover": "https://i.postimg.cc/g2RgJfgq/final-fantasy-vii-revelation-cover.webp",
-    "trailer": "https://www.youtube.com/watch?v=qWS8wAAXM1w",
-    "description": "Final Fantasy VII Revelation là game nhập vai hành động thế giới mở của Square Enix, phần thứ ba và cuối cùng của bộ ba Final Fantasy VII Remake, ra mắt ngày 8/4/2027 trên PlayStation 5, Nintendo Switch 2, Xbox Series X|S và PC. Người chơi cùng Cloud và đội hình đầy đủ gồm Cid, Vincent lên phi thuyền Highwind ngăn Meteor, khám phá hành tinh mở và làm chủ hệ thống FITS với các lớp Warrior, Knight, Black Mage, Summoner.",
-    "seoTitle": "Final Fantasy VII Revelation - Tải game, cập nhật, review | 9Gate",
-    "seoDescription": "Final Fantasy VII Revelation là game nhập vai hành động thế giới mở của Square Enix, phần thứ ba và cuối cùng của bộ ba Final Fantasy VII Remake, ra m",
-    "seoKeywords": "Final Fantasy VII Revelation, tải game Final Fantasy VII Revelation, Square Enix, trailer Final Fantasy VII Revelation, Final Fantasy VII Revelation PS5, Final Fantasy VII Revelation PC, JRPG, nhập vai hành động",
-    "rating": 8.5,
-    "addedAt": "2026-12-11",
-    "website": "https://www.square-enix.com/ffvii/en-us/games/revelation/"
-  },
-  {
     "slug": "kingdom-hearts-iv",
     "name": "Kingdom Hearts IV",
     "publisher": "Square Enix",
@@ -52428,5 +52405,45 @@
     "rating": 8.0,
     "seoTitle": "Tải game Oathvara Android - Bắn súng anime",
     "addedAt": "2026-12-31"
+  },
+  {
+    "slug": "saints-row-the-third-remastered",
+    "name": "Saints Row: The Third Remastered",
+    "publisher": "Feral Interactive",
+    "genre": "Hành động thế giới mở",
+    "platforms": [
+      "Android",
+      "iOS"
+    ],
+    "category": "mobile",
+    "icon": "https://i.postimg.cc/MZC2Rxtb/saints-row-the-third-remastered-icon.webp",
+    "cover": "https://i.postimg.cc/G3WwYrzY/saints-row-the-third-remastered-cover.webp",
+    "trailer": "",
+    "description": "Saints Row: The Third Remastered là game hành động thế giới mở do Feral Interactive đưa lên iOS và Android ngày 29/10/2026. Người chơi cùng băng Third Street Saints tranh giành Steelport, trải nghiệm trọn gói DLC Genkibowl VII, Gangstas in Space, The Trouble With Clones cùng hơn 30 vũ khí, phương tiện và trang phục, với điều khiển cảm ứng tùy chỉnh.",
+    "rating": 8.4,
+    "seoTitle": "Tải game Saints Row: The Third Remastered Android, iOS - Hành động thế giới mở",
+    "addedAt": "2026-12-31"
+  },
+  {
+    "slug": "final-fantasy-vii-revelation",
+    "name": "Final Fantasy VII Revelation",
+    "publisher": "Square Enix",
+    "genre": "Nhập vai hành động, JRPG",
+    "platforms": [
+      "PlayStation 5",
+      "Nintendo Switch 2",
+      "Xbox Series X|S",
+      "PC"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/L8fxXrxD/final-fantasy-vii-revelation-icon.webp",
+    "cover": "https://i.postimg.cc/g2RgJfgq/final-fantasy-vii-revelation-cover.webp",
+    "trailer": "https://www.youtube.com/watch?v=qWS8wAAXM1w",
+    "description": "Final Fantasy VII Revelation là game nhập vai hành động thế giới mở của Square Enix, phần thứ ba và cuối cùng của bộ ba Final Fantasy VII Remake, ra mắt ngày 8/4/2027 trên PlayStation 5, Nintendo Switch 2, Xbox Series X|S và PC. Người chơi cùng Cloud và đội hình đầy đủ gồm Cid, Vincent lên phi thuyền Highwind ngăn Meteor, khám phá hành tinh mở và làm chủ hệ thống FITS với các lớp Warrior, Knight, Black Mage, Summoner.",
+    "seoTitle": "Tải game Final Fantasy VII Revelation PS5, Xbox Series X|S, Switch 2, PC - JRPG",
+    "seoDescription": "Final Fantasy VII Revelation là game nhập vai hành động thế giới mở của Square Enix, phần thứ ba và cuối cùng của bộ ba Final Fantasy VII Remake, ra m",
+    "seoKeywords": "Final Fantasy VII Revelation, tải game Final Fantasy VII Revelation, Square Enix, trailer Final Fantasy VII Revelation, Final Fantasy VII Revelation PS5, Final Fantasy VII Revelation PC, JRPG, nhập vai hành động",
+    "rating": 8.5,
+    "addedAt": "2026-12-11"
   }
 ]
