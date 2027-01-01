@@ -52442,5 +52442,62 @@
     "seoKeywords": "Final Fantasy VII Revelation, tải game Final Fantasy VII Revelation, Square Enix, trailer Final Fantasy VII Revelation, Final Fantasy VII Revelation PS5, Final Fantasy VII Revelation PC, JRPG, nhập vai hành động",
     "rating": 8.5,
     "addedAt": "2026-12-11"
+  },
+  {
+    "slug": "silent-hill",
+    "name": "Silent Hill",
+    "publisher": "Konami",
+    "genre": "Kinh dị sinh tồn",
+    "platforms": [
+      "PS5",
+      "PC"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/KzmCRZ2G/silent-hill-icon.webp",
+    "cover": "https://i.postimg.cc/cHdPrsSs/silent-hill-cover.webp",
+    "trailer": "",
+    "description": "Silent Hill là dòng game kinh dị tâm lý của Konami, nổi tiếng với thị trấn sương mù cùng tên và những câu chuyện ám ảnh. Sau giai đoạn hồi sinh với Silent Hill 2 remake, Silent Hill f và Silent Hill: Townfall, Konami đang chuẩn bị giai đoạn 2 và 3 cùng bản remake phần đầu do Bloober Team phát triển.",
+    "website": "",
+    "rating": 8.8,
+    "seoTitle": "Tải game Silent Hill PS5, PC - Kinh dị sinh tồn",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "slug": "payday-3",
+    "name": "PAYDAY 3",
+    "publisher": "Starbreeze Entertainment",
+    "genre": "Bắn súng co-op",
+    "platforms": [
+      "PC",
+      "PS5",
+      "Xbox Series X|S"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/yd72kVH8/payday-3-icon.webp",
+    "cover": "https://i.postimg.cc/cHdPrsS1/payday-3-cover.webp",
+    "trailer": "",
+    "description": "PAYDAY 3 là game bắn súng góc nhìn thứ nhất co-op 1-4 người của Starbreeze, đưa băng Payday trở lại New York với các phi vụ cướp ngân hàng và đột nhập. Người chơi có thể hành động lén lút hoặc đấu súng trực diện, phối hợp cùng đồng đội để hoàn thành nhiệm vụ và tẩu thoát.",
+    "website": "",
+    "rating": 7.8,
+    "seoTitle": "Tải game PAYDAY 3 PC, PS5, Xbox Series X|S - Bắn súng co-op",
+    "addedAt": "2027-01-02"
+  },
+  {
+    "slug": "ghost-of-yotei-legends",
+    "name": "Ghost of Yōtei Legends",
+    "publisher": "Sony Interactive Entertainment",
+    "genre": "Hành động co-op",
+    "platforms": [
+      "PS5"
+    ],
+    "category": "pc-console",
+    "icon": "https://i.postimg.cc/d1JgLqY0/ghost-of-yotei-legends-icon.webp",
+    "cover": "https://i.postimg.cc/wv9n76pT/ghost-of-yotei-legends-cover.webp",
+    "trailer": "",
+    "description": "Ghost of Yōtei Legends là chế độ co-op trực tuyến của Ghost of Yōtei trên PS5, nơi 2-4 người chơi lập đội chống lại phiên bản quỷ dữ của Yōtei Six. Game có bốn lớp Samurai, Archer, Mercenary và Shinobi, cùng các chương truyện, Incursions, Survival và Raid.",
+    "website": "",
+    "rating": 8.6,
+    "seoTitle": "Tải game Ghost of Yōtei Legends PS5 - Hành động co-op",
+    "addedAt": "2027-01-02"
   }
 ]
