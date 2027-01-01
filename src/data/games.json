@@ -2380,7 +2380,7 @@
     "cover": "https://cdn.so1.asia/game/64fdd2aea1576e1ab02e7594b832cc75dfdb3354c04405ec25bfc8827afb2ac7.webp",
     "trailer": "",
     "description": "Siêu Hải Tặc là game online 3D chiến thuật được lồng tiếng sống động trên mobile, tái hiện chân thực thế giới của những chuyến phiêu lưu truy tìm kho báu",
-    "website": "http://haitacmobi.com/",
+    "website": "",
     "legacy": {
       "id": "219",
       "sourcePath": "/game/vn/vua-hai-tac-219.html",
@@ -20161,7 +20161,7 @@
     "cover": "https://cdn.so1.asia/game/491b3cec43a3c4f779ddb7429c1efc032789cbcc040aa9be6c204749043f9532.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Tam Kiếm Hào 2 kế thừa và phát huy những tinh hoa từ phiên bản đầu để trở thành tựa game hoàn hảo. Hay nói cách khác, “hậu sinh khả úy” chính là cách để nói về Tam Kiếm Hào 2",
-    "website": "https://kiemkhach.com.vn/",
+    "website": "",
     "legacy": {
       "id": "742",
       "sourcePath": "/game/cn/tam-kiem-hao-2-742.html",
@@ -23612,7 +23612,7 @@
     "cover": "https://cdn.so1.asia/game/bff667626fea3765c39082e70283466cedc8e18ea851d575525782e8b325024a.webp",
     "trailer": "https://www.youtube.com/embed/Uy-cbJNmHNk?rel=0&hd=1&showinfo=0",
     "description": "Loạn Oanh Tam Quốc Chí là game mobile chiến thuật nhập vai tam quốc thế hệ mới. Với đồ hoạ chibi dễ thương kết hợp với việc chủ động đưa ra các chiến thuật đa dạng, sẽ giúp người chơi có những trải nghiệm thú vị hơn.",
-    "website": "https://tamquocgo.vn/teaser",
+    "website": "",
     "legacy": {
       "id": "883",
       "sourcePath": "/game/cn/loan-oanh-tam-quoc-chi-883.html",
@@ -29525,7 +29525,7 @@
     "cover": "https://cdn.so1.asia/game/ba79f0c0c36a809d35eb2cd3683cd07392875b0fd472a3f12f0cde370c25d926.webp",
     "trailer": "https://www.youtube.com/embed/VSn7byg8zHc",
     "description": "Vua Bóng Đá 2018 là tựa game quản lý bóng đá đỉnh cao nhằm thỏa mãn niềm đam mê với môn thể thao vua của người hâm mộ Việt Nam cũng như đón chào cúp vô địch bóng đá thế giới 2018 diễn ra vào mùa hè này.",
-    "website": "https://vuabongda.mobi/",
+    "website": "",
     "legacy": {
       "id": "1143",
       "sourcePath": "/game/vn/vua-bong-da-2018-1143.html",
@@ -36177,7 +36177,7 @@
     "cover": "https://cdn.so1.asia/game/30dcd19c45996c9a811facbcffaf97a8913149b2289fd57ef97d311cf93e89e3.webp",
     "trailer": "",
     "description": "Thợ Săn Ma 3D là game mobile MMOARPG siêu nổi tiếng gây sốt trên toàn thế giới, với các tính năng cạnh tranh khốc liệt, hiệu ứng kỹ năng hào nhoáng, hệ thống kết hôn độc đáo, cho phép người chơi vừa trải nghiệm những màn PK cực đã, vừa tương tác cực vui. Hệ thống tính năng đối kháng hấp dẫn, thú vị, đồ họa trau chuốt, đội ngũ lồng tiếng hùng hậu đã khiến game đã được đánh giá là một game bom tấn khi ra mắt ở các nước trên thế giới.",
-    "website": "http://tsm3d.1618play.vn/",
+    "website": "",
     "legacy": {
       "id": "1485",
       "sourcePath": "/game/vn/tho-san-ma-3d-1485.html",
@@ -36190,8 +36190,7 @@
       ],
       "releaseDate": "23/09/2020"
     },
-    "provisionalRating": 8.4,
-    "android": "https://play.google.com/store/apps/details?id=com.play.rzvi"
+    "provisionalRating": 8.4
   },
   {
     "slug": "luan-kiem-mobile",
@@ -45258,7 +45257,7 @@
     "cover": "https://cdn.so1.asia/game/828041914fe520e0df8946934fe6da7eea5cc9e031a83cca1332327036720664.webp",
     "trailer": "https://www.youtube.com/embed/NnnRLtPJQTI",
     "description": "Ý Chí Bất Diệt - Stand Đại Chiến sở hữu lối chơi gameplay quen thuộc, gồm các lối chơi cơ bản của game turnbased như thu thập tướng, xây dựng đội hình và hoạt động PvP – PvE, với sự xuất hiện của 58 chiến binh, thoả sức cho người chơi lựa chọn.",
-    "website": "https://ychibatdiet.vn",
+    "website": "",
     "legacy": {
       "id": "1894",
       "sourcePath": "/game/vn/y-chi-bat-diet-stand-dai-chien-1894.html",
@@ -45269,9 +45268,7 @@
       ],
       "releaseDate": "14/09/2022"
     },
-    "provisionalRating": 7.1,
-    "android": "https://play.google.com/store/apps/details?id=com.vuthach.ycbd",
-    "ios": "https://apps.apple.com/vn/app/id1633005087"
+    "provisionalRating": 7.1
   },
   {
     "slug": "super-fantasy-war-mong-ao-thanh-chien",
